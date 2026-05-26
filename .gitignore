@@ -18,9 +18,9 @@ env/
 .ipynb_checkpoints/
 
 # Output
-output/
-*.png
-*.pdf
+# output/
+# *.png
+# *.pdf
 
 # OS
 .DS_Store
