@@ -1,0 +1,304 @@
+repo,Issue #,URL,Root Cause,Manifest,Lifecycle Stage,Substage
+microsoft/autogen,663,https://github.com/microsoft/autogen/issues/663,Output Constraints,Wrong Agent,Planning,Agent Routing
+microsoft/autogen,802,https://github.com/microsoft/autogen/issues/802,Agent Termination,Wrong Agent,Termination,Handoff on Exit
+microsoft/autogen,984,https://github.com/microsoft/autogen/issues/984,Data Access,Unhandled Errors,Execution,Response Postprocessing
+microsoft/autogen,1238,https://github.com/microsoft/autogen/issues/1238,Agent Handoff,Tool Call Errors,Tool Invocation,Result Parsing
+microsoft/autogen,1440,https://github.com/microsoft/autogen/issues/1440,Agent Handoff,Unhandled Errors,Tool Invocation,Argument Construction
+microsoft/autogen,1553,https://github.com/microsoft/autogen/issues/1553,Agent Handoff,Tool Call Errors,Tool Invocation,Result Parsing
+microsoft/autogen,2643,https://github.com/microsoft/autogen/issues/2643,Agent Handoff,Unhandled Errors,Multi-Agent Coordination,Agent Graph Assembly
+microsoft/autogen,3247,https://github.com/microsoft/autogen/issues/3247,Tool Schema,Unhandled Errors,Tool Invocation,Argument Construction
+microsoft/autogen,3408,https://github.com/microsoft/autogen/issues/3408,Agent Handoff,Unhandled Errors,Initialization,State Restoration
+microsoft/autogen,5736,https://github.com/microsoft/autogen/issues/5736,Tool Schema,Tool Call Errors,Tool Invocation,Argument Construction
+mastra-ai/mastra,5544,https://github.com/mastra-ai/mastra/issues/5544,Branch Logic,Unhandled Errors,Execution,Streaming Failure
+mastra-ai/mastra,5672,https://github.com/mastra-ai/mastra/issues/5672,Output Constraints,Unhandled Errors,Tool Invocation,Result Parsing
+mastra-ai/mastra,5870,https://github.com/mastra-ai/mastra/issues/5870,Execution Order,Incorrect Output,Execution,Response Postprocessing
+mastra-ai/mastra,7287,https://github.com/mastra-ai/mastra/issues/7287,Execution Order,Unhandled Errors,Tool Invocation,Argument Construction
+mastra-ai/mastra,7319,https://github.com/mastra-ai/mastra/issues/7319,Agent Handoff,Silent Failures,Execution,Streaming Failure
+mastra-ai/mastra,7370,https://github.com/mastra-ai/mastra/issues/7370,Agent Handoff,Silent Failures,Execution,Response Postprocessing
+mastra-ai/mastra,7498,https://github.com/mastra-ai/mastra/issues/7498,Data Transformation,Unhandled Errors,Planning,Input Validation
+mastra-ai/mastra,7593,https://github.com/mastra-ai/mastra/issues/7593,State Management,Incorrect Output,Execution,Orchestration Error
+mastra-ai/mastra,8144,https://github.com/mastra-ai/mastra/issues/8144,Agent Handoff,Unhandled Errors,Multi-Agent Coordination,Shared Context
+mastra-ai/mastra,8694,https://github.com/mastra-ai/mastra/issues/8694,Error Handling,Unhandled Errors,Feedback & Recovery,Retry Failure
+mastra-ai/mastra,8732,https://github.com/mastra-ai/mastra/issues/8732,Output Constraints,Unhandled Errors,Execution,Streaming Failure
+mastra-ai/mastra,8805,https://github.com/mastra-ai/mastra/issues/8805,Output Constraints,Tool Call Errors,Tool Invocation,Argument Construction
+mastra-ai/mastra,8810,https://github.com/mastra-ai/mastra/issues/8810,Output Pipeline,Silent Failures,Multi-Agent Coordination,Shared Context
+mastra-ai/mastra,9023,https://github.com/mastra-ai/mastra/issues/9023,Output Pipeline,Silent Failures,Execution,Response Postprocessing
+mastra-ai/mastra,9723,https://github.com/mastra-ai/mastra/issues/9723,Data Access,Incorrect Output,Tool Invocation,Argument Construction
+mastra-ai/mastra,9916,https://github.com/mastra-ai/mastra/issues/9916,Execution Order,Incorrect Output,Execution,Response Postprocessing
+mastra-ai/mastra,10009,https://github.com/mastra-ai/mastra/issues/10009,Agent Handoff,Silent Failures,Execution,Orchestration Error
+mastra-ai/mastra,10384,https://github.com/mastra-ai/mastra/issues/10384,Output Pipeline,Silent Failures,Execution,Streaming Failure
+mastra-ai/mastra,10469,https://github.com/mastra-ai/mastra/issues/10469,API Call,Incorrect Output,Planning,Agent Routing
+mastra-ai/mastra,11059,https://github.com/mastra-ai/mastra/issues/11059,Agent Handoff,Output Completeness,Multi-Agent Coordination,Handoff Policy
+mastra-ai/mastra,11103,https://github.com/mastra-ai/mastra/issues/11103,State Management,Unhandled Errors,Execution,Streaming Failure
+mastra-ai/mastra,11106,https://github.com/mastra-ai/mastra/issues/11106,Agent Handoff,Incorrect Output,Multi-Agent Coordination,Shared Context
+mastra-ai/mastra,11121,https://github.com/mastra-ai/mastra/issues/11121,Configuration,Unhandled Errors,Planning,Input Validation
+mastra-ai/mastra,11219,https://github.com/mastra-ai/mastra/issues/11219,Output Pipeline,Silent Failures,Execution,Streaming Failure
+mastra-ai/mastra,11244,https://github.com/mastra-ai/mastra/issues/11244,Validation,Silent Failures,Initialization,Config or Params
+mastra-ai/mastra,11353,https://github.com/mastra-ai/mastra/issues/11353,API Call,Unhandled Errors,Tool Invocation,Argument Construction
+mastra-ai/mastra,11376,https://github.com/mastra-ai/mastra/issues/11376,Data Transformation,Unhandled Errors,Tool Invocation,Result Parsing
+mastra-ai/mastra,11428,https://github.com/mastra-ai/mastra/issues/11428,API Call,Output Completeness,Execution,Output Integrity
+mastra-ai/mastra,11468,https://github.com/mastra-ai/mastra/issues/11468,Agent Handoff,Context Loss,Multi-Agent Coordination,Handoff Policy
+mastra-ai/mastra,11480,https://github.com/mastra-ai/mastra/issues/11480,Branch Logic,Incorrect Output,Execution,Streaming Failure
+mastra-ai/mastra,11481,https://github.com/mastra-ai/mastra/issues/11481,Output Pipeline,Unhandled Errors,Execution,Streaming Failure
+mastra-ai/mastra,11502,https://github.com/mastra-ai/mastra/issues/11502,Data Transformation,Tool Call Errors,Tool Invocation,Argument Construction
+mastra-ai/mastra,11526,https://github.com/mastra-ai/mastra/issues/11526,Data Access,Unhandled Errors,Tool Invocation,Argument Construction
+mastra-ai/mastra,11557,https://github.com/mastra-ai/mastra/issues/11557,Branch Logic,Silent Failures,Execution,Orchestration Error
+mastra-ai/mastra,11651,https://github.com/mastra-ai/mastra/issues/11651,Execution Order,Silent Failures,Multi-Agent Coordination,Shared Context
+mastra-ai/mastra,11659,https://github.com/mastra-ai/mastra/issues/11659,Data Access,Incorrect Output,Execution,Response Postprocessing
+mastra-ai/mastra,11749,https://github.com/mastra-ai/mastra/issues/11749,Output Constraints,Unhandled Errors,Execution,Orchestration Error
+mastra-ai/mastra,11760,https://github.com/mastra-ai/mastra/issues/11760,Configuration,Unhandled Errors,Tool Invocation,Argument Construction
+mastra-ai/mastra,11781,https://github.com/mastra-ai/mastra/issues/11781,Configuration,Incorrect Output,Tool Invocation,Tool Discovery
+mastra-ai/mastra,12016,https://github.com/mastra-ai/mastra/issues/12016,Agent Handoff,Silent Failures,Multi-Agent Coordination,Agent Graph Assembly
+mastra-ai/mastra,12052,https://github.com/mastra-ai/mastra/issues/12052,Branch Logic,Incorrect Output,Initialization,Resource Loading
+mastra-ai/mastra,12152,https://github.com/mastra-ai/mastra/issues/12152,Agent Handoff,Incorrect Output,Execution,Orchestration Error
+mastra-ai/mastra,12210,https://github.com/mastra-ai/mastra/issues/12210,State Management,Unhandled Errors,Execution,Async Timing Error
+mastra-ai/mastra,12224,https://github.com/mastra-ai/mastra/issues/12224,Agent Handoff,Incorrect Output,Multi-Agent Coordination,Shared Context
+mastra-ai/mastra,12284,https://github.com/mastra-ai/mastra/issues/12284,Tool Schema,Incorrect Output,Tool Invocation,Argument Construction
+mastra-ai/mastra,12288,https://github.com/mastra-ai/mastra/issues/12288,Agent Handoff,Silent Failures,Multi-Agent Coordination,Shared Context
+mastra-ai/mastra,12296,https://github.com/mastra-ai/mastra/issues/12296,Data Transformation,Incorrect Output,Execution,Response Postprocessing
+mastra-ai/mastra,12301,https://github.com/mastra-ai/mastra/issues/12301,Data Transformation,Unhandled Errors,Execution,Response Postprocessing
+mastra-ai/mastra,12330,https://github.com/mastra-ai/mastra/issues/12330,Agent Handoff,Silent Failures,Multi-Agent Coordination,Shared Context
+mastra-ai/mastra,12362,https://github.com/mastra-ai/mastra/issues/12362,Output Constraints,Tool Call Errors,Tool Invocation,Argument Construction
+mastra-ai/mastra,12363,https://github.com/mastra-ai/mastra/issues/12363,Data Transformation,Tool Call Errors,Tool Invocation,Argument Construction
+mastra-ai/mastra,12404,https://github.com/mastra-ai/mastra/issues/12404,Agent Handoff,Incorrect Output,Execution,Response Postprocessing
+mastra-ai/mastra,12453,https://github.com/mastra-ai/mastra/issues/12453,State Management,Unhandled Errors,Tool Invocation,Result Parsing
+mastra-ai/mastra,12477,https://github.com/mastra-ai/mastra/issues/12477,Error Handling,Unhandled Errors,Tool Invocation,Result Parsing
+mastra-ai/mastra,12545,https://github.com/mastra-ai/mastra/issues/12545,Branch Logic,Incorrect Output,Execution,Streaming Failure
+mastra-ai/mastra,12552,https://github.com/mastra-ai/mastra/issues/12552,Output Pipeline,Silent Failures,Execution,Orchestration Error
+mastra-ai/mastra,12553,https://github.com/mastra-ai/mastra/issues/12553,Output Constraints,Unhandled Errors,Execution,Response Postprocessing
+mastra-ai/mastra,12572,https://github.com/mastra-ai/mastra/issues/12572,Agent Handoff,Silent Failures,Multi-Agent Coordination,Shared Context
+mastra-ai/mastra,12654,https://github.com/mastra-ai/mastra/issues/12654,Prompt Instruction,Tool Call Errors,Planning,Goal Interpretation
+mastra-ai/mastra,12683,https://github.com/mastra-ai/mastra/issues/12683,Branch Logic,Output Completeness,Execution,Streaming Failure
+mastra-ai/mastra,12757,https://github.com/mastra-ai/mastra/issues/12757,Output Constraints,Tool Call Errors,Tool Invocation,Argument Construction
+mastra-ai/mastra,12800,https://github.com/mastra-ai/mastra/issues/12800,Branch Logic,Unhandled Errors,Execution,Orchestration Error
+mastra-ai/mastra,12876,https://github.com/mastra-ai/mastra/issues/12876,Tool Schema,Unhandled Errors,Execution,Output Integrity
+mastra-ai/mastra,12878,https://github.com/mastra-ai/mastra/issues/12878,Data Transformation,Silent Failures,Execution,Streaming Failure
+mastra-ai/mastra,12884,https://github.com/mastra-ai/mastra/issues/12884,State Management,Unhandled Errors,Tool Invocation,Result Parsing
+mastra-ai/mastra,12895,https://github.com/mastra-ai/mastra/issues/12895,Error Handling,Unhandled Errors,Tool Invocation,Result Parsing
+mastra-ai/mastra,12941,https://github.com/mastra-ai/mastra/issues/12941,Branch Logic,Incorrect Output,Tool Invocation,Argument Construction
+mastra-ai/mastra,12967,https://github.com/mastra-ai/mastra/issues/12967,Agent Handoff,Silent Failures,Tool Invocation,Argument Construction
+mastra-ai/mastra,12980,https://github.com/mastra-ai/mastra/issues/12980,Agent Handoff,Unhandled Errors,Multi-Agent Coordination,Shared Context
+mastra-ai/mastra,12983,https://github.com/mastra-ai/mastra/issues/12983,Branch Logic,Silent Failures,Execution,Output Integrity
+mastra-ai/mastra,13012,https://github.com/mastra-ai/mastra/issues/13012,Branch Logic,Execution Loops,Termination,Stop Condition
+mastra-ai/mastra,13088,https://github.com/mastra-ai/mastra/issues/13088,Agent Handoff,Silent Failures,Tool Invocation,Argument Construction
+mastra-ai/mastra,13117,https://github.com/mastra-ai/mastra/issues/13117,Agent Termination,Incorrect Output,Execution,Streaming Failure
+mastra-ai/mastra,13123,https://github.com/mastra-ai/mastra/issues/13123,Error Handling,Unhandled Errors,Tool Invocation,Result Parsing
+mastra-ai/mastra,13185,https://github.com/mastra-ai/mastra/issues/13185,Output Constraints,Silent Failures,Tool Invocation,Result Parsing
+mastra-ai/mastra,13190,https://github.com/mastra-ai/mastra/issues/13190,Branch Logic,Execution Loops,Execution,Orchestration Error
+mastra-ai/mastra,13261,https://github.com/mastra-ai/mastra/issues/13261,Output Constraints,Silent Failures,Tool Invocation,Argument Construction
+mastra-ai/mastra,13295,https://github.com/mastra-ai/mastra/issues/13295,Configuration,Unhandled Errors,Execution,Response Postprocessing
+mastra-ai/mastra,13316,https://github.com/mastra-ai/mastra/issues/13316,Data Access,Silent Failures,Execution,Orchestration Error
+mastra-ai/mastra,13324,https://github.com/mastra-ai/mastra/issues/13324,Tool Schema,Tool Call Errors,Tool Invocation,Argument Construction
+mastra-ai/mastra,13341,https://github.com/mastra-ai/mastra/issues/13341,Agent Handoff,Silent Failures,Execution,Streaming Failure
+mastra-ai/mastra,13398,https://github.com/mastra-ai/mastra/issues/13398,Data Transformation,Incorrect Output,Initialization,Resource Loading
+mastra-ai/mastra,13410,https://github.com/mastra-ai/mastra/issues/13410,Branch Logic,Incorrect Output,Execution,Output Integrity
+mastra-ai/mastra,13473,https://github.com/mastra-ai/mastra/issues/13473,Data Access,Incorrect Output,Tool Invocation,Argument Construction
+mastra-ai/mastra,13522,https://github.com/mastra-ai/mastra/issues/13522,Agent Handoff,Incorrect Output,Tool Invocation,Argument Construction
+mastra-ai/mastra,13554,https://github.com/mastra-ai/mastra/issues/13554,Tool Schema,Silent Failures,Planning,Agent Routing
+mastra-ai/mastra,13555,https://github.com/mastra-ai/mastra/issues/13555,Prompt Instruction,Silent Failures,Tool Invocation,Argument Construction
+mastra-ai/mastra,13632,https://github.com/mastra-ai/mastra/issues/13632,Output Constraints,Unhandled Errors,Tool Invocation,Result Parsing
+mastra-ai/mastra,13635,https://github.com/mastra-ai/mastra/issues/13635,Execution Order,Incorrect Output,Execution,Async Timing Error
+mastra-ai/mastra,13642,https://github.com/mastra-ai/mastra/issues/13642,Concurrency,Silent Failures,Execution,Concurrency Error
+mastra-ai/mastra,13643,https://github.com/mastra-ai/mastra/issues/13643,Agent Handoff,Silent Failures,Multi-Agent Coordination,Shared Context
+mastra-ai/mastra,13656,https://github.com/mastra-ai/mastra/issues/13656,Branch Logic,Silent Failures,Execution,Response Postprocessing
+mastra-ai/mastra,13665,https://github.com/mastra-ai/mastra/issues/13665,Agent Handoff,Silent Failures,Initialization,Resource Loading
+mastra-ai/mastra,13667,https://github.com/mastra-ai/mastra/issues/13667,Tool Schema,Silent Failures,Tool Invocation,Argument Construction
+mastra-ai/mastra,13737,https://github.com/mastra-ai/mastra/issues/13737,Agent Handoff,Unhandled Errors,Tool Invocation,Argument Construction
+mastra-ai/mastra,13762,https://github.com/mastra-ai/mastra/issues/13762,Execution Order,Incorrect Output,Execution,Streaming Failure
+mastra-ai/mastra,13780,https://github.com/mastra-ai/mastra/issues/13780,Agent Handoff,Incorrect Output,Execution,Response Postprocessing
+mastra-ai/mastra,13909,https://github.com/mastra-ai/mastra/issues/13909,Data Transformation,Silent Failures,Output Validation,Data Fidelity
+mastra-ai/mastra,14124,https://github.com/mastra-ai/mastra/issues/14124,Branch Logic,Incorrect Output,Execution,Orchestration Error
+mastra-ai/mastra,14135,https://github.com/mastra-ai/mastra/issues/14135,Output Pipeline,Silent Failures,Execution,Response Postprocessing
+mastra-ai/mastra,14150,https://github.com/mastra-ai/mastra/issues/14150,Data Transformation,System Unresponsiveness,Feedback & Recovery,Retry Failure
+mastra-ai/mastra,14153,https://github.com/mastra-ai/mastra/issues/14153,Data Transformation,Silent Failures,Execution,Output Integrity
+mastra-ai/mastra,14154,https://github.com/mastra-ai/mastra/issues/14154,Output Constraints,Tool Call Errors,Tool Invocation,Argument Construction
+mastra-ai/mastra,14196,https://github.com/mastra-ai/mastra/issues/14196,Data Transformation,Silent Failures,Initialization,State Restoration
+mastra-ai/mastra,14203,https://github.com/mastra-ai/mastra/issues/14203,Agent Handoff,Tool Call Errors,Tool Invocation,Argument Construction
+mastra-ai/mastra,14217,https://github.com/mastra-ai/mastra/issues/14217,Configuration,Unhandled Errors,Tool Invocation,Argument Construction
+mastra-ai/mastra,14230,https://github.com/mastra-ai/mastra/issues/14230,Output Constraints,Silent Failures,Tool Invocation,Result Parsing
+mastra-ai/mastra,14251,https://github.com/mastra-ai/mastra/issues/14251,Data Access,Unhandled Errors,Execution,Response Postprocessing
+mastra-ai/mastra,14252,https://github.com/mastra-ai/mastra/issues/14252,API Call,Incorrect Output,Initialization,Config or Params
+mastra-ai/mastra,14281,https://github.com/mastra-ai/mastra/issues/14281,Output Pipeline,Unhandled Errors,Execution,Response Postprocessing
+mastra-ai/mastra,14323,https://github.com/mastra-ai/mastra/issues/14323,Agent Handoff,Silent Failures,Tool Invocation,Argument Construction
+microsoft/agent-framework,465,https://github.com/microsoft/agent-framework/issues/465,Data Access,Context Loss,Initialization,State Restoration
+microsoft/agent-framework,1024,https://github.com/microsoft/agent-framework/issues/1024,Data Access,Unhandled Errors,Initialization,Config or Params
+microsoft/agent-framework,1176,https://github.com/microsoft/agent-framework/issues/1176,Error Handling,Unhandled Errors,Tool Invocation,Tool Discovery
+microsoft/agent-framework,1222,https://github.com/microsoft/agent-framework/issues/1222,Concurrency,System Unresponsiveness,Execution,Orchestration Error
+microsoft/agent-framework,1232,https://github.com/microsoft/agent-framework/issues/1232,Data Transformation,Silent Failures,Output Validation,Data Fidelity
+microsoft/agent-framework,1241,https://github.com/microsoft/agent-framework/issues/1241,Agent Handoff,Incorrect Output,Multi-Agent Coordination,Shared Context
+microsoft/agent-framework,1295,https://github.com/microsoft/agent-framework/issues/1295,Output Pipeline,State Corruption,Execution,Streaming Failure
+microsoft/agent-framework,1318,https://github.com/microsoft/agent-framework/issues/1318,Execution Order,Unhandled Errors,Initialization,Config or Params
+microsoft/agent-framework,1331,https://github.com/microsoft/agent-framework/issues/1331,Branch Logic,Silent Failures,Execution,Output Integrity
+microsoft/agent-framework,1336,https://github.com/microsoft/agent-framework/issues/1336,Output Pipeline,Silent Failures,Execution,Streaming Failure
+microsoft/agent-framework,1453,https://github.com/microsoft/agent-framework/issues/1453,Tool Schema,Silent Failures,Initialization,Resource Loading
+microsoft/agent-framework,1563,https://github.com/microsoft/agent-framework/issues/1563,Data Access,Unhandled Errors,Execution,Streaming Failure
+microsoft/agent-framework,1564,https://github.com/microsoft/agent-framework/issues/1564,Error Handling,Incorrect Output,Tool Invocation,Result Parsing
+microsoft/agent-framework,1576,https://github.com/microsoft/agent-framework/issues/1576,API Call,Unhandled Errors,Execution,Orchestration Error
+microsoft/agent-framework,1725,https://github.com/microsoft/agent-framework/issues/1725,Agent Handoff,Incorrect Output,Initialization,Config or Params
+microsoft/agent-framework,1760,https://github.com/microsoft/agent-framework/issues/1760,Output Pipeline,State Corruption,Execution,Streaming Failure
+microsoft/agent-framework,1876,https://github.com/microsoft/agent-framework/issues/1876,State Management,Output Completeness,Initialization,Resource Loading
+microsoft/agent-framework,2213,https://github.com/microsoft/agent-framework/issues/2213,Output Pipeline,Silent Failures,Execution,Streaming Failure
+microsoft/agent-framework,2261,https://github.com/microsoft/agent-framework/issues/2261,Agent Handoff,Silent Failures,Execution,Orchestration Error
+microsoft/agent-framework,2386,https://github.com/microsoft/agent-framework/issues/2386,Configuration,Incorrect Output,Initialization,Config or Params
+microsoft/agent-framework,2545,https://github.com/microsoft/agent-framework/issues/2545,Validation,Unhandled Errors,Execution,Orchestration Error
+microsoft/agent-framework,2562,https://github.com/microsoft/agent-framework/issues/2562,Data Transformation,Incorrect Output,Execution,Output Integrity
+microsoft/agent-framework,2570,https://github.com/microsoft/agent-framework/issues/2570,Agent Handoff,Incorrect Output,Initialization,Config or Params
+microsoft/agent-framework,2655,https://github.com/microsoft/agent-framework/issues/2655,Execution Order,Incorrect Output,Execution,Orchestration Error
+microsoft/agent-framework,2716,https://github.com/microsoft/agent-framework/issues/2716,Agent Termination,Incorrect Output,Execution,Orchestration Error
+microsoft/agent-framework,2718,https://github.com/microsoft/agent-framework/issues/2718,Branch Logic,Silent Failures,Execution,Streaming Failure
+microsoft/agent-framework,2891,https://github.com/microsoft/agent-framework/issues/2891,Data Transformation,Unhandled Errors,Tool Invocation,Argument Construction
+microsoft/agent-framework,3286,https://github.com/microsoft/agent-framework/issues/3286,Branch Logic,Tool Call Errors,Tool Invocation,Argument Construction
+microsoft/agent-framework,3460,https://github.com/microsoft/agent-framework/issues/3460,Tool Schema,Silent Failures,Execution,Output Integrity
+microsoft/agent-framework,3502,https://github.com/microsoft/agent-framework/issues/3502,Agent Handoff,Unhandled Errors,Tool Invocation,Argument Construction
+microsoft/agent-framework,3507,https://github.com/microsoft/agent-framework/issues/3507,Agent Handoff,Incorrect Output,Tool Invocation,Argument Construction
+microsoft/agent-framework,3766,https://github.com/microsoft/agent-framework/issues/3766,Agent Handoff,Output Completeness,Multi-Agent Coordination,Shared Context
+microsoft/agent-framework,3849,https://github.com/microsoft/agent-framework/issues/3849,Agent Handoff,Execution Loops,Execution,Streaming Failure
+microsoft/agent-framework,3855,https://github.com/microsoft/agent-framework/issues/3855,Branch Logic,Tool Call Errors,Tool Invocation,Tool Discovery
+microsoft/agent-framework,3950,https://github.com/microsoft/agent-framework/issues/3950,Branch Logic,Silent Failures,Execution,Streaming Failure
+microsoft/agent-framework,4095,https://github.com/microsoft/agent-framework/issues/4095,Output Pipeline,Silent Failures,Execution,Output Integrity
+microsoft/agent-framework,4278,https://github.com/microsoft/agent-framework/issues/4278,Branch Logic,Silent Failures,Initialization,Config or Params
+microsoft/agent-framework,4299,https://github.com/microsoft/agent-framework/issues/4299,Branch Logic,Incorrect Output,Initialization,Config or Params
+microsoft/agent-framework,4303,https://github.com/microsoft/agent-framework/issues/4303,Data Transformation,Silent Failures,Initialization,Resource Loading
+microsoft/agent-framework,4304,https://github.com/microsoft/agent-framework/issues/4304,Data Transformation,Unhandled Errors,Tool Invocation,Argument Construction
+microsoft/agent-framework,4305,https://github.com/microsoft/agent-framework/issues/4305,Data Access,Unhandled Errors,Tool Invocation,Result Parsing
+microsoft/agent-framework,4499,https://github.com/microsoft/agent-framework/issues/4499,Output Pipeline,Silent Failures,Multi-Agent Coordination,Handoff Policy
+microsoft/agent-framework,5173,https://github.com/microsoft/agent-framework/issues/5173,Agent Handoff,Silent Failures,Multi-Agent Coordination,Agent Graph Assembly
+langgenius/dify,4051,https://github.com/langgenius/dify/issues/4051,Tool Schema,Unhandled Errors,Execution,Response Postprocessing
+langgenius/dify,4473,https://github.com/langgenius/dify/issues/4473,State Management,Silent Failures,Execution,Response Postprocessing
+langgenius/dify,4686,https://github.com/langgenius/dify/issues/4686,API Call,Unhandled Errors,Tool Invocation,Argument Construction
+langgenius/dify,5237,https://github.com/langgenius/dify/issues/5237,Execution Order,Incorrect Output,Execution,Orchestration Error
+langgenius/dify,5343,https://github.com/langgenius/dify/issues/5343,Agent Handoff,Incorrect Output,Tool Invocation,Argument Construction
+langgenius/dify,5496,https://github.com/langgenius/dify/issues/5496,Branch Logic,Unhandled Errors,Tool Invocation,Result Parsing
+langgenius/dify,6191,https://github.com/langgenius/dify/issues/6191,Data Access,Silent Failures,Execution,Output Integrity
+langgenius/dify,6948,https://github.com/langgenius/dify/issues/6948,Data Transformation,Incorrect Output,Tool Invocation,Argument Construction
+langgenius/dify,9033,https://github.com/langgenius/dify/issues/9033,API Call,State Corruption,Tool Invocation,Argument Construction
+langgenius/dify,11656,https://github.com/langgenius/dify/issues/11656,Branch Logic,Unhandled Errors,Tool Invocation,Argument Construction
+langgenius/dify,11877,https://github.com/langgenius/dify/issues/11877,Validation,Unhandled Errors,Planning,Input Validation
+langgenius/dify,12168,https://github.com/langgenius/dify/issues/12168,API Call,Unhandled Errors,Tool Invocation,Argument Construction
+langgenius/dify,12518,https://github.com/langgenius/dify/issues/12518,Data Access,Unhandled Errors,Initialization,Resource Loading
+langgenius/dify,12645,https://github.com/langgenius/dify/issues/12645,Data Transformation,Silent Failures,Tool Invocation,Result Parsing
+langgenius/dify,12762,https://github.com/langgenius/dify/issues/12762,Data Access,Silent Failures,Tool Invocation,Tool Discovery
+langgenius/dify,14494,https://github.com/langgenius/dify/issues/14494,Branch Logic,Silent Failures,Tool Invocation,Argument Construction
+langgenius/dify,14607,https://github.com/langgenius/dify/issues/14607,API Call,Unhandled Errors,Tool Invocation,Argument Construction
+langgenius/dify,15442,https://github.com/langgenius/dify/issues/15442,Data Transformation,Silent Failures,Tool Invocation,Argument Construction
+langgenius/dify,15825,https://github.com/langgenius/dify/issues/15825,Branch Logic,Unhandled Errors,Initialization,Config or Params
+langgenius/dify,17080,https://github.com/langgenius/dify/issues/17080,Data Transformation,Tool Call Errors,Tool Invocation,Argument Construction
+langgenius/dify,17731,https://github.com/langgenius/dify/issues/17731,Data Transformation,Incorrect Output,Tool Invocation,Result Parsing
+langgenius/dify,17917,https://github.com/langgenius/dify/issues/17917,Configuration,Incorrect Output,Initialization,Config or Params
+langgenius/dify,18375,https://github.com/langgenius/dify/issues/18375,Branch Logic,Silent Failures,Tool Invocation,Result Parsing
+langgenius/dify,19188,https://github.com/langgenius/dify/issues/19188,Output Pipeline,Silent Failures,Execution,Output Integrity
+langgenius/dify,19887,https://github.com/langgenius/dify/issues/19887,Data Transformation,Tool Call Errors,Initialization,Resource Loading
+langgenius/dify,21093,https://github.com/langgenius/dify/issues/21093,Data Access,Silent Failures,Tool Invocation,Argument Construction
+langgenius/dify,26264,https://github.com/langgenius/dify/issues/26264,Data Transformation,Unhandled Errors,Execution,Response Postprocessing
+langgenius/dify,27468,https://github.com/langgenius/dify/issues/27468,Agent Handoff,Silent Failures,Multi-Agent Coordination,Shared Context
+langgenius/dify,30729,https://github.com/langgenius/dify/issues/30729,Data Transformation,Tool Call Errors,Tool Invocation,Argument Construction
+google-gemini/gemini-cli,2237,https://github.com/google-gemini/gemini-cli/issues/2237,Tool Schema,Tool Call Errors,Tool Invocation,Argument Construction
+google-gemini/gemini-cli,2390,https://github.com/google-gemini/gemini-cli/issues/2390,Output Constraints,Unhandled Errors,Tool Invocation,Result Parsing
+google-gemini/gemini-cli,2869,https://github.com/google-gemini/gemini-cli/issues/2869,State Management,Incorrect Output,Execution,Orchestration Error
+google-gemini/gemini-cli,3988,https://github.com/google-gemini/gemini-cli/issues/3988,Configuration,Incorrect Output,Initialization,Config or Params
+google-gemini/gemini-cli,4594,https://github.com/google-gemini/gemini-cli/issues/4594,Tool Schema,Tool Call Errors,Tool Invocation,Tool Discovery
+google-gemini/gemini-cli,5011,https://github.com/google-gemini/gemini-cli/issues/5011,Data Access,Silent Failures,Tool Invocation,Authorization
+google-gemini/gemini-cli,5030,https://github.com/google-gemini/gemini-cli/issues/5030,Branch Logic,Incorrect Output,Execution,Response Postprocessing
+google-gemini/gemini-cli,5176,https://github.com/google-gemini/gemini-cli/issues/5176,API Call,Tool Call Errors,Tool Invocation,Argument Construction
+google-gemini/gemini-cli,5294,https://github.com/google-gemini/gemini-cli/issues/5294,State Management,Output Completeness,Execution,Orchestration Error
+google-gemini/gemini-cli,5383,https://github.com/google-gemini/gemini-cli/issues/5383,API Call,Incorrect Output,Initialization,Resource Loading
+google-gemini/gemini-cli,5961,https://github.com/google-gemini/gemini-cli/issues/5961,Data Transformation,Silent Failures,Tool Invocation,Result Parsing
+google-gemini/gemini-cli,7767,https://github.com/google-gemini/gemini-cli/issues/7767,Tool Schema,Tool Call Errors,Tool Invocation,Tool Discovery
+google-gemini/gemini-cli,7799,https://github.com/google-gemini/gemini-cli/issues/7799,Validation,State Corruption,Planning,Input Validation
+google-gemini/gemini-cli,8283,https://github.com/google-gemini/gemini-cli/issues/8283,State Management,Silent Failures,Initialization,Resource Loading
+google-gemini/gemini-cli,8537,https://github.com/google-gemini/gemini-cli/issues/8537,Tool Schema,Tool Call Errors,Tool Invocation,Argument Construction
+google-gemini/gemini-cli,10994,https://github.com/google-gemini/gemini-cli/issues/10994,Data Transformation,Tool Call Errors,Tool Invocation,Argument Construction
+google-gemini/gemini-cli,11399,https://github.com/google-gemini/gemini-cli/issues/11399,Configuration,Incorrect Output,Initialization,Config or Params
+google-gemini/gemini-cli,13058,https://github.com/google-gemini/gemini-cli/issues/13058,Branch Logic,Execution Loops,Feedback & Recovery,Retry Failure
+google-gemini/gemini-cli,13113,https://github.com/google-gemini/gemini-cli/issues/13113,Data Transformation,Premature Termination,Execution,Orchestration Error
+google-gemini/gemini-cli,13142,https://github.com/google-gemini/gemini-cli/issues/13142,Data Transformation,Unhandled Errors,Tool Invocation,Tool Discovery
+google-gemini/gemini-cli,13475,https://github.com/google-gemini/gemini-cli/issues/13475,Branch Logic,Incorrect Output,Planning,Agent Routing
+google-gemini/gemini-cli,13567,https://github.com/google-gemini/gemini-cli/issues/13567,Branch Logic,Unhandled Errors,Feedback & Recovery,Failure Recovery
+google-gemini/gemini-cli,14436,https://github.com/google-gemini/gemini-cli/issues/14436,Data Access,Unhandled Errors,Tool Invocation,Result Parsing
+google-gemini/gemini-cli,14477,https://github.com/google-gemini/gemini-cli/issues/14477,Branch Logic,Execution Loops,Feedback & Recovery,Retry Failure
+google-gemini/gemini-cli,15468,https://github.com/google-gemini/gemini-cli/issues/15468,Branch Logic,Incorrect Output,Termination,Stop Condition
+google-gemini/gemini-cli,15528,https://github.com/google-gemini/gemini-cli/issues/15528,Agent Handoff,Silent Failures,Initialization,Resource Loading
+google-gemini/gemini-cli,16090,https://github.com/google-gemini/gemini-cli/issues/16090,API Call,Incorrect Output,Tool Invocation,Result Parsing
+google-gemini/gemini-cli,16213,https://github.com/google-gemini/gemini-cli/issues/16213,Execution Order,Execution Loops,Execution,Orchestration Error
+google-gemini/gemini-cli,16323,https://github.com/google-gemini/gemini-cli/issues/16323,Data Transformation,Silent Failures,Initialization,Resource Loading
+google-gemini/gemini-cli,16397,https://github.com/google-gemini/gemini-cli/issues/16397,Branch Logic,Incorrect Output,Initialization,Resource Loading
+google-gemini/gemini-cli,16430,https://github.com/google-gemini/gemini-cli/issues/16430,State Management,Incorrect Output,Initialization,State Restoration
+google-gemini/gemini-cli,17005,https://github.com/google-gemini/gemini-cli/issues/17005,Data Access,Silent Failures,Initialization,Resource Loading
+google-gemini/gemini-cli,17118,https://github.com/google-gemini/gemini-cli/issues/17118,Branch Logic,Incorrect Output,Planning,Model Selection
+google-gemini/gemini-cli,17137,https://github.com/google-gemini/gemini-cli/issues/17137,Prompt Instruction,Incorrect Output,Initialization,Resource Loading
+google-gemini/gemini-cli,17164,https://github.com/google-gemini/gemini-cli/issues/17164,Validation,Incorrect Output,Tool Invocation,Argument Construction
+google-gemini/gemini-cli,17420,https://github.com/google-gemini/gemini-cli/issues/17420,Agent Handoff,Silent Failures,Initialization,Resource Loading
+google-gemini/gemini-cli,17733,https://github.com/google-gemini/gemini-cli/issues/17733,Configuration,Silent Failures,Initialization,Resource Loading
+google-gemini/gemini-cli,17796,https://github.com/google-gemini/gemini-cli/issues/17796,Agent Handoff,Context Loss,Multi-Agent Coordination,Shared Context
+google-gemini/gemini-cli,18371,https://github.com/google-gemini/gemini-cli/issues/18371,Tool Schema,Incorrect Output,Tool Invocation,Result Parsing
+google-gemini/gemini-cli,18467,https://github.com/google-gemini/gemini-cli/issues/18467,Configuration,Silent Failures,Tool Invocation,Argument Construction
+google-gemini/gemini-cli,18482,https://github.com/google-gemini/gemini-cli/issues/18482,Configuration,Incorrect Output,Execution,Orchestration Error
+google-gemini/gemini-cli,18621,https://github.com/google-gemini/gemini-cli/issues/18621,Data Access,Unhandled Errors,Tool Invocation,Result Parsing
+google-gemini/gemini-cli,18700,https://github.com/google-gemini/gemini-cli/issues/18700,API Call,Incorrect Output,Execution,Output Integrity
+google-gemini/gemini-cli,18917,https://github.com/google-gemini/gemini-cli/issues/18917,Tool Schema,Silent Failures,Tool Invocation,Argument Construction
+google-gemini/gemini-cli,18922,https://github.com/google-gemini/gemini-cli/issues/18922,Output Constraints,Incorrect Output,Execution,Response Postprocessing
+google-gemini/gemini-cli,19233,https://github.com/google-gemini/gemini-cli/issues/19233,Validation,Execution Loops,Tool Invocation,Argument Construction
+google-gemini/gemini-cli,19660,https://github.com/google-gemini/gemini-cli/issues/19660,Execution Order,State Corruption,Multi-Agent Coordination,Agent Graph Assembly
+google-gemini/gemini-cli,19858,https://github.com/google-gemini/gemini-cli/issues/19858,Output Constraints,Incorrect Output,Tool Invocation,Argument Construction
+google-gemini/gemini-cli,20022,https://github.com/google-gemini/gemini-cli/issues/20022,State Management,Incorrect Output,Execution,Orchestration Error
+google-gemini/gemini-cli,20560,https://github.com/google-gemini/gemini-cli/issues/20560,Configuration,Incorrect Output,Execution,Streaming Failure
+google-gemini/gemini-cli,21158,https://github.com/google-gemini/gemini-cli/issues/21158,Configuration,Incorrect Output,Initialization,Config or Params
+google-gemini/gemini-cli,21357,https://github.com/google-gemini/gemini-cli/issues/21357,Branch Logic,Incorrect Output,Planning,Goal Interpretation
+google-gemini/gemini-cli,21667,https://github.com/google-gemini/gemini-cli/issues/21667,Output Pipeline,Silent Failures,Execution,Response Postprocessing
+google-gemini/gemini-cli,21765,https://github.com/google-gemini/gemini-cli/issues/21765,Agent Handoff,Tool Call Errors,Multi-Agent Coordination,Agent Graph Assembly
+google-gemini/gemini-cli,21847,https://github.com/google-gemini/gemini-cli/issues/21847,Output Pipeline,Silent Failures,Tool Invocation,Result Parsing
+google-gemini/gemini-cli,21868,https://github.com/google-gemini/gemini-cli/issues/21868,Branch Logic,Incorrect Output,Planning,Agent Routing
+google-gemini/gemini-cli,22198,https://github.com/google-gemini/gemini-cli/issues/22198,State Management,State Corruption,Initialization,Config or Params
+google-gemini/gemini-cli,22266,https://github.com/google-gemini/gemini-cli/issues/22266,Agent Handoff,Output Completeness,Multi-Agent Coordination,Handoff Policy
+google-gemini/gemini-cli,22307,https://github.com/google-gemini/gemini-cli/issues/22307,Prompt Instruction,Silent Failures,Tool Invocation,Argument Construction
+google-gemini/gemini-cli,22342,https://github.com/google-gemini/gemini-cli/issues/22342,Agent Handoff,Execution Loops,Multi-Agent Coordination,Shared Context
+google-gemini/gemini-cli,22374,https://github.com/google-gemini/gemini-cli/issues/22374,Agent Handoff,Output Completeness,Initialization,Resource Loading
+google-gemini/gemini-cli,22933,https://github.com/google-gemini/gemini-cli/issues/22933,Prompt Instruction,Silent Failures,Tool Invocation,Argument Construction
+google-gemini/gemini-cli,22960,https://github.com/google-gemini/gemini-cli/issues/22960,Data Access,Silent Failures,Execution,Orchestration Error
+google-gemini/gemini-cli,22995,https://github.com/google-gemini/gemini-cli/issues/22995,Prompt Instruction,Incorrect Output,Initialization,Config or Params
+google-gemini/gemini-cli,23230,https://github.com/google-gemini/gemini-cli/issues/23230,State Management,Silent Failures,Execution,Orchestration Error
+google-gemini/gemini-cli,23575,https://github.com/google-gemini/gemini-cli/issues/23575,Branch Logic,Execution Loops,Execution,Orchestration Error
+google-gemini/gemini-cli,23696,https://github.com/google-gemini/gemini-cli/issues/23696,Configuration,Silent Failures,Tool Invocation,Authorization
+microsoft/semantic-kernel,5449,https://github.com/microsoft/semantic-kernel/issues/5449,Branch Logic,System Unresponsiveness,Execution,Orchestration Error
+microsoft/semantic-kernel,5485,https://github.com/microsoft/semantic-kernel/issues/5485,Tool Schema,Unhandled Errors,Tool Invocation,Argument Construction
+microsoft/semantic-kernel,5513,https://github.com/microsoft/semantic-kernel/issues/5513,Agent Handoff,Unhandled Errors,Initialization,Config or Params
+microsoft/semantic-kernel,6036,https://github.com/microsoft/semantic-kernel/issues/6036,Output Pipeline,Silent Failures,Execution,Output Integrity
+microsoft/semantic-kernel,6040,https://github.com/microsoft/semantic-kernel/issues/6040,Output Constraints,Unhandled Errors,Planning,Agent Routing
+microsoft/semantic-kernel,6922,https://github.com/microsoft/semantic-kernel/issues/6922,API Call,Silent Failures,Tool Invocation,Result Parsing
+microsoft/semantic-kernel,7075,https://github.com/microsoft/semantic-kernel/issues/7075,Branch Logic,Incorrect Output,Execution,Orchestration Error
+microsoft/semantic-kernel,7183,https://github.com/microsoft/semantic-kernel/issues/7183,Output Pipeline,Output Completeness,Multi-Agent Coordination,Handoff Policy
+microsoft/semantic-kernel,7321,https://github.com/microsoft/semantic-kernel/issues/7321,State Management,Incorrect Output,Execution,Orchestration Error
+microsoft/semantic-kernel,7414,https://github.com/microsoft/semantic-kernel/issues/7414,Tool Schema,Unhandled Errors,Multi-Agent Coordination,Handoff Policy
+microsoft/semantic-kernel,8677,https://github.com/microsoft/semantic-kernel/issues/8677,Output Pipeline,Silent Failures,Execution,Streaming Failure
+microsoft/semantic-kernel,9233,https://github.com/microsoft/semantic-kernel/issues/9233,Output Pipeline,Output Completeness,Execution,Streaming Failure
+microsoft/semantic-kernel,9245,https://github.com/microsoft/semantic-kernel/issues/9245,Tool Schema,Unhandled Errors,Tool Invocation,Result Parsing
+microsoft/semantic-kernel,9340,https://github.com/microsoft/semantic-kernel/issues/9340,Validation,Unhandled Errors,Initialization,Config or Params
+microsoft/semantic-kernel,9352,https://github.com/microsoft/semantic-kernel/issues/9352,Output Pipeline,Silent Failures,Execution,Streaming Failure
+microsoft/semantic-kernel,9364,https://github.com/microsoft/semantic-kernel/issues/9364,Agent Termination,Execution Loops,Execution,Orchestration Error
+microsoft/semantic-kernel,9579,https://github.com/microsoft/semantic-kernel/issues/9579,Error Handling,Execution Loops,Feedback & Recovery,Retry Failure
+microsoft/semantic-kernel,9638,https://github.com/microsoft/semantic-kernel/issues/9638,State Management,Unhandled Errors,Execution,Orchestration Error
+microsoft/semantic-kernel,9672,https://github.com/microsoft/semantic-kernel/issues/9672,Branch Logic,Execution Loops,Execution,Orchestration Error
+microsoft/semantic-kernel,9673,https://github.com/microsoft/semantic-kernel/issues/9673,Agent Handoff,Silent Failures,Tool Invocation,Result Parsing
+microsoft/semantic-kernel,9723,https://github.com/microsoft/semantic-kernel/issues/9723,Branch Logic,Unhandled Errors,Execution,Streaming Failure
+microsoft/semantic-kernel,10141,https://github.com/microsoft/semantic-kernel/issues/10141,Execution Order,Tool Call Errors,Execution,Orchestration Error
+microsoft/semantic-kernel,10162,https://github.com/microsoft/semantic-kernel/issues/10162,Agent Handoff,Incorrect Output,Initialization,Config or Params
+microsoft/semantic-kernel,10317,https://github.com/microsoft/semantic-kernel/issues/10317,Tool Schema,Unhandled Errors,Multi-Agent Coordination,Handoff Policy
+microsoft/semantic-kernel,10375,https://github.com/microsoft/semantic-kernel/issues/10375,Tool Schema,Unhandled Errors,Tool Invocation,Argument Construction
+microsoft/semantic-kernel,11393,https://github.com/microsoft/semantic-kernel/issues/11393,API Call,Silent Failures,Execution,Orchestration Error
+microsoft/semantic-kernel,11588,https://github.com/microsoft/semantic-kernel/issues/11588,Tool Schema,Incorrect Output,Initialization,Resource Loading
+microsoft/semantic-kernel,11847,https://github.com/microsoft/semantic-kernel/issues/11847,Branch Logic,Silent Failures,Execution,Streaming Failure
+microsoft/semantic-kernel,11998,https://github.com/microsoft/semantic-kernel/issues/11998,Execution Order,Incorrect Output,Execution,Orchestration Error
+microsoft/semantic-kernel,11999,https://github.com/microsoft/semantic-kernel/issues/11999,Execution Order,Incorrect Output,Execution,Streaming Failure
+microsoft/semantic-kernel,12007,https://github.com/microsoft/semantic-kernel/issues/12007,Execution Order,Incorrect Output,Execution,Streaming Failure
+microsoft/semantic-kernel,12296,https://github.com/microsoft/semantic-kernel/issues/12296,Branch Logic,Unhandled Errors,Tool Invocation,Result Parsing
+microsoft/semantic-kernel,12411,https://github.com/microsoft/semantic-kernel/issues/12411,Branch Logic,Silent Failures,Execution,Streaming Failure
+microsoft/semantic-kernel,12422,https://github.com/microsoft/semantic-kernel/issues/12422,Configuration,Unhandled Errors,Tool Invocation,Result Parsing
+microsoft/semantic-kernel,12435,https://github.com/microsoft/semantic-kernel/issues/12435,State Management,Unhandled Errors,Execution,Output Integrity
+microsoft/semantic-kernel,12449,https://github.com/microsoft/semantic-kernel/issues/12449,Branch Logic,System Unresponsiveness,Execution,Streaming Failure
+microsoft/semantic-kernel,12746,https://github.com/microsoft/semantic-kernel/issues/12746,Data Access,Unhandled Errors,Tool Invocation,Result Parsing
+microsoft/semantic-kernel,12770,https://github.com/microsoft/semantic-kernel/issues/12770,Agent Handoff,Silent Failures,Initialization,Config or Params
+microsoft/semantic-kernel,12775,https://github.com/microsoft/semantic-kernel/issues/12775,Agent Handoff,Incorrect Output,Tool Invocation,Tool Discovery
+microsoft/semantic-kernel,12802,https://github.com/microsoft/semantic-kernel/issues/12802,Branch Logic,Unhandled Errors,Initialization,State Restoration
+microsoft/semantic-kernel,12848,https://github.com/microsoft/semantic-kernel/issues/12848,State Management,Output Completeness,Tool Invocation,Argument Construction
+microsoft/semantic-kernel,13053,https://github.com/microsoft/semantic-kernel/issues/13053,Agent Handoff,Silent Failures,Tool Invocation,Argument Construction
+microsoft/semantic-kernel,13149,https://github.com/microsoft/semantic-kernel/issues/13149,Error Handling,System Unresponsiveness,Execution,Orchestration Error
