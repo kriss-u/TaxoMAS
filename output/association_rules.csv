@@ -9,37 +9,37 @@ Substage=Shared Context,"Lifecycle Stage=Multi-Agent Coordination, Root Cause=Ag
 Substage=Shared Context,"Lifecycle Stage=Multi-Agent Coordination, Manifest=Silent Failures",0.0231023102310231,0.4666666666666666,14.14,0.021468483482011566,1.8131188118811878
 Substage=Shared Context,"Lifecycle Stage=Multi-Agent Coordination, Root Cause=Agent Handoff",0.0429042904290429,0.8666666666666666,13.13,0.039636636931019834,7.0049504950495
 "Lifecycle Stage=Multi-Agent Coordination, Root Cause=Agent Handoff",Substage=Shared Context,0.0429042904290429,0.65,13.129999999999999,0.039636636931019834,2.7157001414427158
-"Substage=Shared Context, repo=mastra-ai/mastra","Lifecycle Stage=Multi-Agent Coordination, Root Cause=Agent Handoff",0.026402640264026403,0.8,12.120000000000001,0.02422420459867769,4.669966996699671
 "Lifecycle Stage=Multi-Agent Coordination, Root Cause=Agent Handoff","Substage=Shared Context, repo=mastra-ai/mastra",0.026402640264026403,0.4,12.120000000000001,0.02422420459867769,1.6116611661166118
-"Root Cause=Agent Handoff, Substage=Shared Context, repo=mastra-ai/mastra",Lifecycle Stage=Multi-Agent Coordination,0.026402640264026403,1.0,11.222222222222223,0.024049929745449793,inf
-"Manifest=Silent Failures, Substage=Shared Context",Lifecycle Stage=Multi-Agent Coordination,0.0231023102310231,1.0,11.222222222222223,0.021043688527268567,inf
-Substage=Handoff Policy,Lifecycle Stage=Multi-Agent Coordination,0.0231023102310231,1.0,11.222222222222223,0.021043688527268567,inf
-"Substage=Shared Context, repo=mastra-ai/mastra",Lifecycle Stage=Multi-Agent Coordination,0.033003300330033,1.0,11.222222222222223,0.03006241218181224,inf
-Substage=Shared Context,Lifecycle Stage=Multi-Agent Coordination,0.04950495049504951,1.0,11.222222222222223,0.045093618272718364,inf
-"Root Cause=Agent Handoff, Substage=Shared Context",Lifecycle Stage=Multi-Agent Coordination,0.0429042904290429,1.0,11.222222222222223,0.03908113583635591,inf
+"Substage=Shared Context, repo=mastra-ai/mastra","Lifecycle Stage=Multi-Agent Coordination, Root Cause=Agent Handoff",0.026402640264026403,0.8,12.120000000000001,0.02422420459867769,4.669966996699671
 Lifecycle Stage=Multi-Agent Coordination,"Root Cause=Agent Handoff, Substage=Shared Context",0.0429042904290429,0.4814814814814815,11.222222222222223,0.03908113583635591,1.845827439886846
 Lifecycle Stage=Multi-Agent Coordination,"Substage=Shared Context, repo=mastra-ai/mastra",0.033003300330033,0.37037037037037035,11.222222222222223,0.03006241218181224,1.5358182877111242
+"Manifest=Silent Failures, Substage=Shared Context",Lifecycle Stage=Multi-Agent Coordination,0.0231023102310231,1.0,11.222222222222223,0.021043688527268567,inf
+"Root Cause=Agent Handoff, Substage=Shared Context",Lifecycle Stage=Multi-Agent Coordination,0.0429042904290429,1.0,11.222222222222223,0.03908113583635591,inf
+"Root Cause=Agent Handoff, Substage=Shared Context, repo=mastra-ai/mastra",Lifecycle Stage=Multi-Agent Coordination,0.026402640264026403,1.0,11.222222222222223,0.024049929745449793,inf
+Substage=Handoff Policy,Lifecycle Stage=Multi-Agent Coordination,0.0231023102310231,1.0,11.222222222222223,0.021043688527268567,inf
+Substage=Shared Context,Lifecycle Stage=Multi-Agent Coordination,0.04950495049504951,1.0,11.222222222222223,0.045093618272718364,inf
+"Substage=Shared Context, repo=mastra-ai/mastra",Lifecycle Stage=Multi-Agent Coordination,0.033003300330033,1.0,11.222222222222223,0.03006241218181224,inf
 Lifecycle Stage=Multi-Agent Coordination,Substage=Shared Context,0.04950495049504951,0.5555555555555556,11.222222222222221,0.045093618272718364,2.1386138613861387
-Substage=Resource Loading,"Lifecycle Stage=Initialization, Manifest=Silent Failures",0.0297029702970297,0.4736842105263158,11.040485829959515,0.027012602250324043,1.8184818481848186
 "Lifecycle Stage=Initialization, Manifest=Silent Failures",Substage=Resource Loading,0.0297029702970297,0.6923076923076923,11.040485829959515,0.027012602250324043,3.046204620462046
+Substage=Resource Loading,"Lifecycle Stage=Initialization, Manifest=Silent Failures",0.0297029702970297,0.4736842105263158,11.040485829959515,0.027012602250324043,1.8184818481848186
 "Lifecycle Stage=Initialization, repo=google-gemini/gemini-cli",Substage=Resource Loading,0.033003300330033,0.6249999999999999,9.967105263157894,0.029692078118702957,2.499449944994499
 Substage=Resource Loading,"Lifecycle Stage=Initialization, repo=google-gemini/gemini-cli",0.033003300330033,0.5263157894736842,9.967105263157894,0.029692078118702957,1.9996332966629995
-Substage=Config or Params,"Lifecycle Stage=Initialization, repo=microsoft/agent-framework",0.0231023102310231,0.35000000000000003,9.64090909090909,0.020706030999139518,1.4826097994414829
 "Lifecycle Stage=Initialization, repo=microsoft/agent-framework",Substage=Config or Params,0.0231023102310231,0.6363636363636362,9.64090909090909,0.020706030999139518,2.5684818481848177
+Substage=Config or Params,"Lifecycle Stage=Initialization, repo=microsoft/agent-framework",0.0231023102310231,0.35000000000000003,9.64090909090909,0.020706030999139518,1.4826097994414829
 "Lifecycle Stage=Initialization, Manifest=Incorrect Output",Substage=Config or Params,0.036303630363036306,0.6111111111111112,9.258333333333335,0.032382446165408627,2.401697312588402
 Substage=Config or Params,"Lifecycle Stage=Initialization, Manifest=Incorrect Output",0.036303630363036306,0.55,9.258333333333335,0.032382446165408627,2.0902090209020905
 Lifecycle Stage=Initialization,Substage=Config or Params,0.066006600660066,0.4545454545454545,6.886363636363636,0.05642148373253166,1.712321232123212
-Substage=Config or Params,Lifecycle Stage=Initialization,0.066006600660066,1.0,6.886363636363636,0.05642148373253166,inf
-"Manifest=Incorrect Output, Substage=Config or Params",Lifecycle Stage=Initialization,0.036303630363036306,1.0,6.886363636363636,0.03103181605289242,inf
-Substage=Resource Loading,Lifecycle Stage=Initialization,0.0627062706270627,1.0,6.886363636363636,0.05360040954590508,inf
-"Substage=Config or Params, repo=microsoft/agent-framework",Lifecycle Stage=Initialization,0.0231023102310231,1.0,6.886363636363636,0.01974751930638608,inf
 Lifecycle Stage=Initialization,Substage=Resource Loading,0.0627062706270627,0.43181818181818177,6.886363636363636,0.05360040954590508,1.6496369636963695
-"Substage=Resource Loading, repo=google-gemini/gemini-cli",Lifecycle Stage=Initialization,0.033003300330033,1.0,6.886363636363636,0.02821074186626583,inf
+"Manifest=Incorrect Output, Substage=Config or Params",Lifecycle Stage=Initialization,0.036303630363036306,1.0,6.886363636363636,0.03103181605289242,inf
 "Manifest=Silent Failures, Substage=Resource Loading",Lifecycle Stage=Initialization,0.0297029702970297,1.0,6.886363636363636,0.02538966767963925,inf
+Substage=Config or Params,Lifecycle Stage=Initialization,0.066006600660066,1.0,6.886363636363636,0.05642148373253166,inf
+"Substage=Config or Params, repo=microsoft/agent-framework",Lifecycle Stage=Initialization,0.0231023102310231,1.0,6.886363636363636,0.01974751930638608,inf
+Substage=Resource Loading,Lifecycle Stage=Initialization,0.0627062706270627,1.0,6.886363636363636,0.05360040954590508,inf
+"Substage=Resource Loading, repo=google-gemini/gemini-cli",Lifecycle Stage=Initialization,0.033003300330033,1.0,6.886363636363636,0.02821074186626583,inf
 "Substage=Result Parsing, repo=mastra-ai/mastra","Lifecycle Stage=Tool Invocation, Manifest=Unhandled Errors",0.026402640264026403,0.8,6.733333333333334,0.02248145606639872,4.405940594059407
+"Lifecycle Stage=Multi-Agent Coordination, Substage=Shared Context","Root Cause=Agent Handoff, repo=mastra-ai/mastra",0.026402640264026403,0.5333333333333333,6.4639999999999995,0.022318073391497564,1.966053748231966
 "Root Cause=Agent Handoff, repo=mastra-ai/mastra","Lifecycle Stage=Multi-Agent Coordination, Substage=Shared Context",0.026402640264026403,0.32,6.4639999999999995,0.022318073391497564,1.3977868375072802
 "Root Cause=Agent Handoff, repo=mastra-ai/mastra",Substage=Shared Context,0.026402640264026403,0.32,6.4639999999999995,0.022318073391497564,1.3977868375072802
-"Lifecycle Stage=Multi-Agent Coordination, Substage=Shared Context","Root Cause=Agent Handoff, repo=mastra-ai/mastra",0.026402640264026403,0.5333333333333333,6.4639999999999995,0.022318073391497564,1.966053748231966
 Substage=Shared Context,"Root Cause=Agent Handoff, repo=mastra-ai/mastra",0.026402640264026403,0.5333333333333333,6.4639999999999995,0.022318073391497564,1.966053748231966
 Root Cause=Execution Order,"Lifecycle Stage=Execution, Manifest=Incorrect Output",0.0297029702970297,0.6,5.864516129032258,0.02463810737509394,2.244224422442244
 "Lifecycle Stage=Tool Invocation, Manifest=Unhandled Errors, repo=mastra-ai/mastra",Substage=Result Parsing,0.026402640264026403,0.5714285714285715,5.585253456221198,0.021675434870219695,2.094609460946095
@@ -50,33 +50,33 @@ Substage=Streaming Failure,"Lifecycle Stage=Execution, Root Cause=Output Pipelin
 "Lifecycle Stage=Tool Invocation, Manifest=Tool Call Errors, repo=mastra-ai/mastra",Substage=Argument Construction,0.026402640264026403,1.0,5.05,0.02117439466718949,inf
 "Lifecycle Stage=Execution, Manifest=Unhandled Errors",Substage=Response Postprocessing,0.026402640264026403,0.36363636363636365,5.008264462809917,0.021130825953882517,1.4573314474304573
 Substage=Response Postprocessing,"Lifecycle Stage=Execution, Manifest=Unhandled Errors",0.026402640264026403,0.36363636363636365,5.008264462809917,0.021130825953882517,1.4573314474304573
-Root Cause=Output Pipeline,"Lifecycle Stage=Execution, Manifest=Silent Failures",0.0429042904290429,0.5909090909090908,4.973484848484848,0.034277685194262,2.154015401540154
 "Lifecycle Stage=Execution, Manifest=Silent Failures",Root Cause=Output Pipeline,0.0429042904290429,0.3611111111111111,4.973484848484848,0.034277685194262,1.4515712440809299
+Root Cause=Output Pipeline,"Lifecycle Stage=Execution, Manifest=Silent Failures",0.0429042904290429,0.5909090909090908,4.973484848484848,0.034277685194262,2.154015401540154
 "Root Cause=Agent Handoff, repo=mastra-ai/mastra",Lifecycle Stage=Multi-Agent Coordination,0.036303630363036306,0.44000000000000006,4.937777777777779,0.028951409992484398,1.6265912305516268
 Lifecycle Stage=Multi-Agent Coordination,"Root Cause=Agent Handoff, repo=mastra-ai/mastra",0.036303630363036306,0.40740740740740744,4.937777777777778,0.028951409992484398,1.5482673267326734
-Substage=Shared Context,Root Cause=Agent Handoff,0.0429042904290429,0.8666666666666666,4.862962962962963,0.034081625984380616,6.16336633663366
 "Lifecycle Stage=Multi-Agent Coordination, Substage=Shared Context",Root Cause=Agent Handoff,0.0429042904290429,0.8666666666666666,4.862962962962963,0.034081625984380616,6.16336633663366
+Substage=Shared Context,Root Cause=Agent Handoff,0.0429042904290429,0.8666666666666666,4.862962962962963,0.034081625984380616,6.16336633663366
 Substage=Output Integrity,"Lifecycle Stage=Execution, Manifest=Silent Failures",0.026402640264026403,0.5714285714285715,4.80952380952381,0.020912982387347647,2.0561056105610565
 "Lifecycle Stage=Multi-Agent Coordination, repo=mastra-ai/mastra",Root Cause=Agent Handoff,0.036303630363036306,0.8461538461538463,4.747863247863249,0.028657321177662322,5.341584158415846
-"Substage=Argument Construction, repo=mastra-ai/mastra","Lifecycle Stage=Tool Invocation, Manifest=Tool Call Errors",0.026402640264026403,0.32,4.6171428571428565,0.02068424664248603,1.3686662783925452
 "Lifecycle Stage=Tool Invocation, Manifest=Tool Call Errors","Substage=Argument Construction, repo=mastra-ai/mastra",0.026402640264026403,0.38095238095238093,4.6171428571428565,0.02068424664248603,1.482102056359482
+"Substage=Argument Construction, repo=mastra-ai/mastra","Lifecycle Stage=Tool Invocation, Manifest=Tool Call Errors",0.026402640264026403,0.32,4.6171428571428565,0.02068424664248603,1.3686662783925452
 "Lifecycle Stage=Tool Invocation, Manifest=Unhandled Errors",Substage=Result Parsing,0.056105610561056105,0.4722222222222222,4.615591397849462,0.04394993954841028,1.7008858780614904
 Substage=Result Parsing,"Lifecycle Stage=Tool Invocation, Manifest=Unhandled Errors",0.056105610561056105,0.5483870967741935,4.615591397849462,0.04394993954841028,1.9512022630834511
-"Substage=Shared Context, repo=mastra-ai/mastra",Root Cause=Agent Handoff,0.026402640264026403,0.8,4.488888888888889,0.02052086396758488,4.10891089108911
-"Manifest=Tool Call Errors, repo=mastra-ai/mastra","Lifecycle Stage=Tool Invocation, Substage=Argument Construction",0.026402640264026403,0.888888888888889,4.488888888888889,0.020520863967584877,7.2178217821782225
 "Lifecycle Stage=Multi-Agent Coordination, Substage=Shared Context, repo=mastra-ai/mastra",Root Cause=Agent Handoff,0.026402640264026403,0.8,4.488888888888889,0.02052086396758488,4.10891089108911
+"Manifest=Tool Call Errors, repo=mastra-ai/mastra","Lifecycle Stage=Tool Invocation, Substage=Argument Construction",0.026402640264026403,0.888888888888889,4.488888888888889,0.020520863967584877,7.2178217821782225
 "Manifest=Tool Call Errors, repo=mastra-ai/mastra",Substage=Argument Construction,0.026402640264026403,0.888888888888889,4.488888888888889,0.020520863967584877,7.2178217821782225
+"Substage=Shared Context, repo=mastra-ai/mastra",Root Cause=Agent Handoff,0.026402640264026403,0.8,4.488888888888889,0.02052086396758488,4.10891089108911
 Root Cause=Output Constraints,"Lifecycle Stage=Tool Invocation, repo=mastra-ai/mastra",0.0297029702970297,0.5294117647058824,4.455882352941177,0.02303695716106264,1.8725247524752475
 "Lifecycle Stage=Execution, repo=mastra-ai/mastra",Substage=Response Postprocessing,0.04950495049504951,0.3191489361702128,4.395551257253385,0.03824243810519666,1.362108085808581
 Substage=Response Postprocessing,"Lifecycle Stage=Execution, repo=mastra-ai/mastra",0.04950495049504951,0.6818181818181818,4.395551257253385,0.03824243810519666,2.655351249410655
-Substage=Streaming Failure,Root Cause=Output Pipeline,0.033003300330033,0.31249999999999994,4.303977272727272,0.025335206788005528,1.348934893489349
-Root Cause=Output Pipeline,Substage=Streaming Failure,0.033003300330033,0.4545454545454545,4.303977272727272,0.025335206788005528,1.6397139713971396
 "Lifecycle Stage=Execution, Substage=Streaming Failure",Root Cause=Output Pipeline,0.033003300330033,0.31249999999999994,4.303977272727272,0.025335206788005528,1.348934893489349
 Root Cause=Output Pipeline,"Lifecycle Stage=Execution, Substage=Streaming Failure",0.033003300330033,0.4545454545454545,4.303977272727272,0.025335206788005528,1.6397139713971396
-"Manifest=Tool Call Errors, Substage=Argument Construction","Lifecycle Stage=Tool Invocation, repo=mastra-ai/mastra",0.026402640264026403,0.5,4.208333333333334,0.02012874554782211,1.7623762376237624
+Root Cause=Output Pipeline,Substage=Streaming Failure,0.033003300330033,0.4545454545454545,4.303977272727272,0.025335206788005528,1.6397139713971396
+Substage=Streaming Failure,Root Cause=Output Pipeline,0.033003300330033,0.31249999999999994,4.303977272727272,0.025335206788005528,1.348934893489349
 "Lifecycle Stage=Execution, repo=microsoft/agent-framework",Substage=Streaming Failure,0.026402640264026403,0.4444444444444445,4.208333333333334,0.02012874554782211,1.60990099009901
-Root Cause=Agent Handoff,Lifecycle Stage=Multi-Agent Coordination,0.066006600660066,0.37037037037037035,4.156378600823046,0.05012580465967388,1.446709376820035
+"Manifest=Tool Call Errors, Substage=Argument Construction","Lifecycle Stage=Tool Invocation, repo=mastra-ai/mastra",0.026402640264026403,0.5,4.208333333333334,0.02012874554782211,1.7623762376237624
 Lifecycle Stage=Multi-Agent Coordination,Root Cause=Agent Handoff,0.066006600660066,0.7407407407407407,4.156378600823046,0.05012580465967388,3.1697312588401694
+Root Cause=Agent Handoff,Lifecycle Stage=Multi-Agent Coordination,0.066006600660066,0.37037037037037035,4.156378600823046,0.05012580465967388,1.446709376820035
 "Lifecycle Stage=Execution, Root Cause=Branch Logic",Substage=Streaming Failure,0.033003300330033,0.4347826086956521,4.116847826086956,0.024986657081549735,1.5823813150545822
 Substage=Streaming Failure,"Lifecycle Stage=Execution, Root Cause=Branch Logic",0.033003300330033,0.31249999999999994,4.116847826086955,0.024986657081549735,1.344134413441344
 "Lifecycle Stage=Execution, repo=microsoft/semantic-kernel",Substage=Streaming Failure,0.0297029702970297,0.4285714285714285,4.0580357142857135,0.022383426461458026,1.5651815181518152
@@ -98,63 +98,63 @@ Substage=Argument Construction,"Lifecycle Stage=Tool Invocation, repo=mastra-ai/
 Substage=Streaming Failure,"Lifecycle Stage=Execution, Manifest=Silent Failures",0.0429042904290429,0.40625,3.4192708333333335,0.03035650099663432,1.4841063053673789
 "Lifecycle Stage=Execution, Manifest=Silent Failures",Substage=Streaming Failure,0.0429042904290429,0.3611111111111111,3.419270833333333,0.03035650099663432,1.399913904433922
 "Lifecycle Stage=Execution, Root Cause=Execution Order",Manifest=Incorrect Output,0.0297029702970297,0.8181818181818181,3.3501228501228497,0.020836737139060438,4.156765676567655
-Root Cause=State Management,Substage=Orchestration Error,0.0231023102310231,0.3888888888888889,3.2731481481481484,0.016044178675293272,1.4419441944194418
 Root Cause=State Management,"Lifecycle Stage=Execution, Substage=Orchestration Error",0.0231023102310231,0.3888888888888889,3.2731481481481484,0.016044178675293272,1.4419441944194418
-Substage=Orchestration Error,"Lifecycle Stage=Execution, Manifest=Incorrect Output",0.039603960396039604,0.33333333333333337,3.2580645161290325,0.027448289383393786,1.3465346534653466
+Root Cause=State Management,Substage=Orchestration Error,0.0231023102310231,0.3888888888888889,3.2731481481481484,0.016044178675293272,1.4419441944194418
 "Lifecycle Stage=Execution, Manifest=Incorrect Output",Substage=Orchestration Error,0.039603960396039604,0.3870967741935484,3.2580645161290325,0.027448289383393786,1.4377279833246481
+Substage=Orchestration Error,"Lifecycle Stage=Execution, Manifest=Incorrect Output",0.039603960396039604,0.33333333333333337,3.2580645161290325,0.027448289383393786,1.3465346534653466
 "Lifecycle Stage=Tool Invocation, Root Cause=Data Transformation",Substage=Argument Construction,0.0297029702970297,0.6428571428571429,3.2464285714285714,0.020553540502565106,2.2455445544554458
-Manifest=Tool Call Errors,Substage=Argument Construction,0.052805280528052806,0.64,3.2319999999999998,0.03646701303793746,2.227722772277228
 Manifest=Tool Call Errors,"Lifecycle Stage=Tool Invocation, Substage=Argument Construction",0.052805280528052806,0.64,3.2319999999999998,0.03646701303793746,2.227722772277228
+Manifest=Tool Call Errors,Substage=Argument Construction,0.052805280528052806,0.64,3.2319999999999998,0.03646701303793746,2.227722772277228
 "Lifecycle Stage=Tool Invocation, Manifest=Incorrect Output",Substage=Argument Construction,0.033003300330033,0.6249999999999999,3.156249999999999,0.022546809136359175,2.1386138613861383
-"Substage=Result Parsing, repo=mastra-ai/mastra",Manifest=Unhandled Errors,0.026402640264026403,0.8,3.1480519480519478,0.018015662952433856,3.72937293729373
 "Lifecycle Stage=Tool Invocation, Substage=Result Parsing, repo=mastra-ai/mastra",Manifest=Unhandled Errors,0.026402640264026403,0.8,3.1480519480519478,0.018015662952433856,3.72937293729373
+"Substage=Result Parsing, repo=mastra-ai/mastra",Manifest=Unhandled Errors,0.026402640264026403,0.8,3.1480519480519478,0.018015662952433856,3.72937293729373
 "Lifecycle Stage=Tool Invocation, Manifest=Silent Failures",Substage=Result Parsing,0.026402640264026403,0.32,3.127741935483871,0.017961202060800138,1.3201320132013201
 Lifecycle Stage=Tool Invocation,Substage=Argument Construction,0.19801980198019803,0.5940594059405941,3.0000000000000004,0.13201320132013203,1.9756097560975614
 Lifecycle Stage=Tool Invocation,Substage=Result Parsing,0.10231023102310231,0.306930693069307,3.0000000000000004,0.06820682068206821,1.2952380952380953
-Substage=Result Parsing,Lifecycle Stage=Tool Invocation,0.10231023102310231,1.0,3.0,0.06820682068206821,inf
-"Root Cause=Data Transformation, Substage=Argument Construction",Lifecycle Stage=Tool Invocation,0.0297029702970297,1.0,3.0,0.019801980198019802,inf
-Substage=Tool Discovery,Lifecycle Stage=Tool Invocation,0.026402640264026403,1.0,3.0,0.017601760176017604,inf
-"Root Cause=Agent Handoff, Substage=Argument Construction",Lifecycle Stage=Tool Invocation,0.036303630363036306,1.0,3.0,0.024202420242024205,inf
-"Manifest=Silent Failures, Substage=Result Parsing",Lifecycle Stage=Tool Invocation,0.026402640264026403,1.0,3.0,0.017601760176017604,inf
-"Substage=Argument Construction, repo=langgenius/dify",Lifecycle Stage=Tool Invocation,0.039603960396039604,1.0,3.0,0.026402640264026403,inf
+"Manifest=Incorrect Output, Substage=Argument Construction",Lifecycle Stage=Tool Invocation,0.033003300330033,1.0,3.0,0.022002200220022,inf
 "Manifest=Silent Failures, Substage=Argument Construction",Lifecycle Stage=Tool Invocation,0.0462046204620462,1.0,3.0,0.030803080308030802,inf
-"Substage=Result Parsing, repo=mastra-ai/mastra",Lifecycle Stage=Tool Invocation,0.033003300330033,1.0,3.0,0.022002200220022,inf
-"Substage=Result Parsing, repo=google-gemini/gemini-cli",Lifecycle Stage=Tool Invocation,0.0231023102310231,1.0,3.0,0.015401540154015401,inf
+"Manifest=Silent Failures, Substage=Result Parsing",Lifecycle Stage=Tool Invocation,0.026402640264026403,1.0,3.0,0.017601760176017604,inf
 "Manifest=Tool Call Errors, Substage=Argument Construction",Lifecycle Stage=Tool Invocation,0.052805280528052806,1.0,3.0,0.03520352035203521,inf
 "Manifest=Tool Call Errors, Substage=Argument Construction, repo=mastra-ai/mastra",Lifecycle Stage=Tool Invocation,0.026402640264026403,1.0,3.0,0.017601760176017604,inf
+"Manifest=Unhandled Errors, Substage=Argument Construction",Lifecycle Stage=Tool Invocation,0.056105610561056105,1.0,3.0,0.0374037403740374,inf
 "Manifest=Unhandled Errors, Substage=Result Parsing",Lifecycle Stage=Tool Invocation,0.056105610561056105,1.0,3.0,0.0374037403740374,inf
 "Manifest=Unhandled Errors, Substage=Result Parsing, repo=mastra-ai/mastra",Lifecycle Stage=Tool Invocation,0.026402640264026403,1.0,3.0,0.017601760176017604,inf
-Substage=Argument Construction,Lifecycle Stage=Tool Invocation,0.19801980198019803,1.0,3.0,0.13201320132013203,inf
-"Manifest=Unhandled Errors, Substage=Argument Construction",Lifecycle Stage=Tool Invocation,0.056105610561056105,1.0,3.0,0.0374037403740374,inf
-"Substage=Argument Construction, repo=mastra-ai/mastra",Lifecycle Stage=Tool Invocation,0.08250825082508251,1.0,3.0,0.05500550055005501,inf
-"Manifest=Incorrect Output, Substage=Argument Construction",Lifecycle Stage=Tool Invocation,0.033003300330033,1.0,3.0,0.022002200220022,inf
+"Root Cause=Agent Handoff, Substage=Argument Construction",Lifecycle Stage=Tool Invocation,0.036303630363036306,1.0,3.0,0.024202420242024205,inf
+"Root Cause=Data Transformation, Substage=Argument Construction",Lifecycle Stage=Tool Invocation,0.0297029702970297,1.0,3.0,0.019801980198019802,inf
 "Root Cause=Tool Schema, Substage=Argument Construction",Lifecycle Stage=Tool Invocation,0.033003300330033,1.0,3.0,0.022002200220022,inf
+Substage=Argument Construction,Lifecycle Stage=Tool Invocation,0.19801980198019803,1.0,3.0,0.13201320132013203,inf
 "Substage=Argument Construction, repo=google-gemini/gemini-cli",Lifecycle Stage=Tool Invocation,0.036303630363036306,1.0,3.0,0.024202420242024205,inf
+"Substage=Argument Construction, repo=langgenius/dify",Lifecycle Stage=Tool Invocation,0.039603960396039604,1.0,3.0,0.026402640264026403,inf
+"Substage=Argument Construction, repo=mastra-ai/mastra",Lifecycle Stage=Tool Invocation,0.08250825082508251,1.0,3.0,0.05500550055005501,inf
+Substage=Result Parsing,Lifecycle Stage=Tool Invocation,0.10231023102310231,1.0,3.0,0.06820682068206821,inf
+"Substage=Result Parsing, repo=google-gemini/gemini-cli",Lifecycle Stage=Tool Invocation,0.0231023102310231,1.0,3.0,0.015401540154015401,inf
+"Substage=Result Parsing, repo=mastra-ai/mastra",Lifecycle Stage=Tool Invocation,0.033003300330033,1.0,3.0,0.022002200220022,inf
+Substage=Tool Discovery,Lifecycle Stage=Tool Invocation,0.026402640264026403,1.0,3.0,0.017601760176017604,inf
 "Lifecycle Stage=Tool Invocation, repo=google-gemini/gemini-cli",Substage=Result Parsing,0.0231023102310231,0.3043478260869565,2.974754558204768,0.015336187084054938,1.2904290429042904
 "Lifecycle Stage=Execution, Root Cause=Branch Logic",Substage=Orchestration Error,0.026402640264026403,0.34782608695652173,2.927536231884058,0.01738391660948273,1.351155115511551
-Substage=Output Integrity,Lifecycle Stage=Execution,0.0462046204620462,1.0,2.8317757009345796,0.029888137328584342,inf
-Substage=Streaming Failure,Lifecycle Stage=Execution,0.10561056105610561,1.0,2.8317757009345796,0.06831574246533564,inf
-"Substage=Response Postprocessing, repo=mastra-ai/mastra",Lifecycle Stage=Execution,0.04950495049504951,1.0,2.8317757009345796,0.032023004280626086,inf
+"Manifest=Incorrect Output, Root Cause=Execution Order",Lifecycle Stage=Execution,0.0297029702970297,1.0,2.8317757009345796,0.019213802568375647,inf
+"Manifest=Incorrect Output, Substage=Orchestration Error",Lifecycle Stage=Execution,0.039603960396039604,1.0,2.8317757009345796,0.025618403424500866,inf
+"Manifest=Incorrect Output, Substage=Response Postprocessing",Lifecycle Stage=Execution,0.026402640264026403,1.0,2.8317757009345796,0.01707893561633391,inf
+"Manifest=Incorrect Output, Substage=Streaming Failure",Lifecycle Stage=Execution,0.0231023102310231,1.0,2.8317757009345796,0.014944068664292171,inf
+"Manifest=Silent Failures, Substage=Orchestration Error",Lifecycle Stage=Execution,0.026402640264026403,1.0,2.8317757009345796,0.01707893561633391,inf
+"Manifest=Silent Failures, Substage=Output Integrity",Lifecycle Stage=Execution,0.026402640264026403,1.0,2.8317757009345796,0.01707893561633391,inf
+"Manifest=Silent Failures, Substage=Streaming Failure",Lifecycle Stage=Execution,0.0429042904290429,1.0,2.8317757009345796,0.027753270376542606,inf
+"Manifest=Unhandled Errors, Substage=Response Postprocessing",Lifecycle Stage=Execution,0.026402640264026403,1.0,2.8317757009345796,0.01707893561633391,inf
+"Root Cause=Branch Logic, Substage=Orchestration Error",Lifecycle Stage=Execution,0.026402640264026403,1.0,2.8317757009345796,0.01707893561633391,inf
+"Root Cause=Branch Logic, Substage=Streaming Failure",Lifecycle Stage=Execution,0.033003300330033,1.0,2.8317757009345796,0.021348669520417387,inf
+"Root Cause=Output Pipeline, Substage=Streaming Failure",Lifecycle Stage=Execution,0.033003300330033,1.0,2.8317757009345796,0.021348669520417387,inf
+"Root Cause=State Management, Substage=Orchestration Error",Lifecycle Stage=Execution,0.0231023102310231,1.0,2.8317757009345796,0.014944068664292171,inf
 Substage=Orchestration Error,Lifecycle Stage=Execution,0.1188118811881188,1.0,2.8317757009345796,0.07685521027350259,inf
 "Substage=Orchestration Error, repo=google-gemini/gemini-cli",Lifecycle Stage=Execution,0.0297029702970297,1.0,2.8317757009345796,0.019213802568375647,inf
-"Root Cause=Output Pipeline, Substage=Streaming Failure",Lifecycle Stage=Execution,0.033003300330033,1.0,2.8317757009345796,0.021348669520417387,inf
-"Manifest=Incorrect Output, Substage=Response Postprocessing",Lifecycle Stage=Execution,0.026402640264026403,1.0,2.8317757009345796,0.01707893561633391,inf
-"Manifest=Silent Failures, Substage=Output Integrity",Lifecycle Stage=Execution,0.026402640264026403,1.0,2.8317757009345796,0.01707893561633391,inf
-"Manifest=Unhandled Errors, Substage=Response Postprocessing",Lifecycle Stage=Execution,0.026402640264026403,1.0,2.8317757009345796,0.01707893561633391,inf
-"Substage=Orchestration Error, repo=microsoft/semantic-kernel",Lifecycle Stage=Execution,0.033003300330033,1.0,2.8317757009345796,0.021348669520417387,inf
 "Substage=Orchestration Error, repo=mastra-ai/mastra",Lifecycle Stage=Execution,0.033003300330033,1.0,2.8317757009345796,0.021348669520417387,inf
-"Manifest=Incorrect Output, Root Cause=Execution Order",Lifecycle Stage=Execution,0.0297029702970297,1.0,2.8317757009345796,0.019213802568375647,inf
+"Substage=Orchestration Error, repo=microsoft/semantic-kernel",Lifecycle Stage=Execution,0.033003300330033,1.0,2.8317757009345796,0.021348669520417387,inf
+Substage=Output Integrity,Lifecycle Stage=Execution,0.0462046204620462,1.0,2.8317757009345796,0.029888137328584342,inf
 Substage=Response Postprocessing,Lifecycle Stage=Execution,0.07260726072607261,1.0,2.8317757009345796,0.04696707294491825,inf
-"Substage=Streaming Failure, repo=microsoft/semantic-kernel",Lifecycle Stage=Execution,0.0297029702970297,1.0,2.8317757009345796,0.019213802568375647,inf
-"Manifest=Incorrect Output, Substage=Orchestration Error",Lifecycle Stage=Execution,0.039603960396039604,1.0,2.8317757009345796,0.025618403424500866,inf
-"Substage=Streaming Failure, repo=microsoft/agent-framework",Lifecycle Stage=Execution,0.026402640264026403,1.0,2.8317757009345796,0.01707893561633391,inf
+"Substage=Response Postprocessing, repo=mastra-ai/mastra",Lifecycle Stage=Execution,0.04950495049504951,1.0,2.8317757009345796,0.032023004280626086,inf
+Substage=Streaming Failure,Lifecycle Stage=Execution,0.10561056105610561,1.0,2.8317757009345796,0.06831574246533564,inf
 "Substage=Streaming Failure, repo=mastra-ai/mastra",Lifecycle Stage=Execution,0.0462046204620462,1.0,2.8317757009345796,0.029888137328584342,inf
-"Root Cause=State Management, Substage=Orchestration Error",Lifecycle Stage=Execution,0.0231023102310231,1.0,2.8317757009345796,0.014944068664292171,inf
-"Root Cause=Branch Logic, Substage=Streaming Failure",Lifecycle Stage=Execution,0.033003300330033,1.0,2.8317757009345796,0.021348669520417387,inf
-"Root Cause=Branch Logic, Substage=Orchestration Error",Lifecycle Stage=Execution,0.026402640264026403,1.0,2.8317757009345796,0.01707893561633391,inf
-"Manifest=Silent Failures, Substage=Orchestration Error",Lifecycle Stage=Execution,0.026402640264026403,1.0,2.8317757009345796,0.01707893561633391,inf
-"Manifest=Incorrect Output, Substage=Streaming Failure",Lifecycle Stage=Execution,0.0231023102310231,1.0,2.8317757009345796,0.014944068664292171,inf
-"Manifest=Silent Failures, Substage=Streaming Failure",Lifecycle Stage=Execution,0.0429042904290429,1.0,2.8317757009345796,0.027753270376542606,inf
+"Substage=Streaming Failure, repo=microsoft/agent-framework",Lifecycle Stage=Execution,0.026402640264026403,1.0,2.8317757009345796,0.01707893561633391,inf
+"Substage=Streaming Failure, repo=microsoft/semantic-kernel",Lifecycle Stage=Execution,0.0297029702970297,1.0,2.8317757009345796,0.019213802568375647,inf
 Lifecycle Stage=Execution,Substage=Orchestration Error,0.1188118811881188,0.3364485981308411,2.831775700934579,0.07685521027350259,1.3279877283502999
 "Lifecycle Stage=Tool Invocation, Manifest=Silent Failures",Substage=Argument Construction,0.0462046204620462,0.5599999999999999,2.8279999999999994,0.029866352971930854,1.8226822682268224
 Substage=Streaming Failure,"Lifecycle Stage=Execution, repo=mastra-ai/mastra",0.0462046204620462,0.43749999999999994,2.820478723404255,0.02982278425862388,1.502016868353502
@@ -166,18 +166,18 @@ Root Cause=Output Pipeline,Manifest=Silent Failures,0.052805280528052806,0.72727
 Manifest=Tool Call Errors,Lifecycle Stage=Tool Invocation,0.06930693069306931,0.8400000000000001,2.5200000000000005,0.04180418041804181,4.16666666666667
 "Lifecycle Stage=Execution, Root Cause=Output Pipeline",Manifest=Silent Failures,0.0429042904290429,0.7222222222222222,2.5153256704980844,0.02584713916936248,2.566336633663366
 "Root Cause=Output Pipeline, repo=mastra-ai/mastra",Lifecycle Stage=Execution,0.0231023102310231,0.8749999999999999,2.477803738317757,0.013778605583330609,5.174917491749171
-Substage=Config or Params,repo=microsoft/agent-framework,0.0231023102310231,0.35000000000000003,2.466279069767442,0.013735036870023636,1.3201320132013203
 "Lifecycle Stage=Initialization, Substage=Config or Params",repo=microsoft/agent-framework,0.0231023102310231,0.35000000000000003,2.466279069767442,0.013735036870023636,1.3201320132013203
+Substage=Config or Params,repo=microsoft/agent-framework,0.0231023102310231,0.35000000000000003,2.466279069767442,0.013735036870023636,1.3201320132013203
 Root Cause=Execution Order,Manifest=Incorrect Output,0.0297029702970297,0.6,2.4567567567567563,0.017612652354344345,1.8894389438943893
 "Lifecycle Stage=Tool Invocation, repo=google-gemini/gemini-cli",Substage=Argument Construction,0.036303630363036306,0.4782608695652174,2.4152173913043478,0.021272424272130185,1.5371287128712872
 "Lifecycle Stage=Tool Invocation, Manifest=Unhandled Errors",Substage=Argument Construction,0.056105610561056105,0.4722222222222222,2.384722222222222,0.03257850537529,1.5195414278269932
-Substage=Resource Loading,repo=google-gemini/gemini-cli,0.033003300330033,0.5263157894736842,2.3802042419481535,0.01913755732008844,1.6442977631096443
 "Lifecycle Stage=Initialization, Substage=Resource Loading",repo=google-gemini/gemini-cli,0.033003300330033,0.5263157894736842,2.3802042419481535,0.01913755732008844,1.6442977631096443
+Substage=Resource Loading,repo=google-gemini/gemini-cli,0.033003300330033,0.5263157894736842,2.3802042419481535,0.01913755732008844,1.6442977631096443
 Root Cause=Output Pipeline,Lifecycle Stage=Execution,0.0594059405940594,0.8181818181818181,2.316907391673747,0.033765752812905045,3.557755775577557
 "Manifest=Silent Failures, Root Cause=Output Pipeline",Lifecycle Stage=Execution,0.0429042904290429,0.8125,2.3008177570093458,0.02425688113365792,3.4499449944994502
-Root Cause=Tool Schema,Substage=Argument Construction,0.033003300330033,0.4545454545454545,2.295454545454545,0.018625624938731492,1.4702970297029703
 "Manifest=Incorrect Output, repo=google-gemini/gemini-cli",Lifecycle Stage=Initialization,0.026402640264026403,0.3333333333333333,2.295454545454545,0.014900499950985196,1.282178217821782
 Root Cause=Tool Schema,"Lifecycle Stage=Tool Invocation, Substage=Argument Construction",0.033003300330033,0.4545454545454545,2.295454545454545,0.018625624938731492,1.4702970297029703
+Root Cause=Tool Schema,Substage=Argument Construction,0.033003300330033,0.4545454545454545,2.295454545454545,0.018625624938731492,1.4702970297029703
 Root Cause=Configuration,repo=google-gemini/gemini-cli,0.026402640264026403,0.5,2.261194029850746,0.0147262250977573,1.5577557755775577
 "Lifecycle Stage=Initialization, Substage=Config or Params",Manifest=Incorrect Output,0.036303630363036306,0.55,2.2520270270270273,0.020183206439455828,1.6795012834616796
 Substage=Config or Params,Manifest=Incorrect Output,0.036303630363036306,0.55,2.2520270270270273,0.020183206439455828,1.6795012834616796
@@ -191,28 +191,28 @@ Substage=Result Parsing,Manifest=Unhandled Errors,0.056105610561056105,0.5483870
 "Lifecycle Stage=Execution, Root Cause=Branch Logic",repo=microsoft/semantic-kernel,0.0231023102310231,0.3043478260869565,2.144590495449949,0.012329945865873715,1.2334983498349834
 "Lifecycle Stage=Execution, Root Cause=Agent Handoff",repo=mastra-ai/mastra,0.0231023102310231,0.7777777777777778,2.1231231231231233,0.01222102408260628,2.851485148514852
 "Manifest=Incorrect Output, Root Cause=Branch Logic",repo=google-gemini/gemini-cli,0.0231023102310231,0.4666666666666666,2.1104477611940293,0.012155671012645817,1.4603960396039601
-repo=langgenius/dify,Substage=Argument Construction,0.039603960396039604,0.41379310344827586,2.089655172413793,0.020651570107505797,1.3680838672102504
 repo=langgenius/dify,"Lifecycle Stage=Tool Invocation, Substage=Argument Construction",0.039603960396039604,0.41379310344827586,2.089655172413793,0.020651570107505797,1.3680838672102504
+repo=langgenius/dify,Substage=Argument Construction,0.039603960396039604,0.41379310344827586,2.089655172413793,0.020651570107505797,1.3680838672102504
 Root Cause=Execution Order,Lifecycle Stage=Execution,0.036303630363036306,0.7333333333333334,2.0766355140186916,0.018821684148612884,2.4257425742574266
 "Manifest=Silent Failures, Root Cause=Branch Logic",Lifecycle Stage=Execution,0.026402640264026403,0.7272727272727273,2.0594732370433304,0.013582546373449226,2.3718371837183723
-Substage=Streaming Failure,Root Cause=Branch Logic,0.033003300330033,0.31249999999999994,2.0584239130434776,0.016970013833066473,1.2337233723372336
 "Lifecycle Stage=Execution, Substage=Streaming Failure",Root Cause=Branch Logic,0.033003300330033,0.31249999999999994,2.0584239130434776,0.016970013833066473,1.2337233723372336
+Substage=Streaming Failure,Root Cause=Branch Logic,0.033003300330033,0.31249999999999994,2.0584239130434776,0.016970013833066473,1.2337233723372336
 Root Cause=Output Pipeline,"Lifecycle Stage=Execution, repo=mastra-ai/mastra",0.0231023102310231,0.3181818181818181,2.0512572533849127,0.011839797841170254,1.239163916391639
-"Lifecycle Stage=Initialization, repo=google-gemini/gemini-cli",Manifest=Incorrect Output,0.026402640264026403,0.5,2.0472972972972974,0.013506301125162021,1.5115511551155114
 "Lifecycle Stage=Execution, repo=google-gemini/gemini-cli",Manifest=Incorrect Output,0.0231023102310231,0.5,2.0472972972972974,0.011818013484516767,1.5115511551155114
+"Lifecycle Stage=Initialization, repo=google-gemini/gemini-cli",Manifest=Incorrect Output,0.026402640264026403,0.5,2.0472972972972974,0.013506301125162021,1.5115511551155114
 Root Cause=Configuration,Manifest=Incorrect Output,0.026402640264026403,0.5,2.0472972972972974,0.013506301125162021,1.5115511551155114
 "Manifest=Silent Failures, repo=mastra-ai/mastra",Root Cause=Agent Handoff,0.0429042904290429,0.3611111111111111,2.0262345679012346,0.021729895761853413,1.286267757210504
 "Lifecycle Stage=Initialization, Manifest=Incorrect Output",repo=google-gemini/gemini-cli,0.026402640264026403,0.4444444444444445,2.009950248756219,0.013266673201973663,1.401980198019802
-Substage=Output Integrity,Manifest=Silent Failures,0.026402640264026403,0.5714285714285715,1.990147783251232,0.013135967062052742,1.6633663366336635
 "Lifecycle Stage=Execution, Substage=Output Integrity",Manifest=Silent Failures,0.026402640264026403,0.5714285714285715,1.990147783251232,0.013135967062052742,1.6633663366336635
+Substage=Output Integrity,Manifest=Silent Failures,0.026402640264026403,0.5714285714285715,1.990147783251232,0.013135967062052742,1.6633663366336635
 Root Cause=Output Constraints,Lifecycle Stage=Tool Invocation,0.036303630363036306,0.6470588235294118,1.9411764705882355,0.017601760176017604,1.8888888888888893
 Root Cause=Output Constraints,repo=mastra-ai/mastra,0.039603960396039604,0.7058823529411765,1.9268680445151034,0.019050419893474498,2.154455445544555
 "Lifecycle Stage=Multi-Agent Coordination, Manifest=Silent Failures",repo=mastra-ai/mastra,0.0231023102310231,0.7000000000000001,1.910810810810811,0.011011992288337744,2.112211221122113
 Root Cause=Tool Schema,Lifecycle Stage=Tool Invocation,0.0462046204620462,0.6363636363636362,1.9090909090909087,0.022002200220022,1.833333333333333
 "Lifecycle Stage=Multi-Agent Coordination, repo=mastra-ai/mastra",Manifest=Silent Failures,0.0231023102310231,0.5384615384615384,1.8753315649867375,0.01078325654347613,1.5445544554455444
 Root Cause=Data Access,Manifest=Unhandled Errors,0.033003300330033,0.4761904761904761,1.8738404452690163,0.015390647975688652,1.4239423942394234
-Substage=Response Postprocessing,repo=mastra-ai/mastra,0.04950495049504951,0.6818181818181818,1.861179361179361,0.02290625102114172,1.9915134370579912
 "Lifecycle Stage=Execution, Substage=Response Postprocessing",repo=mastra-ai/mastra,0.04950495049504951,0.6818181818181818,1.861179361179361,0.02290625102114172,1.9915134370579912
+Substage=Response Postprocessing,repo=mastra-ai/mastra,0.04950495049504951,0.6818181818181818,1.861179361179361,0.02290625102114172,1.9915134370579912
 "Lifecycle Stage=Multi-Agent Coordination, Substage=Shared Context",repo=mastra-ai/mastra,0.033003300330033,0.6666666666666665,1.8198198198198194,0.014867823416004962,1.9009900990099002
 Substage=Shared Context,repo=mastra-ai/mastra,0.033003300330033,0.6666666666666665,1.8198198198198194,0.014867823416004962,1.9009900990099002
 "Root Cause=Agent Handoff, repo=mastra-ai/mastra",Manifest=Silent Failures,0.0429042904290429,0.52,1.811034482758621,0.01921380256837565,1.4851485148514851
@@ -223,8 +223,8 @@ Root Cause=State Management,Lifecycle Stage=Execution,0.036303630363036306,0.611
 "Lifecycle Stage=Multi-Agent Coordination, Root Cause=Agent Handoff, Substage=Shared Context",repo=mastra-ai/mastra,0.026402640264026403,0.6153846153846154,1.67983367983368,0.01068522693853544,1.6475247524752477
 "Root Cause=Agent Handoff, Substage=Shared Context",repo=mastra-ai/mastra,0.026402640264026403,0.6153846153846154,1.67983367983368,0.01068522693853544,1.6475247524752477
 Lifecycle Stage=Initialization,Manifest=Incorrect Output,0.0594059405940594,0.40909090909090906,1.6750614250614249,0.023941007962182348,1.2790048235592788
-Substage=Resource Loading,Manifest=Silent Failures,0.0297029702970297,0.4736842105263158,1.6497277676951,0.01169819952292259,1.3544554455445545
 "Lifecycle Stage=Initialization, Substage=Resource Loading",Manifest=Silent Failures,0.0297029702970297,0.4736842105263158,1.6497277676951,0.01169819952292259,1.3544554455445545
+Substage=Resource Loading,Manifest=Silent Failures,0.0297029702970297,0.4736842105263158,1.6497277676951,0.01169819952292259,1.3544554455445545
 Lifecycle Stage=Initialization,repo=google-gemini/gemini-cli,0.052805280528052806,0.36363636363636365,1.644504748982361,0.020695138820812774,1.223950966525224
 "Lifecycle Stage=Multi-Agent Coordination, Substage=Shared Context",Manifest=Silent Failures,0.0231023102310231,0.4666666666666666,1.625287356321839,0.008888017514622749,1.3366336633663363
 Substage=Shared Context,Manifest=Silent Failures,0.0231023102310231,0.4666666666666666,1.625287356321839,0.008888017514622749,1.3366336633663363
@@ -238,8 +238,8 @@ Root Cause=API Call,Lifecycle Stage=Tool Invocation,0.026402640264026403,0.53333
 Root Cause=Data Transformation,"Lifecycle Stage=Tool Invocation, Substage=Argument Construction",0.0297029702970297,0.3,1.515,0.010097049308891281,1.1456859971711457
 Root Cause=Data Transformation,Substage=Argument Construction,0.0297029702970297,0.3,1.515,0.010097049308891281,1.1456859971711457
 "Lifecycle Stage=Multi-Agent Coordination, Root Cause=Agent Handoff",repo=mastra-ai/mastra,0.036303630363036306,0.55,1.5013513513513514,0.012122994477665593,1.4081408140814082
-Substage=Response Postprocessing,Manifest=Incorrect Output,0.026402640264026403,0.36363636363636365,1.488943488943489,0.008670173948087875,1.1876473361621875
 "Lifecycle Stage=Execution, Substage=Response Postprocessing",Manifest=Incorrect Output,0.026402640264026403,0.36363636363636365,1.488943488943489,0.008670173948087875,1.1876473361621875
+Substage=Response Postprocessing,Manifest=Incorrect Output,0.026402640264026403,0.36363636363636365,1.488943488943489,0.008670173948087875,1.1876473361621875
 Manifest=Incorrect Output,repo=google-gemini/gemini-cli,0.07920792079207921,0.3243243243243243,1.4667204517950785,0.025204500648084605,1.1527392739273927
 repo=google-gemini/gemini-cli,Manifest=Incorrect Output,0.07920792079207921,0.3582089552238806,1.4667204517950785,0.025204500648084605,1.177603806892317
 "Lifecycle Stage=Tool Invocation, Manifest=Silent Failures",repo=google-gemini/gemini-cli,0.026402640264026403,0.32,1.4471641791044776,0.00815824156673093,1.1454086585129102
@@ -248,17 +248,17 @@ Root Cause=Tool Schema,Manifest=Unhandled Errors,0.026402640264026403,0.36363636
 Substage=Response Postprocessing,Manifest=Unhandled Errors,0.026402640264026403,0.36363636363636365,1.4309327036599764,0.0079512901785228,1.172088637435172
 Root Cause=Data Access,Lifecycle Stage=Tool Invocation,0.033003300330033,0.4761904761904761,1.4285714285714284,0.009900990099009896,1.2727272727272725
 Root Cause=Branch Logic,Lifecycle Stage=Execution,0.07590759075907591,0.5,1.4158878504672898,0.022296289034844076,1.2937293729372938
-Substage=Streaming Failure,Manifest=Silent Failures,0.0429042904290429,0.40625,1.4148706896551726,0.012580465967388817,1.2006253256904638
 "Lifecycle Stage=Execution, Substage=Streaming Failure",Manifest=Silent Failures,0.0429042904290429,0.40625,1.4148706896551726,0.012580465967388817,1.2006253256904638
+Substage=Streaming Failure,Manifest=Silent Failures,0.0429042904290429,0.40625,1.4148706896551726,0.012580465967388817,1.2006253256904638
 "Manifest=Silent Failures, repo=google-gemini/gemini-cli",Lifecycle Stage=Tool Invocation,0.026402640264026403,0.47058823529411764,1.411764705882353,0.0077007700770077014,1.2592592592592593
-Manifest=Unhandled Errors,Lifecycle Stage=Tool Invocation,0.1188118811881188,0.46753246753246747,1.4025974025974024,0.03410341034103409,1.2520325203252032
 Lifecycle Stage=Tool Invocation,Manifest=Unhandled Errors,0.1188118811881188,0.3564356435643564,1.4025974025974024,0.03410341034103409,1.1589743589743589
+Manifest=Unhandled Errors,Lifecycle Stage=Tool Invocation,0.1188118811881188,0.46753246753246747,1.4025974025974024,0.03410341034103409,1.2520325203252032
 Root Cause=Data Transformation,Lifecycle Stage=Tool Invocation,0.0462046204620462,0.4666666666666666,1.4,0.013201320132013201,1.25
 repo=microsoft/semantic-kernel,Lifecycle Stage=Execution,0.06930693069306931,0.48837209302325585,1.382960226037818,0.019192018211722173,1.2643264326432644
 repo=microsoft/semantic-kernel,Manifest=Unhandled Errors,0.04950495049504951,0.3488372093023256,1.372697070371489,0.01344094805520156,1.1454502593116453
+"Lifecycle Stage=Execution, Substage=Orchestration Error",Manifest=Incorrect Output,0.039603960396039604,0.33333333333333337,1.364864864864865,0.010587197333594745,1.1336633663366336
 "Lifecycle Stage=Tool Invocation, Manifest=Tool Call Errors, Substage=Argument Construction",repo=mastra-ai/mastra,0.026402640264026403,0.5,1.364864864864865,0.007058131555729832,1.2673267326732673
 "Manifest=Tool Call Errors, Substage=Argument Construction",repo=mastra-ai/mastra,0.026402640264026403,0.5,1.364864864864865,0.007058131555729832,1.2673267326732673
-"Lifecycle Stage=Execution, Substage=Orchestration Error",Manifest=Incorrect Output,0.039603960396039604,0.33333333333333337,1.364864864864865,0.010587197333594745,1.1336633663366336
 Substage=Orchestration Error,Manifest=Incorrect Output,0.039603960396039604,0.33333333333333337,1.364864864864865,0.010587197333594745,1.1336633663366336
 repo=langgenius/dify,Manifest=Unhandled Errors,0.033003300330033,0.3448275862068965,1.3569189431258395,0.008681066126414616,1.138440159805454
 Root Cause=Agent Handoff,Manifest=Silent Failures,0.06930693069306931,0.38888888888888895,1.3544061302681996,0.018135476914028052,1.1665166516651666
@@ -269,24 +269,24 @@ Lifecycle Stage=Multi-Agent Coordination,repo=mastra-ai/mastra,0.042904290429042
 "Lifecycle Stage=Execution, repo=mastra-ai/mastra",Manifest=Incorrect Output,0.04950495049504951,0.3191489361702128,1.3067855089131686,0.011621954274635388,1.1100453795379537
 "Lifecycle Stage=Execution, Root Cause=Branch Logic",repo=mastra-ai/mastra,0.036303630363036306,0.4782608695652174,1.3055229142185665,0.008495899094859982,1.2145214521452146
 Lifecycle Stage=Multi-Agent Coordination,Manifest=Silent Failures,0.033003300330033,0.37037037037037035,1.289910600255428,0.00741757344051237,1.1322073383808968
-"Manifest=Unhandled Errors, Substage=Result Parsing",repo=mastra-ai/mastra,0.026402640264026403,0.47058823529411764,1.2845786963434023,0.005849099761461297,1.196919691969197
 "Lifecycle Stage=Tool Invocation, Manifest=Unhandled Errors, Substage=Result Parsing",repo=mastra-ai/mastra,0.026402640264026403,0.47058823529411764,1.2845786963434023,0.005849099761461297,1.196919691969197
+"Manifest=Unhandled Errors, Substage=Result Parsing",repo=mastra-ai/mastra,0.026402640264026403,0.47058823529411764,1.2845786963434023,0.005849099761461297,1.196919691969197
 Root Cause=Agent Handoff,repo=mastra-ai/mastra,0.08250825082508251,0.46296296296296297,1.2637637637637638,0.017220533934581575,1.1799248890406284
 "Manifest=Silent Failures, repo=mastra-ai/mastra",Lifecycle Stage=Execution,0.052805280528052806,0.4444444444444445,1.2585669781931466,0.010848609613436595,1.1643564356435645
 "Lifecycle Stage=Multi-Agent Coordination, Root Cause=Agent Handoff",Manifest=Silent Failures,0.0231023102310231,0.35000000000000003,1.2189655172413796,0.0041499199424893,1.096725057121097
 "Lifecycle Stage=Execution, Manifest=Silent Failures",repo=mastra-ai/mastra,0.052805280528052806,0.4444444444444445,1.2132132132132134,0.009280135934385522,1.1405940594059405
-"Lifecycle Stage=Tool Invocation, repo=google-gemini/gemini-cli",Manifest=Silent Failures,0.026402640264026403,0.34782608695652173,1.2113943028485759,0.0046073914322125285,1.093069306930693
 "Lifecycle Stage=Execution, Root Cause=Branch Logic",Manifest=Silent Failures,0.026402640264026403,0.34782608695652173,1.2113943028485759,0.0046073914322125285,1.093069306930693
+"Lifecycle Stage=Tool Invocation, repo=google-gemini/gemini-cli",Manifest=Silent Failures,0.026402640264026403,0.34782608695652173,1.2113943028485759,0.0046073914322125285,1.093069306930693
 repo=langgenius/dify,Manifest=Silent Failures,0.033003300330033,0.3448275862068965,1.2009512485136742,0.005522334411658985,1.0880667014069827
-repo=mastra-ai/mastra,Lifecycle Stage=Execution,0.1551155115511551,0.42342342342342343,1.1990401616569841,0.02574910956442178,1.1219059405940595
 Lifecycle Stage=Execution,repo=mastra-ai/mastra,0.1551155115511551,0.4392523364485981,1.1990401616569841,0.02574910956442178,1.1300330033003299
-Substage=Streaming Failure,repo=mastra-ai/mastra,0.0462046204620462,0.43749999999999994,1.1942567567567566,0.007515603045453061,1.1265126512651265
+repo=mastra-ai/mastra,Lifecycle Stage=Execution,0.1551155115511551,0.42342342342342343,1.1990401616569841,0.02574910956442178,1.1219059405940595
 "Lifecycle Stage=Execution, Substage=Streaming Failure",repo=mastra-ai/mastra,0.0462046204620462,0.43749999999999994,1.1942567567567566,0.007515603045453061,1.1265126512651265
+Substage=Streaming Failure,repo=mastra-ai/mastra,0.0462046204620462,0.43749999999999994,1.1942567567567566,0.007515603045453061,1.1265126512651265
 Manifest=Incorrect Output,Lifecycle Stage=Execution,0.10231023102310231,0.4189189189189189,1.1862844152563778,0.016065963031946753,1.1132089953181366
 "Lifecycle Stage=Execution, repo=mastra-ai/mastra",Manifest=Silent Failures,0.052805280528052806,0.34042553191489366,1.1856199559794574,0.008267163349998372,1.0808048546790163
 repo=microsoft/agent-framework,Lifecycle Stage=Execution,0.0594059405940594,0.41860465116279066,1.1853944794609867,0.009291028112712263,1.1126072607260726
-Manifest=Silent Failures,Lifecycle Stage=Execution,0.1188118811881188,0.41379310344827586,1.1717692555591364,0.017416593144462963,1.1034750533876916
 Lifecycle Stage=Execution,Manifest=Silent Failures,0.1188118811881188,0.3364485981308411,1.1717692555591364,0.017416593144462963,1.0743271510249617
+Manifest=Silent Failures,Lifecycle Stage=Execution,0.1188118811881188,0.41379310344827586,1.1717692555591364,0.017416593144462963,1.1034750533876916
 Root Cause=Data Access,Manifest=Silent Failures,0.0231023102310231,0.33333333333333326,1.1609195402298849,0.003202300428062608,1.0693069306930691
 Root Cause=Data Transformation,Manifest=Silent Failures,0.033003300330033,0.33333333333333326,1.1609195402298849,0.004574714897232296,1.0693069306930691
 "Manifest=Unhandled Errors, repo=mastra-ai/mastra",Lifecycle Stage=Execution,0.0429042904290429,0.40625,1.1504088785046729,0.005609471838272935,1.089456314052458

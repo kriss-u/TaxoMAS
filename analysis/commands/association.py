@@ -103,9 +103,12 @@ def run(df: pd.DataFrame, args: argparse.Namespace) -> None:
     export_cols = ["antecedents", "consequents", "support", "confidence", "lift",
                    "leverage", "conviction"]
     export_cols = [c for c in export_cols if c in rules.columns]
-    rules_export = rules[export_cols].sort_values(metric, ascending=False).copy()
+    rules_export = rules[export_cols].copy()
     rules_export["antecedents"] = rules_export["antecedents"].apply(lambda s: ", ".join(sorted(s)))
     rules_export["consequents"] = rules_export["consequents"].apply(lambda s: ", ".join(sorted(s)))
+    rules_export = rules_export.sort_values(
+        [metric, "antecedents", "consequents"], ascending=[False, True, True]
+    )
     rules_export.to_csv(out_path, index=False)
     print(f"  Saved: {out_path}  ({len(rules_export)} rules)")
 
