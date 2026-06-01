@@ -16,6 +16,7 @@ from pathlib import Path
 import pandas as pd
 
 from analysis.config import DEFAULT_DATA_DIR
+from analysis.data import DEFAULT_RAW_DATA, load
 from analysis.commands.taxonomy import (
     ROOT_CAUSE_GROUPS,
     MANIFEST_GROUPS,
@@ -62,7 +63,7 @@ def _apply_mappings(out: pd.DataFrame, col_names: dict[str, str]) -> None:
 
 def run(df: pd.DataFrame, args: argparse.Namespace) -> None:
     """Map raw annotation values to readable grouped labels and write the output CSV."""
-    out = df.copy()
+    out = load(args.source).copy()
 
     _apply_mappings(out, {dim: dim for dim in _COLUMN_MAPS})
 
@@ -77,6 +78,12 @@ def register(subparsers) -> None:
     sub = subparsers.add_parser(
         "group",
         help="Export issues-classified.csv with broader group names and readable labels",
+    )
+    sub.add_argument(
+        "--source",
+        type=Path,
+        default=DEFAULT_RAW_DATA,
+        help="Input raw CSV path (default: data/annotation-raw.csv)",
     )
     sub.add_argument(
         "--output",
