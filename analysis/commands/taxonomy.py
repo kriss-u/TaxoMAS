@@ -65,6 +65,29 @@ def _build_substage_children(
     return [_issue_ref(r) for r in stage_rows], substage_children
 
 
+def _build_repo_hierarchy(df: pd.DataFrame) -> dict:
+    """Build a hierarchy node with per-repo taxonomy breakdowns."""
+    all_issues = df.apply(_issue_ref, axis=1).tolist()
+
+    children = {}
+    for repo, repo_df in sorted(df.groupby("repo")):
+        repo_issues = repo_df.apply(_issue_ref, axis=1).tolist()
+        children[repo] = {
+            "count": len(repo_issues),
+            "issues": repo_issues,
+            "Root Causes": _build_hierarchy(repo_df, "Root Cause", ROOT_CAUSE_GROUPS),
+            "Manifestations": _build_hierarchy(repo_df, "Manifest", MANIFEST_GROUPS),
+            "Lifecycle Stages": _build_lifecycle_hierarchy(
+                repo_df,
+                "Lifecycle Stage",
+                "Substage",
+                LIFECYCLE_STAGES,
+                LIFECYCLE_SUBSTAGE_MAP,
+            ),
+        }
+    return {"count": len(all_issues), "issues": all_issues, "children": children}
+
+
 def _build_lifecycle_hierarchy(
     df: pd.DataFrame,
     stage_field: str,
@@ -105,6 +128,7 @@ def run(df: pd.DataFrame, args: argparse.Namespace) -> None:
     output["Lifecycle Stages"] = _build_lifecycle_hierarchy(
         df, "Lifecycle Stage", "Substage", LIFECYCLE_STAGES, LIFECYCLE_SUBSTAGE_MAP
     )
+    output["Repositories"] = _build_repo_hierarchy(df)
 
     out_path: Path = args.output
     out_path.parent.mkdir(parents=True, exist_ok=True)
@@ -112,13 +136,27 @@ def run(df: pd.DataFrame, args: argparse.Namespace) -> None:
         json.dump(output, f, indent=2)
 
     print(f"Wrote {out_path}")
-    for dim_name, node in output.items():
+    global_dims = [(k, v) for k, v in output.items() if k != "Repositories"]
+    for dim_name, node in global_dims:
         print(f"\n{dim_name}  (total: {node['count']})")
-        for stage_or_group, child in node["children"].items():
-            print(f"  [{child['count']:3d}]  {stage_or_group}")
+        for group, child in node["children"].items():
+            print(f"  [{child['count']:3d}]  {group}")
             if dim_name == "Lifecycle Stages":
                 for substage, subchild in child["children"].items():
                     print(f"         [{subchild['count']:3d}]  {substage}")
+
+    repo_node = output["Repositories"]
+    print(f"\nRepositories  (total: {repo_node['count']})")
+    for repo, repo_child in repo_node["children"].items():
+        print(f"\n  {repo}  [{repo_child['count']}]")
+        for dim_name in ("Root Causes", "Manifestations", "Lifecycle Stages"):
+            dim_node = repo_child[dim_name]
+            print(f"    {dim_name}:")
+            for group, child in dim_node["children"].items():
+                print(f"      [{child['count']:3d}]  {group}")
+                if dim_name == "Lifecycle Stages":
+                    for substage, subchild in child["children"].items():
+                        print(f"             [{subchild['count']:3d}]  {substage}")
 
 
 def register(subparsers) -> None:
