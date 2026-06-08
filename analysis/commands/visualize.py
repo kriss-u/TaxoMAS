@@ -14,18 +14,20 @@ from pathlib import Path
 from typing import Any
 
 import matplotlib
-import matplotlib.colors
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import matplotlib.patches as mpatches
-
-matplotlib.rcParams["font.family"] = "STIX Two Text"
+import matplotlib.colors
+from matplotlib.gridspec import GridSpec
 import pandas as pd
 import plotly.graph_objects as go
 import seaborn as sns
 
 from analysis.config import DPI, FONT, HEATMAP, OKABE_ITO, SANKEY, DEFAULT_OUTPUT_DIR
+
+matplotlib.rcParams["font.family"] = "serif"
+matplotlib.rcParams["font.serif"] = [FONT["family"]]
 
 # ─── Top-k helpers ───────────────────────────────────────────────────────────
 
@@ -360,7 +362,7 @@ def _heatmap_rc_manifest(
         data = data[data["Root Cause"].isin(top_rc) & data["Manifest"].isin(top_m)]
     pivot = data.groupby(["Root Cause", "Manifest"]).size().unstack(fill_value=0)
     pivot = pivot.loc[pivot.sum(axis=1).sort_values(ascending=False).index]
-    pivot = pivot[pivot.sum(axis=0).sort_values(ascending=False).index]
+    pivot = pivot[sorted(pivot.columns)]
 
     if pivot.empty:
         print("  Skipped heatmap_rc_manifest: no data after grouping.")
@@ -378,8 +380,18 @@ def _heatmap_rc_manifest(
         annot_kws={"size": FONT["annot"]},
         cbar=False,
     )
-    ax.set_xlabel("Manifest", fontsize=FONT["axis_label"], fontfamily=FONT["family"], fontweight="bold")
-    ax.set_ylabel("Root Cause", fontsize=FONT["axis_label"], fontfamily=FONT["family"], fontweight="bold")
+    ax.set_xlabel(
+        "Manifest",
+        fontsize=FONT["axis_label"],
+        fontfamily=FONT["family"],
+        fontweight="bold",
+    )
+    ax.set_ylabel(
+        "Root Cause",
+        fontsize=FONT["axis_label"],
+        fontfamily=FONT["family"],
+        fontweight="bold",
+    )
     ax.tick_params(axis="x", labelsize=FONT["tick"], rotation=45)
     ax.tick_params(axis="y", labelsize=FONT["tick"], rotation=0)
     plt.xticks(ha="right")
@@ -433,8 +445,8 @@ def _heatmap_stage_rc_manifest(
     pivot_rc = pivot_rc.reindex(existing).fillna(0).astype(int)
     pivot_m = pivot_m.reindex(existing).fillna(0).astype(int)
 
-    pivot_rc = pivot_rc[pivot_rc.sum(axis=0).sort_values(ascending=False).index]
-    pivot_m = pivot_m[pivot_m.sum(axis=0).sort_values(ascending=False).index]
+    pivot_rc = pivot_rc[sorted(pivot_rc.columns)]
+    pivot_m = pivot_m[sorted(pivot_m.columns)]
 
     n_rc = len(pivot_rc.columns)
     n_m = len(pivot_m.columns)
@@ -444,29 +456,32 @@ def _heatmap_stage_rc_manifest(
         print("  Skipped heatmap_stage_rc_manifest: no data after grouping.")
         return
 
-    vmax = max(
-        int(pivot_rc.values.max()) if n_rc else 0,
-        int(pivot_m.values.max()) if n_m else 0,
-        1,
-    )
+    vmax_rc = max(int(pivot_rc.values.max()) if n_rc else 0, 1)
+    vmax_m = max(int(pivot_m.values.max()) if n_m else 0, 1)
 
-    # square=True enforces equal cell width and height; figure size gives enough canvas
-    cell = 0.36
-    fig_w = (n_rc + n_m) * cell + 3.4
+    full_width = 7.0
+    cbar_cols = 0.3
+    gap_cols = 0.6
+    cell = (full_width - 3.4) / (n_rc + n_m + 2 * cbar_cols + gap_cols)
+    fig_w = full_width
     fig_h = n_rows * cell + 1.8
 
-    fig, (ax_rc, ax_m) = plt.subplots(
+    fig = plt.figure(figsize=(fig_w, fig_h))
+    gs = GridSpec(
         1,
-        2,
-        figsize=(fig_w, fig_h),
-        sharey=True,
-        gridspec_kw={"wspace": 0.15, "width_ratios": [n_rc, n_m]},
+        5,
+        figure=fig,
+        width_ratios=[n_rc, cbar_cols, gap_cols, n_m, cbar_cols],
+        wspace=0.08,
     )
+    ax_rc = fig.add_subplot(gs[0, 0])
+    cax_rc = fig.add_subplot(gs[0, 1])
+    ax_m = fig.add_subplot(gs[0, 3], sharey=ax_rc)
+    cax_m = fig.add_subplot(gs[0, 4])
 
-    _kw: dict[str, Any] = dict(
+    _base_kw: dict[str, Any] = dict(
         cmap="YlOrRd",
         vmin=0,
-        vmax=vmax,
         linewidths=0.3,
         linecolor="#dddddd",
         annot=True,
@@ -475,18 +490,29 @@ def _heatmap_stage_rc_manifest(
         cbar=False,
         square=True,
     )
-    sns.heatmap(pivot_rc, ax=ax_rc, **_kw)
-    sns.heatmap(pivot_m, ax=ax_m, **_kw)
+    sns.heatmap(pivot_rc, ax=ax_rc, vmax=vmax_rc, **_base_kw)
+    sns.heatmap(pivot_m, ax=ax_m, vmax=vmax_m, **_base_kw)
 
     ax_rc.set_title(
-        "Root Cause", fontsize=FONT["axis_label"], fontfamily=FONT["family"], fontweight="bold", pad=5
+        "Root Cause",
+        fontsize=FONT["axis_label"],
+        fontfamily=FONT["family"],
+        fontweight="bold",
+        pad=5,
     )
     ax_m.set_title(
-        "Manifest", fontsize=FONT["axis_label"], fontfamily=FONT["family"], fontweight="bold", pad=5
+        "Manifestation",
+        fontsize=FONT["axis_label"],
+        fontfamily=FONT["family"],
+        fontweight="bold",
+        pad=5,
     )
 
     ax_rc.set_ylabel(
-        "Lifecycle Stage", fontsize=FONT["axis_label"], fontfamily=FONT["family"], fontweight="bold"
+        "Lifecycle Stage",
+        fontsize=FONT["axis_label"],
+        fontfamily=FONT["family"],
+        fontweight="bold",
     )
     ax_m.set_ylabel("")
 
@@ -509,13 +535,25 @@ def _heatmap_stage_rc_manifest(
         ax.tick_params(axis="x", labelsize=FONT["tick"], rotation=45)
         ax.tick_params(axis="y", labelsize=FONT["tick"], rotation=0, length=0)
         plt.setp(ax.get_xticklabels(), ha="right")
+    ax_m.tick_params(labelleft=False)
 
-    sm = plt.cm.ScalarMappable(
-        cmap="YlOrRd", norm=matplotlib.colors.Normalize(vmin=0, vmax=vmax)
-    )
-    sm.set_array([])
-    cbar = fig.colorbar(sm, ax=[ax_rc, ax_m], shrink=0.8, aspect=25, pad=0.02)
-    cbar.ax.tick_params(labelsize=FONT["tick"])
+    for cax, vmax in ((cax_rc, vmax_rc), (cax_m, vmax_m)):
+        sm = plt.cm.ScalarMappable(
+            cmap="YlOrRd", norm=matplotlib.colors.Normalize(vmin=0, vmax=vmax)
+        )
+        sm.set_array([])
+        cb = fig.colorbar(sm, cax=cax)
+        cb.ax.tick_params(labelsize=FONT["tick"])
+
+    # Shrink colorbar axes to match the heatmap cell area height (excludes tick labels)
+    fig.draw_without_rendering()
+    shrink = 0.95
+    for hax, cax in ((ax_rc, cax_rc), (ax_m, cax_m)):
+        hp = hax.get_position()
+        cp = cax.get_position()
+        new_h = hp.height * shrink
+        new_y = hp.y0 + (hp.height - new_h) / 2
+        cax.set_position((cp.x0, new_y, cp.width, new_h))
 
     path = output_dir / "heatmap_stage_rc_manifest.pdf"
     fig.savefig(str(path), dpi=DPI, format="pdf", bbox_inches="tight")

@@ -336,8 +336,6 @@ def register_fonts() -> None:
 
     Called automatically on import. Safe to call multiple times.
     """
-    if any(f.name == "STIX Two Text" for f in _fm.fontManager.ttflist):
-        return
     for _f in sorted(_FONTS_DIR.glob("STIXTwoText*.ttf")):
         _fm.fontManager.addfont(str(_f))
 
