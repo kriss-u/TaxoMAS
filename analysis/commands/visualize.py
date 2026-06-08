@@ -362,7 +362,6 @@ def _heatmap_rc_manifest(
         data = data[data["Root Cause"].isin(top_rc) & data["Manifest"].isin(top_m)]
     pivot = data.groupby(["Root Cause", "Manifest"]).size().unstack(fill_value=0)
     pivot = pivot.loc[pivot.sum(axis=1).sort_values(ascending=False).index]
-    pivot = pivot[sorted(pivot.columns)]
 
     if pivot.empty:
         print("  Skipped heatmap_rc_manifest: no data after grouping.")
@@ -445,8 +444,6 @@ def _heatmap_stage_rc_manifest(
     pivot_rc = pivot_rc.reindex(existing).fillna(0).astype(int)
     pivot_m = pivot_m.reindex(existing).fillna(0).astype(int)
 
-    pivot_rc = pivot_rc[sorted(pivot_rc.columns)]
-    pivot_m = pivot_m[sorted(pivot_m.columns)]
 
     n_rc = len(pivot_rc.columns)
     n_m = len(pivot_m.columns)
