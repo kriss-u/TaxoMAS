@@ -444,7 +444,6 @@ def _heatmap_stage_rc_manifest(
     pivot_rc = pivot_rc.reindex(existing).fillna(0).astype(int)
     pivot_m = pivot_m.reindex(existing).fillna(0).astype(int)
 
-
     n_rc = len(pivot_rc.columns)
     n_m = len(pivot_m.columns)
     n_rows = len(existing)
@@ -456,7 +455,7 @@ def _heatmap_stage_rc_manifest(
     vmax_rc = max(int(pivot_rc.values.max()) if n_rc else 0, 1)
     vmax_m = max(int(pivot_m.values.max()) if n_m else 0, 1)
 
-    full_width = 7.0
+    full_width = 6.0
     cbar_cols = 0.3
     gap_cols = 0.6
     cell = (full_width - 3.4) / (n_rc + n_m + 2 * cbar_cols + gap_cols)
