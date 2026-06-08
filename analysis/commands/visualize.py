@@ -17,14 +17,13 @@ import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-import matplotlib.patches as mpatches
 import matplotlib.colors
 from matplotlib.gridspec import GridSpec
 import pandas as pd
 import plotly.graph_objects as go
 import seaborn as sns
 
-from analysis.config import DPI, FONT, HEATMAP, OKABE_ITO, SANKEY, DEFAULT_OUTPUT_DIR
+from analysis.config import DPI, FONT, HEATMAP, SANKEY, DEFAULT_OUTPUT_DIR
 
 matplotlib.rcParams["font.family"] = "serif"
 matplotlib.rcParams["font.serif"] = [FONT["family"]]
@@ -229,7 +228,6 @@ def _build_nodes_and_links(
     df2: pd.DataFrame,
     layer_cols: list[str],
     layer_colors: list[str],
-    rc_idx: int | None,
     important_links: set[tuple] | None,
 ) -> tuple[list, list, list, list, list, list]:
     """Return (node_labels, node_colors, sources, targets, values, link_colors)."""
@@ -297,7 +295,7 @@ def _build_sankey(
         highlight_min_lift,
     )
     node_labels, node_colors, sources, targets, values, link_colors = (
-        _build_nodes_and_links(df2, layer_cols, layer_colors, None, important_links)
+        _build_nodes_and_links(df2, layer_cols, layer_colors, important_links)
     )
 
     fig = go.Figure(
