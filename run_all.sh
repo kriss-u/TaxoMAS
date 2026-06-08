@@ -67,7 +67,7 @@ banner "STEP 9 / 10 — network: co-occurrence correlation network"
 python analyze.py network
 
 banner "STEP 10 / 10 — visualize: Sankey + heatmap PDFs"
-python analyze.py visualize --heatmap-topk-enable
+python analyze.py visualize --highlight-mode top_n --highlight-top-n 10 --heatmap-topk-enable --heatmap-topk l5r10m6
 
 echo ""
 echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"

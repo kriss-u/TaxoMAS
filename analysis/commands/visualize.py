@@ -378,8 +378,8 @@ def _heatmap_rc_manifest(
         annot_kws={"size": FONT["annot"]},
         cbar=False,
     )
-    ax.set_xlabel("Manifest", fontsize=FONT["axis_label"], fontfamily=FONT["family"])
-    ax.set_ylabel("Root Cause", fontsize=FONT["axis_label"], fontfamily=FONT["family"])
+    ax.set_xlabel("Manifest", fontsize=FONT["axis_label"], fontfamily=FONT["family"], fontweight="bold")
+    ax.set_ylabel("Root Cause", fontsize=FONT["axis_label"], fontfamily=FONT["family"], fontweight="bold")
     ax.tick_params(axis="x", labelsize=FONT["tick"], rotation=45)
     ax.tick_params(axis="y", labelsize=FONT["tick"], rotation=0)
     plt.xticks(ha="right")
@@ -479,14 +479,14 @@ def _heatmap_stage_rc_manifest(
     sns.heatmap(pivot_m, ax=ax_m, **_kw)
 
     ax_rc.set_title(
-        "Root Cause", fontsize=FONT["axis_label"], fontfamily=FONT["family"], pad=5
+        "Root Cause", fontsize=FONT["axis_label"], fontfamily=FONT["family"], fontweight="bold", pad=5
     )
     ax_m.set_title(
-        "Manifest", fontsize=FONT["axis_label"], fontfamily=FONT["family"], pad=5
+        "Manifest", fontsize=FONT["axis_label"], fontfamily=FONT["family"], fontweight="bold", pad=5
     )
 
     ax_rc.set_ylabel(
-        "Lifecycle Stage", fontsize=FONT["axis_label"], fontfamily=FONT["family"]
+        "Lifecycle Stage", fontsize=FONT["axis_label"], fontfamily=FONT["family"], fontweight="bold"
     )
     ax_m.set_ylabel("")
 

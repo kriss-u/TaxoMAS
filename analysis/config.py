@@ -5,6 +5,7 @@ All tuneable values live here so figures stay consistent across commands.
 """
 
 from pathlib import Path
+import matplotlib.font_manager as _fm
 
 # ── Paths ─────────────────────────────────────────────────────────────────────
 
@@ -325,6 +326,24 @@ LIFECYCLE_SUBSTAGE_MAP: dict[str, dict[str, str]] = {
         "Handoff on Exit": "handoff-on-exit",
     },
 }
+# ── Font registration ─────────────────────────────────────────────────────────
+
+_FONTS_DIR = ROOT / "assets" / "fonts"
+
+
+def register_fonts() -> None:
+    """Register bundled STIX Two Text fonts into matplotlib's runtime cache.
+
+    Called automatically on import. Safe to call multiple times.
+    """
+    if any(f.name == "STIX Two Text" for f in _fm.fontManager.ttflist):
+        return
+    for _f in sorted(_FONTS_DIR.glob("STIXTwoText*.ttf")):
+        _fm.fontManager.addfont(str(_f))
+
+
+register_fonts()
+
 # ── Visualization: Heatmaps ───────────────────────────────────────────────────
 
 HEATMAP = {
