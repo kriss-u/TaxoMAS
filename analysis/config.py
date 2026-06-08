@@ -37,7 +37,7 @@ OKABE_ITO = [
 # ── Typography ────────────────────────────────────────────────────────────────
 
 FONT = {
-    "family": "DejaVu Sans",
+    "family": "STIX Two Text",
     "title": 14,
     "axis_label": 11,
     "tick": 9,
@@ -50,7 +50,7 @@ DPI = 300  # matplotlib PDF DPI
 
 # ── Visualization: Sankey causal-flow diagram ─────────────────────────────────
 
-SANKEY_FONT_SIZE = 11  # node label font size
+SANKEY_FONT_SIZE = 12  # node label font size
 
 SANKEY = {
     "width_in": 5.5,
@@ -336,7 +336,23 @@ HEATMAP = {
     # Lifecycle Stage × Manifest
     "stage_manifest": {
         "figsize": (6.5, 3.5),
-        "cmap": "Blues",
+        "cmap": "YlOrRd",
         "stage_order": list(LIFECYCLE_STAGES.values()),
+    },
+    # Lifecycle Stage × Root Cause
+    "stage_rc": {
+        "figsize": (8.0, 3.5),
+        "cmap": "YlOrRd",
+        "stage_order": list(LIFECYCLE_STAGES.values()),
+    },
+    # Top-k filtering: restrict each axis to the k most-frequent categories.
+    # Shorthand format for --heatmap-topk: l<n>m<n>r<n>  (e.g. l5m6r8)
+    #   l = lifecycle stages, m = manifest, r = root cause
+    # Set enabled=True to activate by default without a CLI flag.
+    "top_k": {
+        "enabled": False,
+        "lifecycle": 5,
+        "manifest": 6,
+        "root_cause": 8,
     },
 }

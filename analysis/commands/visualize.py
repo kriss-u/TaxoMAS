@@ -2,25 +2,62 @@
 visualize command — causal-relationship PDFs at 300 DPI.
 
 Outputs:
-  <output>/sankey_causal_flow.pdf    Sankey in configurable layer order
-  <output>/heatmap_rc_manifest.pdf   Root Cause × Manifest co-occurrence
-  <output>/heatmap_stage_manifest.pdf Lifecycle Stage × Manifest co-occurrence
+  <output>/sankey_causal_flow.pdf        Sankey in configurable layer order
+  <output>/heatmap_rc_manifest.pdf       Root Cause × Manifest co-occurrence
+  <output>/heatmap_stage_rc_manifest.pdf Lifecycle Stage × (Root Cause | Manifest) combined
 """
 
 import argparse
+import re
+import textwrap
 from pathlib import Path
+from typing import Any
 
 import matplotlib
+import matplotlib.colors
+
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+import matplotlib.patches as mpatches
+
+matplotlib.rcParams["font.family"] = "STIX Two Text"
 import pandas as pd
 import plotly.graph_objects as go
 import seaborn as sns
 
-from analysis.config import DPI, FONT, HEATMAP, SANKEY, DEFAULT_OUTPUT_DIR
+from analysis.config import DPI, FONT, HEATMAP, OKABE_ITO, SANKEY, DEFAULT_OUTPUT_DIR
+
+# ─── Top-k helpers ───────────────────────────────────────────────────────────
+
+_TOPK_RE = re.compile(r"l(\d+)|m(\d+)|r(\d+)", re.IGNORECASE)
+
+
+def _parse_topk(spec: str) -> dict[str, int]:
+    """
+    Parse a top-k shorthand string (e.g. ``l5m6r8``) into a dict.
+
+    Keys: ``lifecycle``, ``manifest``, ``root_cause``.
+    Any key absent from the spec retains the config default.
+    """
+    cfg = {k: v for k, v in HEATMAP["top_k"].items() if k != "enabled"}
+    for match in _TOPK_RE.finditer(spec):
+        l, m, r = match.groups()
+        if l:
+            cfg["lifecycle"] = int(l)
+        elif m:
+            cfg["manifest"] = int(m)
+        elif r:
+            cfg["root_cause"] = int(r)
+    return cfg
+
+
+def _top_categories(series: pd.Series, k: int) -> list:
+    """Return the k most-frequent values of *series*, ordered by frequency desc."""
+    return series.value_counts().nlargest(k).index.tolist()
 
 
 # ─── Sankey ──────────────────────────────────────────────────────────────────
+
 
 def _hex_to_rgba(hex_color: str, alpha: float) -> str:
     h = hex_color.lstrip("#")
@@ -29,9 +66,9 @@ def _hex_to_rgba(hex_color: str, alpha: float) -> str:
 
 
 _DF_COL = {
-    "stage":      "Lifecycle Stage",
+    "stage": "Lifecycle Stage",
     "root_cause": "Root Cause",
-    "manifest":   "Manifest",
+    "manifest": "Manifest",
 }
 
 VALID_ORDER_KEYS = set(_DF_COL)
@@ -78,12 +115,17 @@ def _barycenter_order(
             pos = {v: idx for idx, v in enumerate(result[i - 1])}
             counts = df2.groupby([src_col, tgt_col]).size().reset_index(name="n")
 
-            def score(node: str, _counts=counts, _tgt=tgt_col, _src=src_col, _pos=pos) -> float:
+            def score(
+                node: str, _counts=counts, _tgt=tgt_col, _src=src_col, _pos=pos
+            ) -> float:
                 nbrs = _counts[_counts[_tgt] == node]
                 if nbrs.empty:
                     return float("inf")
                 total = nbrs["n"].sum()
-                return sum(_pos.get(r[_src], 0) * r["n"] for _, r in nbrs.iterrows()) / total
+                return (
+                    sum(_pos.get(r[_src], 0) * r["n"] for _, r in nbrs.iterrows())
+                    / total
+                )
 
             result.append(sorted(layers[i], key=score))
         return result
@@ -96,12 +138,17 @@ def _barycenter_order(
             pos = {v: idx for idx, v in enumerate(result[i + 1])}
             counts = df2.groupby([src_col, tgt_col]).size().reset_index(name="n")
 
-            def score(node: str, _counts=counts, _src=src_col, _tgt=tgt_col, _pos=pos) -> float:
+            def score(
+                node: str, _counts=counts, _src=src_col, _tgt=tgt_col, _pos=pos
+            ) -> float:
                 nbrs = _counts[_counts[_src] == node]
                 if nbrs.empty:
                     return float("inf")
                 total = nbrs["n"].sum()
-                return sum(_pos.get(r[_tgt], 0) * r["n"] for _, r in nbrs.iterrows()) / total
+                return (
+                    sum(_pos.get(r[_tgt], 0) * r["n"] for _, r in nbrs.iterrows())
+                    / total
+                )
 
             result[i] = sorted(layers[i], key=score)
         return result
@@ -171,7 +218,9 @@ def _compute_important_links(
                     important.add((src_col, row[src_col], tgt_col, row[tgt_col]))
         return important
 
-    raise ValueError(f"Unknown highlight mode: {mode!r}. Choose: none, top_n, pareto, surprise")
+    raise ValueError(
+        f"Unknown highlight mode: {mode!r}. Choose: none, top_n, pareto, surprise"
+    )
 
 
 def _build_nodes_and_links(
@@ -195,11 +244,17 @@ def _build_nodes_and_links(
     highlighted_node_indices: set[int] = set()
     highlighting = important_links is not None
     for pair_i, (src_col, tgt_col) in enumerate(zip(layer_cols, layer_cols[1:])):
-        vivid = _hex_to_rgba(layer_colors[pair_i], SANKEY["highlight_opacity"] if highlighting else SANKEY["link_opacity"])
+        vivid = _hex_to_rgba(
+            layer_colors[pair_i],
+            SANKEY["highlight_opacity"] if highlighting else SANKEY["link_opacity"],
+        )
         ghost = SANKEY["ghost_link_color"]
         counts = df2.groupby([src_col, tgt_col]).size().reset_index(name="n")
         for _, row in counts.iterrows():
-            is_important = not highlighting or (src_col, row[src_col], tgt_col, row[tgt_col]) in important_links
+            is_important = (
+                not highlighting
+                or (src_col, row[src_col], tgt_col, row[tgt_col]) in important_links
+            )
             src_idx = node_index[(pair_i, row[src_col])]
             tgt_idx = node_index[(pair_i + 1, row[tgt_col])]
             sources.append(src_idx)
@@ -232,26 +287,33 @@ def _build_sankey(
 
     df2 = df.copy()
     important_links = _compute_important_links(
-        df2, layer_cols, highlight_mode, highlight_top_n, highlight_pareto_pct, highlight_min_lift,
+        df2,
+        layer_cols,
+        highlight_mode,
+        highlight_top_n,
+        highlight_pareto_pct,
+        highlight_min_lift,
     )
     node_labels, node_colors, sources, targets, values, link_colors = (
         _build_nodes_and_links(df2, layer_cols, layer_colors, None, important_links)
     )
 
-    fig = go.Figure(go.Sankey(
-        arrangement="perpendicular",
-        node=dict(
-            pad=SANKEY["node_pad"],
-            thickness=SANKEY["node_thickness"],
-            label=node_labels,
-            color=node_colors,
-            line=dict(color="white", width=0.5),
-        ),
-        link=dict(source=sources, target=targets, value=values, color=link_colors),
-    ))
+    fig = go.Figure(
+        go.Sankey(
+            arrangement="perpendicular",
+            node=dict(
+                pad=SANKEY["node_pad"],
+                thickness=SANKEY["node_thickness"],
+                label=node_labels,
+                color=node_colors,
+                line=dict(color="white", width=0.5),
+            ),
+            link=dict(source=sources, target=targets, value=values, color=link_colors),
+        )
+    )
 
     _logical_dpi = 96
-    width_px  = round(SANKEY["width_in"]  * _logical_dpi)
+    width_px = round(SANKEY["width_in"] * _logical_dpi)
     height_px = round(SANKEY["height_in"] * _logical_dpi)
     margin_l, margin_r, margin_t, margin_b = 30, 30, 32, 10
 
@@ -260,17 +322,19 @@ def _build_sankey(
     for i, label in enumerate(layer_labels):
         hx = (margin_l + (i / max(n - 1, 1)) * plot_w) / width_px
         fig.add_annotation(
-            x=hx, y=1.0,
-            xref="paper", yref="paper",
+            x=hx,
+            y=1.0,
+            xref="paper",
+            yref="paper",
             text=f"<b>{label}</b>",
             showarrow=False,
-            font=dict(size=SANKEY["font_size"]),
+            font=dict(size=SANKEY["font_size"], family=FONT["family"]),
             xanchor="center",
             yanchor="bottom",
         )
 
     fig.update_layout(
-        font=dict(size=SANKEY["font_size"]),
+        font=dict(size=SANKEY["font_size"], family=FONT["family"]),
         paper_bgcolor="white",
         width=width_px,
         height=height_px,
@@ -284,10 +348,19 @@ def _build_sankey(
 
 # ─── Heatmaps ────────────────────────────────────────────────────────────────
 
-def _heatmap_rc_manifest(df: pd.DataFrame, output_dir: Path) -> None:
+
+def _heatmap_rc_manifest(
+    df: pd.DataFrame, output_dir: Path, top_k: dict | None = None
+) -> None:
     cfg = HEATMAP["rc_manifest"]
-    pivot = df.groupby(["Root Cause", "Manifest"]).size().unstack(fill_value=0)
+    data = df
+    if top_k:
+        top_rc = _top_categories(data["Root Cause"], top_k["root_cause"])
+        top_m = _top_categories(data["Manifest"], top_k["manifest"])
+        data = data[data["Root Cause"].isin(top_rc) & data["Manifest"].isin(top_m)]
+    pivot = data.groupby(["Root Cause", "Manifest"]).size().unstack(fill_value=0)
     pivot = pivot.loc[pivot.sum(axis=1).sort_values(ascending=False).index]
+    pivot = pivot[pivot.sum(axis=0).sort_values(ascending=False).index]
 
     if pivot.empty:
         print("  Skipped heatmap_rc_manifest: no data after grouping.")
@@ -295,15 +368,16 @@ def _heatmap_rc_manifest(df: pd.DataFrame, output_dir: Path) -> None:
 
     fig, ax = plt.subplots(figsize=cfg["figsize"])
     sns.heatmap(
-        pivot, ax=ax,
+        pivot,
+        ax=ax,
         cmap=cfg["cmap"],
-        linewidths=0.4, linecolor="#dddddd",
-        annot=True, fmt="d",
+        linewidths=0.4,
+        linecolor="#dddddd",
+        annot=True,
+        fmt="d",
         annot_kws={"size": FONT["annot"]},
-        cbar_kws={"label": "Issue Count", "shrink": 0.6},
+        cbar=False,
     )
-    ax.set_title("Root Cause × Manifest Co-occurrence",
-                 fontsize=FONT["title"], fontfamily=FONT["family"], pad=14)
     ax.set_xlabel("Manifest", fontsize=FONT["axis_label"], fontfamily=FONT["family"])
     ax.set_ylabel("Root Cause", fontsize=FONT["axis_label"], fontfamily=FONT["family"])
     ax.tick_params(axis="x", labelsize=FONT["tick"], rotation=45)
@@ -317,42 +391,140 @@ def _heatmap_rc_manifest(df: pd.DataFrame, output_dir: Path) -> None:
     print(f"  Saved: {path}")
 
 
-def _heatmap_stage_manifest(df: pd.DataFrame, output_dir: Path) -> None:
-    cfg = HEATMAP["stage_manifest"]
-    existing = [s for s in cfg["stage_order"] if s in df["Lifecycle Stage"].unique()]
+def _heatmap_stage_rc_manifest(
+    df: pd.DataFrame, output_dir: Path, top_k: dict | None = None
+) -> None:
+    """
+    Two side-by-side panels sharing the Lifecycle Stage Y-axis.
 
-    pivot = df.groupby(["Lifecycle Stage", "Manifest"]).size().unstack(fill_value=0)
-    pivot = pivot.reindex(existing).fillna(0).astype(int)
+    Left panel: Lifecycle Stage × Root Cause.
+    Right panel: Lifecycle Stage × Manifest.
+    Both share the same colour scale; a single colorbar is placed to the right.
+    """
+    stage_order = HEATMAP["stage_rc"]["stage_order"]
+    data = df
 
-    if pivot.empty:
-        print("  Skipped heatmap_stage_manifest: no matching lifecycle stages in data.")
+    if top_k:
+        top_rc_vals = _top_categories(data["Root Cause"], top_k["root_cause"])
+        top_m_vals = _top_categories(data["Manifest"], top_k["manifest"])
+        top_s_vals = _top_categories(data["Lifecycle Stage"], top_k["lifecycle"])
+        data_rc = data[
+            data["Root Cause"].isin(top_rc_vals)
+            & data["Lifecycle Stage"].isin(top_s_vals)
+        ]
+        data_m = data[
+            data["Manifest"].isin(top_m_vals) & data["Lifecycle Stage"].isin(top_s_vals)
+        ]
+    else:
+        data_rc = data
+        data_m = data
+
+    pivot_rc = (
+        data_rc.groupby(["Lifecycle Stage", "Root Cause"]).size().unstack(fill_value=0)
+    )
+    pivot_m = (
+        data_m.groupby(["Lifecycle Stage", "Manifest"]).size().unstack(fill_value=0)
+    )
+
+    all_stages = set(data_rc["Lifecycle Stage"].unique()) | set(
+        data_m["Lifecycle Stage"].unique()
+    )
+    existing = [s for s in stage_order if s in all_stages]
+    pivot_rc = pivot_rc.reindex(existing).fillna(0).astype(int)
+    pivot_m = pivot_m.reindex(existing).fillna(0).astype(int)
+
+    pivot_rc = pivot_rc[pivot_rc.sum(axis=0).sort_values(ascending=False).index]
+    pivot_m = pivot_m[pivot_m.sum(axis=0).sort_values(ascending=False).index]
+
+    n_rc = len(pivot_rc.columns)
+    n_m = len(pivot_m.columns)
+    n_rows = len(existing)
+
+    if n_rc + n_m == 0:
+        print("  Skipped heatmap_stage_rc_manifest: no data after grouping.")
         return
 
-    fig, ax = plt.subplots(figsize=cfg["figsize"])
-    sns.heatmap(
-        pivot, ax=ax,
-        cmap=cfg["cmap"],
-        linewidths=0.5, linecolor="#dddddd",
-        annot=True, fmt="d",
-        annot_kws={"size": FONT["annot"] + 1},
-        cbar_kws={"label": "Issue Count", "shrink": 0.5},
+    vmax = max(
+        int(pivot_rc.values.max()) if n_rc else 0,
+        int(pivot_m.values.max()) if n_m else 0,
+        1,
     )
-    ax.set_title("Lifecycle Stage × Manifest Co-occurrence",
-                 fontsize=FONT["title"], fontfamily=FONT["family"], pad=14)
-    ax.set_xlabel("Manifest", fontsize=FONT["axis_label"], fontfamily=FONT["family"])
-    ax.set_ylabel("Lifecycle Stage", fontsize=FONT["axis_label"], fontfamily=FONT["family"])
-    ax.tick_params(axis="x", labelsize=FONT["tick"], rotation=45)
-    ax.tick_params(axis="y", labelsize=FONT["tick"], rotation=0)
-    plt.xticks(ha="right")
-    plt.tight_layout()
 
-    path = output_dir / "heatmap_stage_manifest.pdf"
+    # square=True enforces equal cell width and height; figure size gives enough canvas
+    cell = 0.36
+    fig_w = (n_rc + n_m) * cell + 3.4
+    fig_h = n_rows * cell + 1.8
+
+    fig, (ax_rc, ax_m) = plt.subplots(
+        1,
+        2,
+        figsize=(fig_w, fig_h),
+        sharey=True,
+        gridspec_kw={"wspace": 0.15, "width_ratios": [n_rc, n_m]},
+    )
+
+    _kw: dict[str, Any] = dict(
+        cmap="YlOrRd",
+        vmin=0,
+        vmax=vmax,
+        linewidths=0.3,
+        linecolor="#dddddd",
+        annot=True,
+        fmt="d",
+        annot_kws={"size": FONT["annot"] + 3},
+        cbar=False,
+        square=True,
+    )
+    sns.heatmap(pivot_rc, ax=ax_rc, **_kw)
+    sns.heatmap(pivot_m, ax=ax_m, **_kw)
+
+    ax_rc.set_title(
+        "Root Cause", fontsize=FONT["axis_label"], fontfamily=FONT["family"], pad=5
+    )
+    ax_m.set_title(
+        "Manifest", fontsize=FONT["axis_label"], fontfamily=FONT["family"], pad=5
+    )
+
+    ax_rc.set_ylabel(
+        "Lifecycle Stage", fontsize=FONT["axis_label"], fontfamily=FONT["family"]
+    )
+    ax_m.set_ylabel("")
+
+    # Remove the column-name labels seaborn inherits from the pivot index/columns
+    ax_rc.set_xlabel("")
+    ax_m.set_xlabel("")
+
+    # Wrap multi-word stage labels at natural word boundaries only (no mid-word breaks)
+    wrapped = [
+        "\n".join(
+            textwrap.wrap(
+                lbl.get_text(), width=12, break_long_words=False, break_on_hyphens=False
+            )
+        )
+        for lbl in ax_rc.get_yticklabels()
+    ]
+    ax_rc.set_yticklabels(wrapped, fontsize=FONT["tick"], rotation=0)
+
+    for ax in (ax_rc, ax_m):
+        ax.tick_params(axis="x", labelsize=FONT["tick"], rotation=45)
+        ax.tick_params(axis="y", labelsize=FONT["tick"], rotation=0, length=0)
+        plt.setp(ax.get_xticklabels(), ha="right")
+
+    sm = plt.cm.ScalarMappable(
+        cmap="YlOrRd", norm=matplotlib.colors.Normalize(vmin=0, vmax=vmax)
+    )
+    sm.set_array([])
+    cbar = fig.colorbar(sm, ax=[ax_rc, ax_m], shrink=0.8, aspect=25, pad=0.02)
+    cbar.ax.tick_params(labelsize=FONT["tick"])
+
+    path = output_dir / "heatmap_stage_rc_manifest.pdf"
     fig.savefig(str(path), dpi=DPI, format="pdf", bbox_inches="tight")
     plt.close(fig)
     print(f"  Saved: {path}")
 
 
 # ─── Command entry point ──────────────────────────────────────────────────────
+
 
 def run(df: pd.DataFrame, args: argparse.Namespace) -> None:
     """Generate all visualisation PDFs: Sankey causal flow and co-occurrence heatmaps."""
@@ -369,18 +541,22 @@ def run(df: pd.DataFrame, args: argparse.Namespace) -> None:
 
     print("Building Sankey causal flow…")
     _build_sankey(
-        df, output_dir, order,
+        df,
+        output_dir,
+        order,
         highlight_mode=args.highlight_mode,
         highlight_top_n=args.highlight_top_n,
         highlight_pareto_pct=args.highlight_pareto_pct,
         highlight_min_lift=args.highlight_min_lift,
     )
 
-    print("Building Root Cause × Manifest heatmap…")
-    _heatmap_rc_manifest(df, output_dir)
+    top_k = _parse_topk(args.heatmap_topk) if args.heatmap_topk_enable else None
 
-    print("Building Lifecycle Stage × Manifest heatmap…")
-    _heatmap_stage_manifest(df, output_dir)
+    print("Building Root Cause × Manifest heatmap…")
+    _heatmap_rc_manifest(df, output_dir, top_k)
+
+    print("Building Lifecycle Stage × Root Cause | Manifest heatmap…")
+    _heatmap_stage_rc_manifest(df, output_dir, top_k)
 
     print(f"\nDone. All files written to: {output_dir}")
 
@@ -439,5 +615,24 @@ def register(subparsers) -> None:
         default=1.5,
         metavar="LIFT",
         help="Minimum pairwise lift to highlight a link (used with --highlight-mode surprise). Default: 1.5",
+    )
+
+    _tk = HEATMAP["top_k"]
+    _default_spec = f"l{_tk['lifecycle']}m{_tk['manifest']}r{_tk['root_cause']}"
+    sub.add_argument(
+        "--heatmap-topk-enable",
+        action="store_true",
+        default=False,
+        help="Restrict each heatmap axis to the top-k most-frequent categories (see --heatmap-topk).",
+    )
+    sub.add_argument(
+        "--heatmap-topk",
+        default=_default_spec,
+        metavar="SPEC",
+        help=(
+            "Top-k spec for heatmap axes. Format: l<n>m<n>r<n> where l=lifecycle, "
+            f"m=manifest, r=root_cause. Only used when --heatmap-topk-enable is set. "
+            f"Default: {_default_spec}"
+        ),
     )
     sub.set_defaults(func=run)
