@@ -617,6 +617,6 @@ def register(subparsers) -> None:
         "--sweep",
         action="store_true",
         default=False,
-        help="Sweep sample_frac across [0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8] and show kappa stability (incompatible with --mode both)",
+        help="Sweep sample_frac across [0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8] and show kappa stability across all modes.",
     )
     sub.set_defaults(func=run)

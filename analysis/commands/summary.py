@@ -1,9 +1,12 @@
+"""summary command — print a high-level dataset overview to stdout."""
+
 import argparse
 
 import pandas as pd
 
 
 def run(df: pd.DataFrame, args: argparse.Namespace) -> None:
+    """Print a high-level summary of the dataset to stdout."""
     print(f"Dataset: {len(df)} issues across {df['repo'].nunique()} repos\n")
 
     print("--- Issues per repo ---")
@@ -23,5 +26,6 @@ def run(df: pd.DataFrame, args: argparse.Namespace) -> None:
 
 
 def register(subparsers) -> None:
+    """Register the summary subcommand."""
     sub = subparsers.add_parser("summary", help="Print a high-level summary of the dataset")
     sub.set_defaults(func=run)
