@@ -122,7 +122,10 @@ starts with wrong settings. Does not cover model or tool output — use
 | `overly-strict-validation` | A validation rule rejects input that is actually valid, causing false failures                                                                                                                                                                                            |
 | `wrong-config-value`       | A required configuration asset or parameter holds a value, structure, or format that deviates from what the consuming system expects, causing the system to silently misread, skip, or reject the configuration and fall back to absent or incorrect behavior at runtime. |
 
-| `missing-config-value`     | A required configuration entry is absent from a configuration asset, causing the consuming system to find no valid rule or parameter for the operation and fall back to a default or absent behavior that does not satisfy the operational contract. |
+| `missing-config-value` | A required configuration entry is absent from a
+configuration asset, causing the consuming system to find no valid rule or
+parameter for the operation and fall back to a default or absent behavior that
+does not satisfy the operational contract. |
 
 ### API & Dependencies
 
