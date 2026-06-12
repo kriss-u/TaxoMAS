@@ -124,7 +124,7 @@ pip install pandas matplotlib seaborn numpy scipy networkx mlxtend plotly scikit
 ./run_all.sh
 ```
 
-This runs all 10 steps in order. If `data/issues-classified.csv` already exists,
+This runs all 11 steps in order. If `data/issues-classified.csv` already exists,
 Step 1 (classification) is skipped automatically. To force reclassification:
 
 ```bash
@@ -147,6 +147,7 @@ All outputs are written to `output/`.
 | 8    | `correlate`   | stdout — chi-squared tables                             |
 | 9    | `network`     | `output/network_correlation.pdf`                        |
 | 10   | `visualize`   | `output/sankey_causal_flow.pdf`, `output/heatmap_*.pdf` |
+| 11   | `appendix`    | `output/appendix/*.md`                                  |
 
 ---
 
@@ -287,6 +288,25 @@ python analyze.py visualize --highlight-mode pareto --highlight-pareto-pct 80
 stages, `m` = manifest, `r` = root cause (e.g. `l5r10m6` keeps the top 5 stages,
 10 root causes, 6 manifestations).
 
+### appendix
+
+Generates publication-ready appendix tables as Markdown:
+
+- **Kappa stability** (`kappa_stability.md`) — 20-80% bootstrap
+  stability of Cohen's kappa per dimension (Root Cause, Manifestation,
+  Lifecycle Stage, Lifecycle Substage), computed on the raw two-annotator
+  data, for both stratified and random sampling. Values are reported as
+  mean (standard deviation) to 3 decimal places.
+- **Agent-related issue labels** (`agent_labels.md`) — agent-related
+  GitHub issue labels per repository.
+- **Lifecycle Origin** (`lifecycle_origin.md`) — issue counts by
+  Lifecycle Stage / Substage per repository, with row totals.
+
+```bash
+python analyze.py appendix
+python analyze.py appendix --output output/appendix --seed 42 --samples 30
+```
+
 ---
 
 ## Output files reference
@@ -307,6 +327,9 @@ stages, `m` = manifest, `r` = root cause (e.g. `l5r10m6` keeps the top 5 stages,
 | `output/sankey_causal_flow.pdf`             | `visualize`   | Sankey causal-flow diagram                              |
 | `output/heatmap_rc_manifest.pdf`            | `visualize`   | Root Cause × Manifest co-occurrence heatmap             |
 | `output/heatmap_stage_rc_manifest.pdf`      | `visualize`   | Lifecycle Stage × Root Cause and Manifest (combined)    |
+| `output/appendix/kappa_stability.md`        | `appendix`    | Appendix table — kappa bootstrap stability              |
+| `output/appendix/agent_labels.md`           | `appendix`    | Appendix table — agent-related issue labels             |
+| `output/appendix/lifecycle_origin.md`       | `appendix`    | Appendix table — Lifecycle Origin counts                |
 
 ---
 
