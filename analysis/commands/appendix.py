@@ -16,6 +16,7 @@ Usage:
 
 import argparse
 from pathlib import Path
+from typing import cast
 
 import numpy as np
 import pandas as pd
@@ -26,7 +27,12 @@ from analysis.config import (
     LIFECYCLE_SUBSTAGE_MAP,
 )
 from analysis.data import load
-from analysis.commands.validate import DEFAULT_ANNOTATORS, DIMENSIONS, _sweep_collect
+from analysis.commands.validate import (
+    DEFAULT_ANNOTATORS,
+    DIMENSIONS,
+    _kappa_row,
+    _sweep_collect,
+)
 
 FRACS = [0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8]
 
@@ -69,7 +75,7 @@ AGENT_LABELS: dict[str, list[str]] = {
 def _build_kappa_table(
     annotators: pd.DataFrame, samples: int, stratify_by: str, seed: int
 ) -> pd.DataFrame:
-    """Build Appendix A: 20-80% bootstrap stability of Cohen's kappa."""
+    """Build 20-80% bootstrap stability of Cohen's kappa."""
     dim_labels = [d[0] for d in DIMENSIONS]
     sweep_args = argparse.Namespace(samples=samples, stratify_by=stratify_by)
     rng = np.random.default_rng(seed)
@@ -82,9 +88,26 @@ def _build_kappa_table(
         for sampling_label, rows in (("Stratified", strat_rows), ("Random", rand_rows)):
             record = {"Dimension": DIM_DISPLAY[dim], "Sampling": sampling_label}
             for frac, row in zip(FRACS, rows):
-                record[f"{frac:.0%}"] = f"{row[f'mean_{dim}']:.3f} ({row[f'std_{dim}']:.3f})"
+                record[f"{frac:.0%}"] = (
+                    f"{row[f'mean_{dim}']:.3f} ({row[f'std_{dim}']:.3f})"
+                )
             records.append(record)
 
+    return pd.DataFrame(records)
+
+
+def _build_overall_kappa_table(annotators: pd.DataFrame) -> pd.DataFrame:
+    """Build the overall (full-sample) Cohen's kappa table, one row per dimension."""
+    overall_row = _kappa_row(annotators)
+    records = []
+    for label, _, _ in DIMENSIONS:
+        records.append(
+            {
+                "Dimension": DIM_DISPLAY[label],
+                "Kappa": f"{overall_row[label]:.3f}",
+                "N": overall_row[f"_n_{label}"],
+            }
+        )
     return pd.DataFrame(records)
 
 
@@ -102,16 +125,13 @@ def _build_lifecycle_origin_table(df: pd.DataFrame) -> pd.DataFrame:
     work["Repo"] = work["repo"].map(REPO_LABELS)
     repo_cols = list(REPO_LABELS.values())
 
-    pivot = (
-        work.pivot_table(
-            index=["Lifecycle Stage", "Substage"],
-            columns="Repo",
-            values="Issue #",
-            aggfunc="count",
-            fill_value=0,
-        )
-        .reindex(columns=repo_cols, fill_value=0)
-    )
+    pivot = work.pivot_table(
+        index=["Lifecycle Stage", "Substage"],
+        columns="Repo",
+        values="Issue #",
+        aggfunc="count",
+        fill_value=0,
+    ).reindex(columns=repo_cols, fill_value=0)
 
     rows = []
     for stage_raw, stage_label in LIFECYCLE_STAGES.items():
@@ -119,8 +139,11 @@ def _build_lifecycle_origin_table(df: pd.DataFrame) -> pd.DataFrame:
             key = (stage_label, substage_label)
             if key not in pivot.index:
                 continue
-            counts = pivot.loc[key]
-            record = {"Stage": stage_label, "Substage": substage_label}
+            counts = cast(pd.Series, pivot.loc[key])
+            record: dict[str, object] = {
+                "Stage": stage_label,
+                "Substage": substage_label,
+            }
             for col in repo_cols:
                 record[col] = int(counts[col])
             record["Total"] = int(counts.sum())
@@ -159,20 +182,34 @@ def _markdown_table(df: pd.DataFrame, aligns: list[str]) -> str:
     return "\n".join(lines)
 
 
+def _render_section(
+    df: pd.DataFrame,
+    aligns: list[str],
+    title: str,
+    collapse_col: str | None = None,
+) -> str:
+    """Render a single titled table section as markdown."""
+    display = df.copy()
+    if collapse_col is not None:
+        display[collapse_col] = _collapse_repeated(display[collapse_col].tolist())
+    return f"## {title}\n\n{_markdown_table(display, aligns)}\n"
+
+
 def _write_table(
     df: pd.DataFrame,
     aligns: list[str],
     title: str,
     path: Path,
     collapse_col: str | None = None,
+    extra_sections: list[tuple[str, pd.DataFrame, list[str]]] | None = None,
 ) -> None:
-    """Write a table to <path>.md."""
-    display = df.copy()
-    if collapse_col is not None:
-        display[collapse_col] = _collapse_repeated(display[collapse_col].tolist())
+    """Write a table to <path>.md, optionally followed by additional titled sections."""
+    sections = [_render_section(df, aligns, title, collapse_col)]
+    for extra_title, extra_df, extra_aligns in extra_sections or []:
+        sections.append(_render_section(extra_df, extra_aligns, extra_title))
 
     md_path = path.with_suffix(".md")
-    md_path.write_text(f"## {title}\n\n{_markdown_table(display, aligns)}\n")
+    md_path.write_text("\n".join(sections))
     print(f"  Wrote: {md_path}")
 
 
@@ -185,12 +222,22 @@ def run(df: pd.DataFrame, args: argparse.Namespace) -> None:
     output_dir.mkdir(parents=True, exist_ok=True)
 
     annotators = load(args.annotators)
-    kappa_table = _build_kappa_table(annotators, args.samples, args.stratify_by, args.seed)
+    kappa_table = _build_kappa_table(
+        annotators, args.samples, args.stratify_by, args.seed
+    )
+    overall_kappa_table = _build_overall_kappa_table(annotators)
     _write_table(
         kappa_table,
         aligns=["l", "l"] + ["c"] * len(FRACS),
-        title="Appendix A: 20-80% Bootstrapping Stability (Cohen's Kappa)",
+        title="20-80% Bootstrapping Stability (Cohen's Kappa)",
         path=output_dir / "kappa_stability",
+        extra_sections=[
+            (
+                "Overall Cohen's Kappa (Full Sample)",
+                overall_kappa_table,
+                ["l", "c", "c"],
+            )
+        ],
     )
 
     labels_table = _build_agent_labels_table()
