@@ -25,6 +25,8 @@ from analysis.config import (
     DEFAULT_OUTPUT_DIR,
     LIFECYCLE_STAGES,
     LIFECYCLE_SUBSTAGE_MAP,
+    MANIFEST_GROUPS,
+    ROOT_CAUSE_GROUPS,
 )
 from analysis.data import load
 from analysis.commands.validate import (
@@ -117,6 +119,36 @@ def _build_agent_labels_table() -> pd.DataFrame:
         {"Repository": repo, "Issue Labels": ", ".join(labels)}
         for repo, labels in AGENT_LABELS.items()
     )
+
+
+def _build_category_origin_table(
+    df: pd.DataFrame, col: str, groups: dict[str, list[str]]
+) -> pd.DataFrame:
+    """Build an origin table: counts by category group per repository."""
+    work = df.copy()
+    work["Repo"] = work["repo"].map(REPO_LABELS)
+    repo_cols = list(REPO_LABELS.values())
+
+    pivot = work.pivot_table(
+        index=col,
+        columns="Repo",
+        values="Issue #",
+        aggfunc="count",
+        fill_value=0,
+    ).reindex(columns=repo_cols, fill_value=0)
+
+    rows = []
+    for group_label in groups:
+        if group_label not in pivot.index:
+            continue
+        counts = cast(pd.Series, pivot.loc[group_label])
+        record: dict[str, object] = {col: group_label}
+        for repo_col in repo_cols:
+            record[repo_col] = int(counts[repo_col])
+        record["Total"] = int(counts.sum())
+        rows.append(record)
+
+    return pd.DataFrame(rows)
 
 
 def _build_lifecycle_origin_table(df: pd.DataFrame) -> pd.DataFrame:
@@ -256,6 +288,22 @@ def run(df: pd.DataFrame, args: argparse.Namespace) -> None:
         title="Lifecycle Origin",
         path=output_dir / "lifecycle_origin",
         collapse_col="Stage",
+    )
+
+    root_cause_table = _build_category_origin_table(df, "Root Cause", ROOT_CAUSE_GROUPS)
+    _write_table(
+        root_cause_table,
+        aligns=["l"] + ["c"] * (n_repo_cols + 1),
+        title="Root Cause Origin",
+        path=output_dir / "root_cause_origin",
+    )
+
+    manifest_table = _build_category_origin_table(df, "Manifest", MANIFEST_GROUPS)
+    _write_table(
+        manifest_table,
+        aligns=["l"] + ["c"] * (n_repo_cols + 1),
+        title="Manifest Origin",
+        path=output_dir / "manifest_origin",
     )
 
     print(f"\nDone. All tables written to: {output_dir}")
