@@ -113,7 +113,7 @@ PROFILE = {
     "cols": ["Root Cause", "Manifest", "Lifecycle Stage"],
     "top_n": 5,  # top-N items per column per repo
     "figsize": (20, 6),  # per-column heatmap (w, h)
-    "cmap": "RdPu",
+    "cmap": "YlOrRd",
     "min_issues": 5,  # repos with fewer issues are excluded
 }
 
@@ -347,7 +347,7 @@ register_fonts()
 HEATMAP = {
     # Root Cause × Manifest
     "rc_manifest": {
-        "figsize": (6.5, 5.0),
+        "figsize": (8.5, 5.5),
         "cmap": "YlOrRd",
     },
     # Lifecycle Stage × Manifest

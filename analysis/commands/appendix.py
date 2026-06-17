@@ -254,6 +254,8 @@ def run(df: pd.DataFrame, args: argparse.Namespace) -> None:
     output_dir.mkdir(parents=True, exist_ok=True)
 
     annotators = load(args.annotators)
+    if args.exclude_repos:
+        annotators = annotators[~annotators["repo"].isin(args.exclude_repos)]
     kappa_table = _build_kappa_table(
         annotators, args.samples, args.stratify_by, args.seed
     )

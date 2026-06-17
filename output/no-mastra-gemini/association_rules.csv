@@ -1,0 +1,749 @@
+antecedents,consequents,support,confidence,lift,leverage,conviction
+"Lifecycle Stage=Multi-Agent Coordination, repo=microsoft/semantic-kernel",Substage=Handoff Policy,0.024,1.0,31.25,0.023232,inf
+Substage=Handoff Policy,"Lifecycle Stage=Multi-Agent Coordination, repo=microsoft/semantic-kernel",0.024,0.75,31.25,0.023232,3.904
+"Lifecycle Stage=Multi-Agent Coordination, Root Cause=Agent Handoff",Substage=Shared Context,0.024,0.6,25.0,0.02304,2.44
+Substage=Shared Context,"Lifecycle Stage=Multi-Agent Coordination, Root Cause=Agent Handoff",0.024,1.0,25.0,0.02304,inf
+"Lifecycle Stage=Tool Invocation, Manifest=Unhandled Errors, repo=langgenius/dify","Root Cause=API Call, Substage=Argument Construction",0.024,0.6,18.75,0.02272,2.42
+"Lifecycle Stage=Tool Invocation, Root Cause=API Call","Manifest=Unhandled Errors, Substage=Argument Construction, repo=langgenius/dify",0.024,0.6,18.75,0.02272,2.42
+"Manifest=Unhandled Errors, Substage=Argument Construction, repo=langgenius/dify","Lifecycle Stage=Tool Invocation, Root Cause=API Call",0.024,0.75,18.75,0.02272,3.84
+"Root Cause=API Call, Substage=Argument Construction","Lifecycle Stage=Tool Invocation, Manifest=Unhandled Errors, repo=langgenius/dify",0.024,0.75,18.75,0.02272,3.84
+"Lifecycle Stage=Execution, repo=langgenius/dify",Substage=Response Postprocessing,0.024,0.5,15.625,0.022464,1.936
+"Lifecycle Stage=Initialization, Root Cause=Agent Handoff","Substage=Config or Params, repo=microsoft/semantic-kernel",0.024,0.5,15.625,0.022464,1.936
+"Substage=Config or Params, repo=microsoft/semantic-kernel","Lifecycle Stage=Initialization, Root Cause=Agent Handoff",0.024,0.75,15.625,0.022464,3.808
+Substage=Response Postprocessing,"Lifecycle Stage=Execution, repo=langgenius/dify",0.024,0.75,15.625,0.022464,3.808
+Lifecycle Stage=Multi-Agent Coordination,"Root Cause=Agent Handoff, Substage=Shared Context",0.024,0.33333333333333337,13.88888888888889,0.022272,1.464
+Lifecycle Stage=Multi-Agent Coordination,Substage=Handoff Policy,0.032,0.4444444444444445,13.88888888888889,0.029696,1.7424
+Lifecycle Stage=Multi-Agent Coordination,"Substage=Handoff Policy, repo=microsoft/semantic-kernel",0.024,0.33333333333333337,13.88888888888889,0.022272,1.464
+Lifecycle Stage=Multi-Agent Coordination,Substage=Shared Context,0.024,0.33333333333333337,13.88888888888889,0.022272,1.464
+"Root Cause=Agent Handoff, Substage=Shared Context",Lifecycle Stage=Multi-Agent Coordination,0.024,1.0,13.88888888888889,0.022272,inf
+Substage=Handoff Policy,Lifecycle Stage=Multi-Agent Coordination,0.032,1.0,13.88888888888889,0.029696,inf
+"Substage=Handoff Policy, repo=microsoft/semantic-kernel",Lifecycle Stage=Multi-Agent Coordination,0.024,1.0,13.88888888888889,0.022272,inf
+Substage=Shared Context,Lifecycle Stage=Multi-Agent Coordination,0.024,1.0,13.88888888888889,0.022272,inf
+"Lifecycle Stage=Tool Invocation, Manifest=Unhandled Errors, Substage=Argument Construction, repo=langgenius/dify",Root Cause=API Call,0.024,0.75,13.392857142857142,0.022208000000000002,3.776
+"Manifest=Unhandled Errors, Substage=Argument Construction, repo=langgenius/dify",Root Cause=API Call,0.024,0.75,13.392857142857142,0.022208000000000002,3.776
+Root Cause=API Call,"Lifecycle Stage=Tool Invocation, Manifest=Unhandled Errors, Substage=Argument Construction, repo=langgenius/dify",0.024,0.42857142857142855,13.392857142857142,0.022208000000000002,1.694
+Root Cause=API Call,"Manifest=Unhandled Errors, Substage=Argument Construction, repo=langgenius/dify",0.024,0.42857142857142855,13.392857142857142,0.022208000000000002,1.694
+"Lifecycle Stage=Initialization, repo=microsoft/semantic-kernel","Root Cause=Agent Handoff, Substage=Config or Params",0.024,0.5,12.5,0.02208,1.92
+"Root Cause=Agent Handoff, Substage=Config or Params","Lifecycle Stage=Initialization, repo=microsoft/semantic-kernel",0.024,0.6,12.5,0.02208,2.38
+"Lifecycle Stage=Execution, Manifest=Incorrect Output, repo=microsoft/semantic-kernel",Root Cause=Execution Order,0.024,0.6,10.714285714285714,0.02176,2.36
+"Lifecycle Stage=Initialization, Manifest=Incorrect Output","Root Cause=Agent Handoff, Substage=Config or Params",0.024,0.42857142857142855,10.714285714285714,0.02176,1.68
+"Lifecycle Stage=Tool Invocation, Manifest=Unhandled Errors, repo=langgenius/dify",Root Cause=API Call,0.024,0.6,10.714285714285714,0.02176,2.36
+Root Cause=API Call,"Lifecycle Stage=Tool Invocation, Manifest=Unhandled Errors, repo=langgenius/dify",0.024,0.42857142857142855,10.714285714285714,0.02176,1.68
+"Root Cause=Agent Handoff, Substage=Config or Params","Lifecycle Stage=Initialization, Manifest=Incorrect Output",0.024,0.6,10.714285714285714,0.02176,2.36
+Root Cause=Execution Order,"Lifecycle Stage=Execution, Manifest=Incorrect Output, repo=microsoft/semantic-kernel",0.024,0.42857142857142855,10.714285714285714,0.02176,1.68
+"Lifecycle Stage=Execution, Manifest=Incorrect Output","Root Cause=Execution Order, Substage=Orchestration Error",0.024,0.33333333333333337,10.416666666666668,0.021696,1.452
+"Lifecycle Stage=Execution, Manifest=Incorrect Output","Root Cause=Execution Order, repo=microsoft/semantic-kernel",0.024,0.33333333333333337,10.416666666666668,0.021696,1.452
+"Lifecycle Stage=Execution, Manifest=Unhandled Errors",Substage=Response Postprocessing,0.024,0.33333333333333337,10.416666666666668,0.021696,1.452
+"Root Cause=Execution Order, Substage=Orchestration Error","Lifecycle Stage=Execution, Manifest=Incorrect Output",0.024,0.75,10.416666666666668,0.021696,3.712
+"Root Cause=Execution Order, repo=microsoft/semantic-kernel","Lifecycle Stage=Execution, Manifest=Incorrect Output",0.024,0.75,10.416666666666668,0.021696,3.712
+Substage=Response Postprocessing,"Lifecycle Stage=Execution, Manifest=Unhandled Errors",0.024,0.75,10.416666666666668,0.021696,3.712
+"Lifecycle Stage=Execution, Root Cause=Execution Order","Manifest=Incorrect Output, Substage=Orchestration Error",0.024,0.5,10.416666666666666,0.021696,1.904
+"Lifecycle Stage=Initialization, Root Cause=Agent Handoff","Manifest=Incorrect Output, Substage=Config or Params",0.024,0.5,10.416666666666666,0.021696,1.904
+"Lifecycle Stage=Tool Invocation, Manifest=Unhandled Errors, Root Cause=API Call","Substage=Argument Construction, repo=langgenius/dify",0.024,1.0,10.416666666666666,0.021696,inf
+"Manifest=Incorrect Output, Substage=Config or Params","Lifecycle Stage=Initialization, Root Cause=Agent Handoff",0.024,0.5,10.416666666666666,0.021696,1.904
+"Manifest=Incorrect Output, Substage=Orchestration Error","Lifecycle Stage=Execution, Root Cause=Execution Order",0.024,0.5,10.416666666666666,0.021696,1.904
+"Lifecycle Stage=Initialization, Manifest=Incorrect Output","Substage=Config or Params, repo=microsoft/agent-framework",0.032,0.5714285714285714,10.204081632653061,0.028864,2.2026666666666666
+"Substage=Config or Params, repo=microsoft/agent-framework","Lifecycle Stage=Initialization, Manifest=Incorrect Output",0.032,0.5714285714285714,10.204081632653061,0.028864,2.2026666666666666
+"Lifecycle Stage=Execution, Manifest=Incorrect Output",Root Cause=Execution Order,0.04,0.5555555555555556,9.920634920634921,0.035968,2.124
+Root Cause=Execution Order,"Lifecycle Stage=Execution, Manifest=Incorrect Output",0.04,0.7142857142857143,9.920634920634921,0.035968,3.248
+"Lifecycle Stage=Initialization, Manifest=Incorrect Output, Root Cause=Agent Handoff",Substage=Config or Params,0.024,1.0,9.615384615384615,0.021504000000000002,inf
+"Lifecycle Stage=Initialization, Manifest=Incorrect Output, repo=microsoft/agent-framework",Substage=Config or Params,0.032,1.0,9.615384615384615,0.028672,inf
+"Lifecycle Stage=Initialization, Root Cause=Agent Handoff, repo=microsoft/semantic-kernel",Substage=Config or Params,0.024,1.0,9.615384615384615,0.021504000000000002,inf
+"Manifest=Tool Call Errors, repo=langgenius/dify",Root Cause=Data Transformation,0.024,1.0,9.615384615384615,0.021504000000000002,inf
+Substage=Config or Params,"Lifecycle Stage=Initialization, Manifest=Incorrect Output, repo=microsoft/agent-framework",0.032,0.3076923076923077,9.615384615384615,0.028672,1.3982222222222223
+"Lifecycle Stage=Tool Invocation, Root Cause=API Call, Substage=Argument Construction","Manifest=Unhandled Errors, repo=langgenius/dify",0.024,0.75,9.375,0.02144,3.68
+"Manifest=Unhandled Errors, repo=langgenius/dify","Lifecycle Stage=Tool Invocation, Root Cause=API Call, Substage=Argument Construction",0.024,0.3,9.375,0.02144,1.382857142857143
+"Manifest=Unhandled Errors, repo=langgenius/dify","Root Cause=API Call, Substage=Argument Construction",0.024,0.3,9.375,0.02144,1.382857142857143
+"Root Cause=API Call, Substage=Argument Construction","Manifest=Unhandled Errors, repo=langgenius/dify",0.024,0.75,9.375,0.02144,3.68
+"Lifecycle Stage=Execution, Manifest=Incorrect Output, Substage=Orchestration Error",Root Cause=Execution Order,0.024,0.5,8.928571428571429,0.021312,1.888
+"Manifest=Incorrect Output, Substage=Orchestration Error",Root Cause=Execution Order,0.024,0.5,8.928571428571429,0.021312,1.888
+Root Cause=Execution Order,"Lifecycle Stage=Execution, Manifest=Incorrect Output, Substage=Orchestration Error",0.024,0.42857142857142855,8.928571428571427,0.021312,1.666
+Root Cause=Execution Order,"Manifest=Incorrect Output, Substage=Orchestration Error",0.024,0.42857142857142855,8.928571428571427,0.021312,1.666
+"Lifecycle Stage=Tool Invocation, Root Cause=API Call, repo=langgenius/dify","Manifest=Unhandled Errors, Substage=Argument Construction",0.024,0.75,8.522727272727273,0.021184,3.648
+"Root Cause=API Call, repo=langgenius/dify","Lifecycle Stage=Tool Invocation, Manifest=Unhandled Errors, Substage=Argument Construction",0.024,0.75,8.522727272727273,0.021184,3.648
+"Root Cause=API Call, repo=langgenius/dify","Manifest=Unhandled Errors, Substage=Argument Construction",0.024,0.75,8.522727272727273,0.021184,3.648
+"Lifecycle Stage=Tool Invocation, Root Cause=API Call","Substage=Argument Construction, repo=langgenius/dify",0.032,0.8,8.333333333333334,0.02816,4.520000000000001
+"Lifecycle Stage=Tool Invocation, repo=microsoft/autogen",Manifest=Tool Call Errors,0.024,0.6,8.333333333333334,0.02112,2.32
+Manifest=Tool Call Errors,"Lifecycle Stage=Tool Invocation, repo=microsoft/autogen",0.024,0.33333333333333337,8.333333333333334,0.02112,1.44
+"Substage=Argument Construction, repo=langgenius/dify","Lifecycle Stage=Tool Invocation, Root Cause=API Call",0.032,0.3333333333333333,8.333333333333332,0.02816,1.4399999999999997
+Substage=Config or Params,"Lifecycle Stage=Initialization, Manifest=Incorrect Output",0.048,0.46153846153846156,8.241758241758243,0.042176,1.7531428571428571
+"Lifecycle Stage=Initialization, Manifest=Incorrect Output",Substage=Config or Params,0.048,0.8571428571428571,8.241758241758241,0.042176,6.2719999999999985
+"Lifecycle Stage=Initialization, Root Cause=Agent Handoff",Substage=Config or Params,0.04,0.8333333333333334,8.012820512820513,0.035008,5.376000000000001
+Substage=Config or Params,"Lifecycle Stage=Initialization, Root Cause=Agent Handoff",0.04,0.38461538461538464,8.012820512820513,0.035008,1.547
+"Lifecycle Stage=Execution, Root Cause=Execution Order","Manifest=Incorrect Output, repo=microsoft/semantic-kernel",0.024,0.5,7.8125,0.020928000000000002,1.8719999999999999
+"Manifest=Incorrect Output, repo=microsoft/semantic-kernel","Lifecycle Stage=Execution, Root Cause=Execution Order",0.024,0.375,7.8125,0.020928000000000002,1.5231999999999999
+"Manifest=Unhandled Errors, Root Cause=API Call","Lifecycle Stage=Tool Invocation, Substage=Argument Construction, repo=langgenius/dify",0.024,0.75,7.8125,0.020928000000000002,3.616
+"Manifest=Unhandled Errors, Root Cause=API Call","Substage=Argument Construction, repo=langgenius/dify",0.024,0.75,7.8125,0.020928000000000002,3.616
+"Lifecycle Stage=Initialization, repo=microsoft/agent-framework","Manifest=Incorrect Output, Substage=Config or Params",0.032,0.36363636363636365,7.575757575757576,0.027776000000000002,1.496
+"Lifecycle Stage=Tool Invocation, repo=microsoft/semantic-kernel","Manifest=Unhandled Errors, Substage=Result Parsing",0.032,0.36363636363636365,7.575757575757576,0.027776000000000002,1.496
+"Manifest=Incorrect Output, Substage=Config or Params","Lifecycle Stage=Initialization, repo=microsoft/agent-framework",0.032,0.6666666666666666,7.575757575757576,0.027776000000000002,2.7359999999999998
+"Manifest=Unhandled Errors, Substage=Result Parsing","Lifecycle Stage=Tool Invocation, repo=microsoft/semantic-kernel",0.032,0.6666666666666666,7.575757575757576,0.027776000000000002,2.7359999999999998
+"Lifecycle Stage=Tool Invocation, Root Cause=API Call","Manifest=Unhandled Errors, repo=langgenius/dify",0.024,0.6,7.5,0.0208,2.3
+"Manifest=Unhandled Errors, Root Cause=Agent Handoff",repo=microsoft/autogen,0.024,0.6,7.5,0.0208,2.3
+"Manifest=Unhandled Errors, repo=langgenius/dify","Lifecycle Stage=Tool Invocation, Root Cause=API Call",0.024,0.3,7.5,0.0208,1.3714285714285714
+repo=microsoft/autogen,"Manifest=Unhandled Errors, Root Cause=Agent Handoff",0.024,0.3,7.5,0.0208,1.3714285714285714
+"Manifest=Unhandled Errors, Root Cause=API Call, Substage=Argument Construction","Lifecycle Stage=Tool Invocation, repo=langgenius/dify",0.024,1.0,7.352941176470588,0.020736,inf
+"Root Cause=API Call, Substage=Argument Construction","Lifecycle Stage=Tool Invocation, repo=langgenius/dify",0.032,1.0,7.352941176470588,0.027648,inf
+"Root Cause=Output Pipeline, Substage=Output Integrity","Lifecycle Stage=Execution, Manifest=Silent Failures",0.024,1.0,7.352941176470588,0.020736,inf
+"Lifecycle Stage=Initialization, Root Cause=Branch Logic",Substage=Config or Params,0.024,0.75,7.211538461538462,0.020672,3.584
+"Lifecycle Stage=Tool Invocation, Root Cause=API Call","Manifest=Unhandled Errors, Substage=Argument Construction",0.024,0.6,6.818181818181818,0.02048,2.28
+"Lifecycle Stage=Tool Invocation, Root Cause=Tool Schema","Manifest=Unhandled Errors, Substage=Argument Construction",0.024,0.6,6.818181818181818,0.02048,2.28
+"Lifecycle Stage=Execution, Manifest=Silent Failures, Root Cause=Output Pipeline",Substage=Output Integrity,0.024,0.42857142857142855,6.696428571428571,0.020416,1.638
+"Manifest=Incorrect Output, repo=microsoft/semantic-kernel",Root Cause=Execution Order,0.024,0.375,6.696428571428571,0.020416,1.5104
+Root Cause=Execution Order,"Manifest=Incorrect Output, repo=microsoft/semantic-kernel",0.024,0.42857142857142855,6.696428571428571,0.020416,1.638
+Substage=Output Integrity,"Lifecycle Stage=Execution, Manifest=Silent Failures, Root Cause=Output Pipeline",0.024,0.375,6.696428571428571,0.020416,1.5104
+"Lifecycle Stage=Initialization, repo=microsoft/semantic-kernel",Substage=Config or Params,0.032,0.6666666666666666,6.410256410256411,0.027008,2.6879999999999997
+Substage=Config or Params,"Lifecycle Stage=Initialization, repo=microsoft/semantic-kernel",0.032,0.3076923076923077,6.410256410256411,0.027008,1.3751111111111112
+"Lifecycle Stage=Execution, Root Cause=Branch Logic","Manifest=Silent Failures, Substage=Streaming Failure",0.032,0.4,6.25,0.02688,1.56
+"Lifecycle Stage=Execution, Root Cause=Output Pipeline","Manifest=Silent Failures, Substage=Output Integrity",0.024,0.3,6.25,0.02016,1.36
+"Lifecycle Stage=Execution, Root Cause=Output Pipeline","Manifest=Silent Failures, Substage=Streaming Failure",0.032,0.4,6.25,0.02688,1.56
+"Lifecycle Stage=Execution, Root Cause=Output Pipeline","Substage=Streaming Failure, repo=microsoft/agent-framework",0.032,0.4,6.25,0.02688,1.56
+"Manifest=Silent Failures, Substage=Output Integrity","Lifecycle Stage=Execution, Root Cause=Output Pipeline",0.024,0.5,6.25,0.02016,1.84
+"Manifest=Silent Failures, Substage=Streaming Failure","Lifecycle Stage=Execution, Root Cause=Branch Logic",0.032,0.5,6.25,0.02688,1.84
+"Manifest=Silent Failures, Substage=Streaming Failure","Lifecycle Stage=Execution, Root Cause=Output Pipeline",0.032,0.5,6.25,0.02688,1.84
+"Substage=Streaming Failure, repo=microsoft/agent-framework","Lifecycle Stage=Execution, Root Cause=Output Pipeline",0.032,0.5,6.25,0.02688,1.84
+"Lifecycle Stage=Initialization, repo=microsoft/agent-framework",Substage=Config or Params,0.056,0.6363636363636365,6.11888111888112,0.046848,2.464000000000001
+Substage=Config or Params,"Lifecycle Stage=Initialization, repo=microsoft/agent-framework",0.056,0.5384615384615385,6.11888111888112,0.046848,1.9760000000000004
+"Lifecycle Stage=Initialization, Manifest=Unhandled Errors",Substage=Config or Params,0.04,0.625,6.009615384615385,0.033344,2.3893333333333335
+Substage=Config or Params,"Lifecycle Stage=Initialization, Manifest=Unhandled Errors",0.04,0.38461538461538464,6.009615384615385,0.033344,1.521
+"Lifecycle Stage=Tool Invocation, Manifest=Unhandled Errors, repo=microsoft/semantic-kernel",Substage=Result Parsing,0.032,0.6666666666666666,5.952380952380952,0.026624000000000002,2.6639999999999997
+"Lifecycle Stage=Tool Invocation, Substage=Argument Construction, repo=langgenius/dify",Root Cause=API Call,0.032,0.3333333333333333,5.952380952380952,0.026624000000000002,1.4159999999999997
+Root Cause=API Call,"Lifecycle Stage=Tool Invocation, Substage=Argument Construction, repo=langgenius/dify",0.032,0.5714285714285714,5.952380952380952,0.026624000000000002,2.1093333333333333
+Root Cause=API Call,"Substage=Argument Construction, repo=langgenius/dify",0.032,0.5714285714285714,5.952380952380952,0.026624000000000002,2.1093333333333333
+"Root Cause=Branch Logic, Substage=Orchestration Error","Lifecycle Stage=Execution, repo=microsoft/semantic-kernel",0.024,1.0,5.952380952380952,0.019968,inf
+"Substage=Argument Construction, repo=langgenius/dify",Root Cause=API Call,0.032,0.3333333333333333,5.952380952380952,0.026624000000000002,1.4159999999999997
+"Lifecycle Stage=Execution, Manifest=Silent Failures, Root Cause=Branch Logic",Substage=Streaming Failure,0.032,0.8,5.88235294117647,0.02656,4.320000000000001
+"Lifecycle Stage=Execution, Root Cause=Output Pipeline, repo=microsoft/agent-framework",Substage=Streaming Failure,0.032,0.8,5.88235294117647,0.02656,4.320000000000001
+"Lifecycle Stage=Execution, Manifest=Silent Failures, repo=microsoft/agent-framework",Substage=Output Integrity,0.024,0.375,5.859375,0.019904,1.4975999999999998
+"Lifecycle Stage=Execution, Substage=Output Integrity","Manifest=Silent Failures, Root Cause=Output Pipeline",0.024,0.375,5.859375,0.019904,1.4975999999999998
+"Manifest=Silent Failures, Root Cause=Output Pipeline","Lifecycle Stage=Execution, Substage=Output Integrity",0.024,0.375,5.859375,0.019904,1.4975999999999998
+"Manifest=Silent Failures, Root Cause=Output Pipeline",Substage=Output Integrity,0.024,0.375,5.859375,0.019904,1.4975999999999998
+Substage=Output Integrity,"Lifecycle Stage=Execution, Manifest=Silent Failures, repo=microsoft/agent-framework",0.024,0.375,5.859375,0.019904,1.4975999999999998
+Substage=Output Integrity,"Manifest=Silent Failures, Root Cause=Output Pipeline",0.024,0.375,5.859375,0.019904,1.4975999999999998
+Lifecycle Stage=Initialization,Substage=Config or Params,0.104,0.5909090909090909,5.6818181818181825,0.085696,2.1902222222222223
+Lifecycle Stage=Initialization,"Substage=Config or Params, repo=microsoft/agent-framework",0.056,0.31818181818181823,5.6818181818181825,0.046144000000000004,1.3845333333333334
+"Lifecycle Stage=Multi-Agent Coordination, Substage=Shared Context",Root Cause=Agent Handoff,0.024,1.0,5.6818181818181825,0.019776000000000002,inf
+"Lifecycle Stage=Tool Invocation, Manifest=Unhandled Errors, repo=microsoft/semantic-kernel",Root Cause=Tool Schema,0.024,0.5,5.6818181818181825,0.019776000000000002,1.824
+"Manifest=Incorrect Output, Root Cause=Agent Handoff, Substage=Config or Params",Lifecycle Stage=Initialization,0.024,1.0,5.6818181818181825,0.019776000000000002,inf
+"Manifest=Incorrect Output, Substage=Config or Params",Lifecycle Stage=Initialization,0.048,1.0,5.6818181818181825,0.039552000000000004,inf
+"Manifest=Incorrect Output, Substage=Config or Params, repo=microsoft/agent-framework",Lifecycle Stage=Initialization,0.032,1.0,5.6818181818181825,0.026368000000000003,inf
+"Manifest=Unhandled Errors, Substage=Config or Params",Lifecycle Stage=Initialization,0.04,1.0,5.6818181818181825,0.03296,inf
+"Root Cause=Agent Handoff, Substage=Config or Params",Lifecycle Stage=Initialization,0.04,1.0,5.6818181818181825,0.03296,inf
+"Root Cause=Agent Handoff, Substage=Config or Params, repo=microsoft/semantic-kernel",Lifecycle Stage=Initialization,0.024,1.0,5.6818181818181825,0.019776000000000002,inf
+"Root Cause=Branch Logic, Substage=Config or Params",Lifecycle Stage=Initialization,0.024,1.0,5.6818181818181825,0.019776000000000002,inf
+Substage=Config or Params,Lifecycle Stage=Initialization,0.104,1.0,5.6818181818181825,0.085696,inf
+"Substage=Config or Params, repo=microsoft/agent-framework",Lifecycle Stage=Initialization,0.056,1.0,5.6818181818181825,0.046144000000000004,inf
+"Substage=Config or Params, repo=microsoft/semantic-kernel",Lifecycle Stage=Initialization,0.032,1.0,5.6818181818181825,0.026368000000000003,inf
+Substage=Resource Loading,Lifecycle Stage=Initialization,0.048,1.0,5.6818181818181825,0.039552000000000004,inf
+Substage=Resource Loading,"Lifecycle Stage=Initialization, repo=microsoft/agent-framework",0.024,0.5,5.6818181818181825,0.019776000000000002,1.824
+"Substage=Resource Loading, repo=microsoft/agent-framework",Lifecycle Stage=Initialization,0.024,1.0,5.6818181818181825,0.019776000000000002,inf
+Substage=Shared Context,Root Cause=Agent Handoff,0.024,1.0,5.6818181818181825,0.019776000000000002,inf
+Substage=State Restoration,Lifecycle Stage=Initialization,0.024,1.0,5.6818181818181825,0.019776000000000002,inf
+"Lifecycle Stage=Execution, Root Cause=Branch Logic","Substage=Streaming Failure, repo=microsoft/semantic-kernel",0.032,0.4,5.555555555555556,0.02624,1.5466666666666669
+"Substage=Streaming Failure, repo=microsoft/semantic-kernel","Lifecycle Stage=Execution, Root Cause=Branch Logic",0.032,0.4444444444444445,5.555555555555556,0.02624,1.656
+"Lifecycle Stage=Execution, Manifest=System Unresponsiveness",Substage=Orchestration Error,0.024,0.75,5.514705882352941,0.019648,3.456
+"Lifecycle Stage=Execution, Root Cause=Output Pipeline, repo=microsoft/semantic-kernel",Substage=Streaming Failure,0.024,0.75,5.514705882352941,0.019648,3.456
+"Manifest=Silent Failures, Substage=Argument Construction","Lifecycle Stage=Tool Invocation, repo=langgenius/dify",0.024,0.75,5.514705882352941,0.019648,3.456
+Manifest=System Unresponsiveness,"Lifecycle Stage=Execution, Substage=Orchestration Error",0.024,0.75,5.514705882352941,0.019648,3.456
+Manifest=System Unresponsiveness,Substage=Orchestration Error,0.024,0.75,5.514705882352941,0.019648,3.456
+"Manifest=Unhandled Errors, Root Cause=API Call","Lifecycle Stage=Tool Invocation, repo=langgenius/dify",0.024,0.75,5.514705882352941,0.019648,3.456
+Substage=Output Integrity,"Lifecycle Stage=Execution, Manifest=Silent Failures",0.048,0.75,5.514705882352941,0.039296,3.456
+"Substage=Output Integrity, repo=microsoft/agent-framework","Lifecycle Stage=Execution, Manifest=Silent Failures",0.024,0.75,5.514705882352941,0.019648,3.456
+"Lifecycle Stage=Execution, Manifest=Silent Failures",Substage=Output Integrity,0.048,0.3529411764705882,5.51470588235294,0.039296,1.4465454545454544
+"Lifecycle Stage=Tool Invocation, Manifest=Tool Call Errors",repo=microsoft/autogen,0.024,0.42857142857142855,5.357142857142857,0.01952,1.61
+"Manifest=Unhandled Errors, repo=langgenius/dify",Root Cause=API Call,0.024,0.3,5.357142857142857,0.01952,1.3485714285714285
+Root Cause=API Call,"Manifest=Unhandled Errors, repo=langgenius/dify",0.024,0.42857142857142855,5.357142857142857,0.01952,1.61
+repo=microsoft/autogen,"Lifecycle Stage=Tool Invocation, Manifest=Tool Call Errors",0.024,0.3,5.357142857142857,0.01952,1.3485714285714285
+Manifest=Tool Call Errors,"Root Cause=Data Transformation, repo=langgenius/dify",0.024,0.33333333333333337,5.208333333333334,0.019392,1.404
+"Root Cause=API Call, Substage=Argument Construction","Lifecycle Stage=Tool Invocation, Manifest=Unhandled Errors",0.024,0.75,5.208333333333334,0.019392,3.424
+"Root Cause=API Call, Substage=Argument Construction, repo=langgenius/dify","Lifecycle Stage=Tool Invocation, Manifest=Unhandled Errors",0.024,0.75,5.208333333333334,0.019392,3.424
+"Root Cause=API Call, repo=langgenius/dify","Lifecycle Stage=Tool Invocation, Manifest=Unhandled Errors",0.024,0.75,5.208333333333334,0.019392,3.424
+"Root Cause=Data Transformation, repo=langgenius/dify",Manifest=Tool Call Errors,0.024,0.375,5.208333333333334,0.019392,1.4848000000000001
+"Root Cause=Tool Schema, Substage=Argument Construction","Lifecycle Stage=Tool Invocation, Manifest=Unhandled Errors",0.024,0.75,5.208333333333334,0.019392,3.424
+"Lifecycle Stage=Execution, Manifest=Silent Failures, Substage=Output Integrity",Root Cause=Output Pipeline,0.024,0.5,5.208333333333333,0.019392,1.808
+"Lifecycle Stage=Execution, Manifest=Silent Failures, Substage=Streaming Failure",Root Cause=Output Pipeline,0.032,0.5,5.208333333333333,0.025856,1.808
+"Lifecycle Stage=Execution, Manifest=Silent Failures, repo=microsoft/semantic-kernel",Root Cause=Output Pipeline,0.024,0.5,5.208333333333333,0.019392,1.808
+"Lifecycle Stage=Execution, Substage=Streaming Failure, repo=microsoft/agent-framework",Root Cause=Output Pipeline,0.032,0.5,5.208333333333333,0.025856,1.808
+"Lifecycle Stage=Tool Invocation, Manifest=Unhandled Errors, Root Cause=API Call",Substage=Argument Construction,0.024,1.0,5.208333333333333,0.019392,inf
+"Lifecycle Stage=Tool Invocation, Manifest=Unhandled Errors, Root Cause=API Call, repo=langgenius/dify",Substage=Argument Construction,0.024,1.0,5.208333333333333,0.019392,inf
+"Lifecycle Stage=Tool Invocation, Root Cause=API Call, repo=langgenius/dify",Substage=Argument Construction,0.032,1.0,5.208333333333333,0.025856,inf
+"Lifecycle Stage=Tool Invocation, Root Cause=Data Transformation","Substage=Argument Construction, repo=langgenius/dify",0.032,0.5,5.208333333333333,0.025856,1.808
+"Manifest=Silent Failures, Substage=Output Integrity",Root Cause=Output Pipeline,0.024,0.5,5.208333333333333,0.019392,1.808
+"Manifest=Silent Failures, Substage=Streaming Failure",Root Cause=Output Pipeline,0.032,0.5,5.208333333333333,0.025856,1.808
+"Manifest=Unhandled Errors, Root Cause=API Call, repo=langgenius/dify","Lifecycle Stage=Tool Invocation, Substage=Argument Construction",0.024,1.0,5.208333333333333,0.019392,inf
+"Manifest=Unhandled Errors, Root Cause=API Call, repo=langgenius/dify",Substage=Argument Construction,0.024,1.0,5.208333333333333,0.019392,inf
+"Root Cause=API Call, repo=langgenius/dify","Lifecycle Stage=Tool Invocation, Substage=Argument Construction",0.032,1.0,5.208333333333333,0.025856,inf
+"Root Cause=API Call, repo=langgenius/dify",Substage=Argument Construction,0.032,1.0,5.208333333333333,0.025856,inf
+Root Cause=Output Pipeline,"Lifecycle Stage=Execution, Manifest=Silent Failures, Substage=Streaming Failure",0.032,0.3333333333333333,5.208333333333333,0.025856,1.4039999999999997
+Root Cause=Output Pipeline,"Lifecycle Stage=Execution, Substage=Streaming Failure, repo=microsoft/agent-framework",0.032,0.3333333333333333,5.208333333333333,0.025856,1.4039999999999997
+Root Cause=Output Pipeline,"Manifest=Silent Failures, Substage=Streaming Failure",0.032,0.3333333333333333,5.208333333333333,0.025856,1.4039999999999997
+Root Cause=Output Pipeline,"Substage=Streaming Failure, repo=microsoft/agent-framework",0.032,0.3333333333333333,5.208333333333333,0.025856,1.4039999999999997
+"Substage=Argument Construction, repo=langgenius/dify","Lifecycle Stage=Tool Invocation, Root Cause=Data Transformation",0.032,0.3333333333333333,5.208333333333333,0.025856,1.4039999999999997
+"Substage=Streaming Failure, repo=microsoft/agent-framework",Root Cause=Output Pipeline,0.032,0.5,5.208333333333333,0.025856,1.808
+"Lifecycle Stage=Execution, Root Cause=Output Pipeline",Substage=Streaming Failure,0.056,0.7,5.147058823529411,0.04512,2.8799999999999994
+Substage=Streaming Failure,"Lifecycle Stage=Execution, Root Cause=Output Pipeline",0.056,0.4117647058823529,5.147058823529411,0.04512,1.564
+"Lifecycle Stage=Tool Invocation, Root Cause=Tool Schema","Manifest=Unhandled Errors, repo=microsoft/semantic-kernel",0.024,0.6,5.0,0.019200000000000002,2.1999999999999997
+"Lifecycle Stage=Execution, Manifest=Incorrect Output",Substage=Orchestration Error,0.048,0.6666666666666667,4.901960784313726,0.038208,2.5920000000000005
+Substage=Orchestration Error,"Lifecycle Stage=Execution, Manifest=Incorrect Output",0.048,0.3529411764705882,4.901960784313726,0.038208,1.4341818181818182
+"Lifecycle Stage=Execution, Manifest=Silent Failures, repo=microsoft/semantic-kernel",Substage=Streaming Failure,0.032,0.6666666666666666,4.901960784313725,0.025472,2.5919999999999996
+"Lifecycle Stage=Execution, Root Cause=Execution Order",Substage=Orchestration Error,0.032,0.6666666666666666,4.901960784313725,0.025472,2.5919999999999996
+"Root Cause=Branch Logic, Substage=Streaming Failure","Lifecycle Stage=Execution, Manifest=Silent Failures",0.032,0.6666666666666666,4.901960784313725,0.025472,2.5919999999999996
+"Root Cause=Data Transformation, Substage=Argument Construction","Lifecycle Stage=Tool Invocation, repo=langgenius/dify",0.032,0.6666666666666666,4.901960784313725,0.025472,2.5919999999999996
+"Root Cause=Output Pipeline, repo=microsoft/agent-framework","Lifecycle Stage=Execution, Substage=Streaming Failure",0.032,0.6666666666666666,4.901960784313725,0.025472,2.5919999999999996
+"Root Cause=Output Pipeline, repo=microsoft/agent-framework",Substage=Streaming Failure,0.032,0.6666666666666666,4.901960784313725,0.025472,2.5919999999999996
+"Lifecycle Stage=Tool Invocation, repo=microsoft/semantic-kernel",Substage=Result Parsing,0.048,0.5454545454545455,4.870129870129871,0.038144,1.9536000000000002
+"Manifest=Unhandled Errors, Root Cause=Tool Schema","Lifecycle Stage=Tool Invocation, repo=microsoft/semantic-kernel",0.024,0.42857142857142855,4.87012987012987,0.019072,1.596
+Root Cause=API Call,"Lifecycle Stage=Tool Invocation, Manifest=Unhandled Errors, Substage=Argument Construction",0.024,0.42857142857142855,4.87012987012987,0.019072,1.596
+Root Cause=API Call,"Manifest=Unhandled Errors, Substage=Argument Construction",0.024,0.42857142857142855,4.87012987012987,0.019072,1.596
+Substage=Result Parsing,"Lifecycle Stage=Tool Invocation, repo=microsoft/semantic-kernel",0.048,0.42857142857142855,4.87012987012987,0.038144,1.596
+"Root Cause=Agent Handoff, repo=microsoft/semantic-kernel","Lifecycle Stage=Initialization, Substage=Config or Params",0.024,0.5,4.8076923076923075,0.019008,1.792
+"Root Cause=Agent Handoff, repo=microsoft/semantic-kernel",Substage=Config or Params,0.024,0.5,4.8076923076923075,0.019008,1.792
+"Lifecycle Stage=Execution, Root Cause=Output Pipeline",Substage=Output Integrity,0.024,0.3,4.6875,0.01888,1.3371428571428572
+Substage=Output Integrity,"Lifecycle Stage=Execution, Root Cause=Output Pipeline",0.024,0.375,4.6875,0.01888,1.472
+Lifecycle Stage=Multi-Agent Coordination,"Root Cause=Agent Handoff, repo=microsoft/agent-framework",0.024,0.33333333333333337,4.629629629629631,0.018816,1.3920000000000001
+"Root Cause=Agent Handoff, repo=microsoft/agent-framework",Lifecycle Stage=Multi-Agent Coordination,0.024,0.33333333333333337,4.629629629629631,0.018816,1.3920000000000001
+"Substage=Result Parsing, repo=microsoft/semantic-kernel","Lifecycle Stage=Tool Invocation, Manifest=Unhandled Errors",0.032,0.6666666666666666,4.62962962962963,0.025088,2.5679999999999996
+"Lifecycle Stage=Execution, Root Cause=Execution Order",Manifest=Incorrect Output,0.04,0.8333333333333334,4.528985507246377,0.031168,4.896000000000002
+Manifest=System Unresponsiveness,"Lifecycle Stage=Execution, repo=microsoft/semantic-kernel",0.024,0.75,4.464285714285714,0.018624,3.328
+"Lifecycle Stage=Execution, Manifest=Incorrect Output, Root Cause=Execution Order",Substage=Orchestration Error,0.024,0.6,4.411764705882352,0.01856,2.1599999999999997
+"Lifecycle Stage=Execution, Manifest=Incorrect Output, repo=microsoft/semantic-kernel",Substage=Orchestration Error,0.024,0.6,4.411764705882352,0.01856,2.1599999999999997
+"Lifecycle Stage=Execution, Root Cause=Branch Logic",Substage=Streaming Failure,0.048,0.6,4.411764705882352,0.03712,2.1599999999999997
+"Manifest=Incorrect Output, Root Cause=Execution Order","Lifecycle Stage=Execution, Substage=Orchestration Error",0.024,0.6,4.411764705882352,0.01856,2.1599999999999997
+"Manifest=Incorrect Output, Root Cause=Execution Order",Substage=Orchestration Error,0.024,0.6,4.411764705882352,0.01856,2.1599999999999997
+"Root Cause=Output Pipeline, repo=microsoft/semantic-kernel","Lifecycle Stage=Execution, Manifest=Silent Failures",0.024,0.6,4.411764705882352,0.01856,2.1599999999999997
+"Root Cause=Output Pipeline, repo=microsoft/semantic-kernel","Lifecycle Stage=Execution, Substage=Streaming Failure",0.024,0.6,4.411764705882352,0.01856,2.1599999999999997
+"Root Cause=Output Pipeline, repo=microsoft/semantic-kernel",Substage=Streaming Failure,0.024,0.6,4.411764705882352,0.01856,2.1599999999999997
+Substage=Streaming Failure,"Lifecycle Stage=Execution, Root Cause=Branch Logic",0.048,0.3529411764705882,4.411764705882352,0.03712,1.4218181818181819
+"Lifecycle Stage=Tool Invocation, Manifest=Unhandled Errors, Root Cause=API Call",repo=langgenius/dify,0.024,1.0,4.310344827586206,0.018432,inf
+"Lifecycle Stage=Tool Invocation, Manifest=Unhandled Errors, Root Cause=API Call, Substage=Argument Construction",repo=langgenius/dify,0.024,1.0,4.310344827586206,0.018432,inf
+"Lifecycle Stage=Tool Invocation, Root Cause=API Call, Substage=Argument Construction",repo=langgenius/dify,0.032,1.0,4.310344827586206,0.024576,inf
+"Manifest=Silent Failures, Root Cause=Data Access",repo=langgenius/dify,0.024,1.0,4.310344827586206,0.018432,inf
+"Manifest=Tool Call Errors, Root Cause=Data Transformation",repo=langgenius/dify,0.024,1.0,4.310344827586206,0.018432,inf
+"Manifest=Unhandled Errors, Root Cause=API Call, Substage=Argument Construction",repo=langgenius/dify,0.024,1.0,4.310344827586206,0.018432,inf
+"Root Cause=API Call, Substage=Argument Construction",repo=langgenius/dify,0.032,1.0,4.310344827586206,0.024576,inf
+"Lifecycle Stage=Execution, Manifest=Silent Failures",Root Cause=Output Pipeline,0.056,0.4117647058823529,4.28921568627451,0.042943999999999996,1.5368
+"Lifecycle Stage=Execution, Substage=Streaming Failure",Root Cause=Output Pipeline,0.056,0.4117647058823529,4.28921568627451,0.042943999999999996,1.5368
+Root Cause=Output Pipeline,"Lifecycle Stage=Execution, Manifest=Silent Failures",0.056,0.5833333333333334,4.28921568627451,0.042943999999999996,2.0736000000000003
+Root Cause=Output Pipeline,"Lifecycle Stage=Execution, Substage=Streaming Failure",0.056,0.5833333333333334,4.28921568627451,0.042943999999999996,2.0736000000000003
+Root Cause=Output Pipeline,Substage=Streaming Failure,0.056,0.5833333333333334,4.28921568627451,0.042943999999999996,2.0736000000000003
+Substage=Streaming Failure,Root Cause=Output Pipeline,0.056,0.4117647058823529,4.28921568627451,0.042943999999999996,1.5368
+"Lifecycle Stage=Initialization, Substage=Config or Params, repo=microsoft/semantic-kernel",Root Cause=Agent Handoff,0.024,0.75,4.261363636363637,0.018368000000000002,3.2960000000000003
+"Lifecycle Stage=Multi-Agent Coordination, repo=microsoft/agent-framework",Root Cause=Agent Handoff,0.024,0.75,4.261363636363637,0.018368000000000002,3.2960000000000003
+"Substage=Config or Params, repo=microsoft/semantic-kernel",Root Cause=Agent Handoff,0.024,0.75,4.261363636363637,0.018368000000000002,3.2960000000000003
+"Lifecycle Stage=Execution, Manifest=Silent Failures, Root Cause=Output Pipeline",Substage=Streaming Failure,0.032,0.5714285714285714,4.201680672268907,0.024384,2.016
+"Lifecycle Stage=Execution, Root Cause=Branch Logic, repo=microsoft/semantic-kernel",Substage=Streaming Failure,0.032,0.5714285714285714,4.201680672268907,0.024384,2.016
+Root Cause=API Call,"Lifecycle Stage=Tool Invocation, repo=langgenius/dify",0.032,0.5714285714285714,4.201680672268907,0.024384,2.016
+Root Cause=Execution Order,"Lifecycle Stage=Execution, Substage=Orchestration Error",0.032,0.5714285714285714,4.201680672268907,0.024384,2.016
+Root Cause=Execution Order,Substage=Orchestration Error,0.032,0.5714285714285714,4.201680672268907,0.024384,2.016
+"Root Cause=Output Pipeline, Substage=Streaming Failure","Lifecycle Stage=Execution, Manifest=Silent Failures",0.032,0.5714285714285714,4.201680672268907,0.024384,2.016
+"Lifecycle Stage=Execution, Manifest=Incorrect Output","Substage=Orchestration Error, repo=microsoft/semantic-kernel",0.024,0.33333333333333337,4.166666666666667,0.01824,1.3800000000000001
+"Lifecycle Stage=Execution, Root Cause=Output Pipeline","Substage=Streaming Failure, repo=microsoft/semantic-kernel",0.024,0.3,4.166666666666667,0.01824,1.3257142857142858
+"Lifecycle Stage=Tool Invocation, Manifest=Unhandled Errors, repo=langgenius/dify",Substage=Argument Construction,0.032,0.8,4.166666666666667,0.02432,4.040000000000001
+"Lifecycle Stage=Tool Invocation, Root Cause=API Call",Substage=Argument Construction,0.032,0.8,4.166666666666667,0.02432,4.040000000000001
+"Lifecycle Stage=Tool Invocation, Root Cause=Agent Handoff",repo=microsoft/autogen,0.024,0.33333333333333337,4.166666666666667,0.01824,1.3800000000000001
+"Lifecycle Stage=Tool Invocation, Root Cause=Tool Schema",Substage=Argument Construction,0.032,0.8,4.166666666666667,0.02432,4.040000000000001
+Manifest=Tool Call Errors,repo=microsoft/autogen,0.024,0.33333333333333337,4.166666666666667,0.01824,1.3800000000000001
+"Substage=Argument Construction, repo=microsoft/agent-framework","Lifecycle Stage=Tool Invocation, Manifest=Unhandled Errors",0.024,0.6,4.166666666666667,0.01824,2.1399999999999997
+"Substage=Orchestration Error, repo=microsoft/semantic-kernel","Lifecycle Stage=Execution, Manifest=Incorrect Output",0.024,0.3,4.166666666666667,0.01824,1.3257142857142858
+"Substage=Streaming Failure, repo=microsoft/semantic-kernel","Lifecycle Stage=Execution, Root Cause=Output Pipeline",0.024,0.33333333333333337,4.166666666666667,0.01824,1.3800000000000001
+repo=microsoft/autogen,"Lifecycle Stage=Tool Invocation, Root Cause=Agent Handoff",0.024,0.3,4.166666666666667,0.01824,1.3257142857142858
+repo=microsoft/autogen,Manifest=Tool Call Errors,0.024,0.3,4.166666666666667,0.01824,1.3257142857142858
+"Manifest=Incorrect Output, Root Cause=Agent Handoff","Lifecycle Stage=Initialization, Substage=Config or Params",0.024,0.42857142857142855,4.1208791208791204,0.018176,1.568
+"Manifest=Incorrect Output, Root Cause=Agent Handoff",Substage=Config or Params,0.024,0.42857142857142855,4.1208791208791204,0.018176,1.568
+"Lifecycle Stage=Execution, Root Cause=Execution Order, Substage=Orchestration Error",Manifest=Incorrect Output,0.024,0.75,4.076086956521739,0.018112,3.2640000000000002
+"Lifecycle Stage=Execution, Root Cause=Execution Order, repo=microsoft/semantic-kernel",Manifest=Incorrect Output,0.024,0.75,4.076086956521739,0.018112,3.2640000000000002
+"Root Cause=Execution Order, Substage=Orchestration Error",Manifest=Incorrect Output,0.024,0.75,4.076086956521739,0.018112,3.2640000000000002
+"Root Cause=Execution Order, repo=microsoft/semantic-kernel",Manifest=Incorrect Output,0.024,0.75,4.076086956521739,0.018112,3.2640000000000002
+"Lifecycle Stage=Tool Invocation, Manifest=Silent Failures",Substage=Result Parsing,0.032,0.4444444444444445,3.9682539682539684,0.023936,1.5984
+"Root Cause=Output Pipeline, Substage=Streaming Failure","Lifecycle Stage=Execution, repo=microsoft/agent-framework",0.032,0.5714285714285714,3.9682539682539684,0.023936,1.9973333333333332
+"Root Cause=Branch Logic, Substage=Streaming Failure","Lifecycle Stage=Execution, repo=microsoft/semantic-kernel",0.032,0.6666666666666666,3.968253968253968,0.023936,2.4959999999999996
+"Lifecycle Stage=Execution, Manifest=Silent Failures, repo=microsoft/agent-framework",Root Cause=Output Pipeline,0.024,0.375,3.90625,0.017856,1.4464000000000001
+"Lifecycle Stage=Execution, Substage=Output Integrity",Root Cause=Output Pipeline,0.024,0.375,3.90625,0.017856,1.4464000000000001
+"Lifecycle Stage=Tool Invocation, Manifest=Unhandled Errors, Root Cause=Tool Schema",Substage=Argument Construction,0.024,0.75,3.90625,0.017856,3.232
+"Lifecycle Stage=Tool Invocation, Root Cause=Data Transformation",Substage=Argument Construction,0.048,0.75,3.90625,0.035712,3.232
+"Manifest=Unhandled Errors, Root Cause=API Call","Lifecycle Stage=Tool Invocation, Substage=Argument Construction",0.024,0.75,3.90625,0.017856,3.232
+"Manifest=Unhandled Errors, Root Cause=API Call",Substage=Argument Construction,0.024,0.75,3.90625,0.017856,3.232
+Substage=Output Integrity,Root Cause=Output Pipeline,0.024,0.375,3.90625,0.017856,1.4464000000000001
+Root Cause=Execution Order,Manifest=Incorrect Output,0.04,0.7142857142857143,3.8819875776397517,0.029696,2.8560000000000003
+"Manifest=Incorrect Output, repo=microsoft/agent-framework","Lifecycle Stage=Initialization, Substage=Config or Params",0.032,0.4,3.8461538461538467,0.02368,1.4933333333333334
+"Manifest=Incorrect Output, repo=microsoft/agent-framework",Substage=Config or Params,0.032,0.4,3.8461538461538467,0.02368,1.4933333333333334
+"Lifecycle Stage=Initialization, Substage=Config or Params","Manifest=Incorrect Output, repo=microsoft/agent-framework",0.032,0.3076923076923077,3.8461538461538463,0.02368,1.328888888888889
+Substage=Config or Params,"Manifest=Incorrect Output, repo=microsoft/agent-framework",0.032,0.3076923076923077,3.8461538461538463,0.02368,1.328888888888889
+"Lifecycle Stage=Tool Invocation, Root Cause=Branch Logic",Substage=Result Parsing,0.024,0.42857142857142855,3.826530612244898,0.017728,1.554
+"Lifecycle Stage=Tool Invocation, repo=microsoft/agent-framework","Manifest=Unhandled Errors, Substage=Argument Construction",0.024,0.33333333333333337,3.7878787878787885,0.017664000000000003,1.368
+"Manifest=Unhandled Errors, repo=microsoft/semantic-kernel",Root Cause=Tool Schema,0.04,0.33333333333333337,3.7878787878787885,0.02944,1.368
+Root Cause=Tool Schema,"Manifest=Unhandled Errors, repo=microsoft/semantic-kernel",0.04,0.4545454545454546,3.7878787878787885,0.02944,1.6133333333333335
+"Lifecycle Stage=Execution, Root Cause=Branch Logic","Substage=Orchestration Error, repo=microsoft/semantic-kernel",0.024,0.3,3.75,0.0176,1.3142857142857145
+"Lifecycle Stage=Execution, Root Cause=Output Pipeline","Manifest=Silent Failures, repo=microsoft/semantic-kernel",0.024,0.3,3.75,0.0176,1.3142857142857145
+"Manifest=Silent Failures, repo=langgenius/dify",Root Cause=Data Access,0.024,0.3,3.75,0.0176,1.3142857142857145
+"Manifest=Silent Failures, repo=microsoft/semantic-kernel","Lifecycle Stage=Execution, Root Cause=Output Pipeline",0.024,0.3,3.75,0.0176,1.3142857142857145
+"Manifest=Unhandled Errors, repo=microsoft/agent-framework",Root Cause=Data Access,0.024,0.3,3.75,0.0176,1.3142857142857145
+Root Cause=Data Access,"Manifest=Silent Failures, repo=langgenius/dify",0.024,0.3,3.75,0.0176,1.3142857142857145
+Root Cause=Data Access,"Manifest=Unhandled Errors, repo=microsoft/agent-framework",0.024,0.3,3.75,0.0176,1.3142857142857145
+"Substage=Orchestration Error, repo=microsoft/semantic-kernel","Lifecycle Stage=Execution, Root Cause=Branch Logic",0.024,0.3,3.75,0.0176,1.3142857142857145
+"Lifecycle Stage=Execution, Manifest=Silent Failures, repo=microsoft/agent-framework",Substage=Streaming Failure,0.032,0.5,3.676470588235294,0.023295999999999997,1.728
+"Lifecycle Stage=Execution, Root Cause=Branch Logic, repo=microsoft/agent-framework",Manifest=Silent Failures,0.024,1.0,3.676470588235294,0.017472,inf
+"Lifecycle Stage=Execution, Root Cause=Output Pipeline, Substage=Output Integrity",Manifest=Silent Failures,0.024,1.0,3.676470588235294,0.017472,inf
+"Manifest=Silent Failures, Root Cause=Branch Logic","Lifecycle Stage=Execution, Substage=Streaming Failure",0.032,0.5,3.676470588235294,0.023295999999999997,1.728
+"Manifest=Silent Failures, Root Cause=Branch Logic",Substage=Streaming Failure,0.032,0.5,3.676470588235294,0.023295999999999997,1.728
+"Manifest=Silent Failures, Root Cause=Output Pipeline","Lifecycle Stage=Execution, Substage=Streaming Failure",0.032,0.5,3.676470588235294,0.023295999999999997,1.728
+"Manifest=Silent Failures, Root Cause=Output Pipeline",Substage=Streaming Failure,0.032,0.5,3.676470588235294,0.023295999999999997,1.728
+"Root Cause=Output Pipeline, Substage=Output Integrity",Manifest=Silent Failures,0.024,1.0,3.676470588235294,0.017472,inf
+"Root Cause=Output Pipeline, repo=microsoft/agent-framework","Lifecycle Stage=Execution, Manifest=Silent Failures",0.024,0.5,3.676470588235294,0.017472,1.728
+Substage=Argument Construction,"Lifecycle Stage=Tool Invocation, repo=langgenius/dify",0.096,0.5,3.676470588235294,0.069888,1.728
+"Substage=Streaming Failure, repo=microsoft/agent-framework","Lifecycle Stage=Execution, Manifest=Silent Failures",0.032,0.5,3.676470588235294,0.023295999999999997,1.728
+"Lifecycle Stage=Tool Invocation, repo=langgenius/dify",Substage=Argument Construction,0.096,0.7058823529411764,3.6764705882352935,0.069888,2.7471999999999994
+"Manifest=Incorrect Output, Root Cause=Execution Order","Lifecycle Stage=Execution, repo=microsoft/semantic-kernel",0.024,0.6,3.571428571428571,0.01728,2.0799999999999996
+Substage=Orchestration Error,"Lifecycle Stage=Execution, repo=microsoft/semantic-kernel",0.08,0.5882352941176471,3.5014005602240896,0.057151999999999994,2.0205714285714285
+"Lifecycle Stage=Execution, repo=microsoft/semantic-kernel",Substage=Orchestration Error,0.08,0.47619047619047616,3.501400560224089,0.057151999999999994,1.6494545454545453
+"Lifecycle Stage=Execution, Substage=Streaming Failure, repo=microsoft/semantic-kernel",Root Cause=Output Pipeline,0.024,0.33333333333333337,3.4722222222222223,0.017088,1.356
+"Lifecycle Stage=Tool Invocation, Manifest=Silent Failures","Substage=Argument Construction, repo=langgenius/dify",0.024,0.33333333333333337,3.4722222222222223,0.017088,1.356
+"Manifest=Silent Failures, Substage=Output Integrity","Lifecycle Stage=Execution, repo=microsoft/agent-framework",0.024,0.5,3.4722222222222223,0.017088,1.712
+"Manifest=Silent Failures, Substage=Streaming Failure","Lifecycle Stage=Execution, repo=microsoft/agent-framework",0.032,0.5,3.4722222222222223,0.022784,1.712
+"Root Cause=Tool Schema, repo=microsoft/semantic-kernel","Lifecycle Stage=Tool Invocation, Manifest=Unhandled Errors",0.024,0.5,3.4722222222222223,0.017088,1.712
+Substage=Output Integrity,"Lifecycle Stage=Execution, repo=microsoft/agent-framework",0.032,0.5,3.4722222222222223,0.022784,1.712
+"Substage=Streaming Failure, repo=microsoft/semantic-kernel",Root Cause=Output Pipeline,0.024,0.33333333333333337,3.4722222222222223,0.017088,1.356
+"Lifecycle Stage=Tool Invocation, Root Cause=Data Transformation, repo=langgenius/dify",Substage=Argument Construction,0.032,0.6666666666666666,3.472222222222222,0.022784,2.424
+"Lifecycle Stage=Execution, Manifest=Silent Failures",Substage=Streaming Failure,0.064,0.47058823529411764,3.460207612456747,0.045504,1.632
+Substage=Streaming Failure,"Lifecycle Stage=Execution, Manifest=Silent Failures",0.064,0.47058823529411764,3.460207612456747,0.045504,1.632
+"Lifecycle Stage=Tool Invocation, Root Cause=API Call",repo=langgenius/dify,0.032,0.8,3.4482758620689657,0.02272,3.8400000000000007
+"Lifecycle Stage=Tool Invocation, repo=microsoft/autogen",Root Cause=Agent Handoff,0.024,0.6,3.409090909090909,0.016960000000000003,2.06
+"Manifest=Unhandled Errors, repo=microsoft/autogen",Root Cause=Agent Handoff,0.024,0.6,3.409090909090909,0.016960000000000003,2.06
+Root Cause=Execution Order,"Lifecycle Stage=Execution, repo=microsoft/semantic-kernel",0.032,0.5714285714285714,3.401360544217687,0.022592,1.9413333333333331
+"Lifecycle Stage=Tool Invocation, repo=langgenius/dify",Root Cause=Data Transformation,0.048,0.3529411764705882,3.3936651583710407,0.033856,1.3847272727272726
+Root Cause=Data Transformation,"Lifecycle Stage=Tool Invocation, repo=langgenius/dify",0.048,0.46153846153846156,3.3936651583710407,0.033856,1.6045714285714285
+"Lifecycle Stage=Execution, Substage=Output Integrity","Manifest=Silent Failures, repo=microsoft/agent-framework",0.024,0.375,3.3482142857142856,0.016832,1.4208
+Substage=Output Integrity,"Manifest=Silent Failures, repo=microsoft/agent-framework",0.024,0.375,3.3482142857142856,0.016832,1.4208
+Substage=Streaming Failure,"Lifecycle Stage=Execution, repo=microsoft/agent-framework",0.064,0.47058823529411764,3.2679738562091507,0.044416,1.6168888888888888
+"Lifecycle Stage=Execution, repo=microsoft/agent-framework",Substage=Streaming Failure,0.064,0.4444444444444445,3.2679738562091503,0.044416,1.5552
+"Root Cause=Branch Logic, repo=microsoft/semantic-kernel","Lifecycle Stage=Execution, Substage=Streaming Failure",0.032,0.4444444444444445,3.2679738562091503,0.022208,1.5552
+"Root Cause=Branch Logic, repo=microsoft/semantic-kernel",Substage=Streaming Failure,0.032,0.4444444444444445,3.2679738562091503,0.022208,1.5552
+"Substage=Streaming Failure, repo=microsoft/semantic-kernel","Lifecycle Stage=Execution, Manifest=Silent Failures",0.032,0.4444444444444445,3.2679738562091503,0.022208,1.5552
+"Lifecycle Stage=Initialization, Root Cause=Agent Handoff, Substage=Config or Params",Manifest=Incorrect Output,0.024,0.6,3.260869565217391,0.016640000000000002,2.04
+"Root Cause=Agent Handoff, Substage=Config or Params",Manifest=Incorrect Output,0.024,0.6,3.260869565217391,0.016640000000000002,2.04
+"Lifecycle Stage=Execution, Substage=Response Postprocessing",repo=langgenius/dify,0.024,0.75,3.232758620689655,0.016576,3.072
+"Lifecycle Stage=Tool Invocation, Manifest=Silent Failures, Substage=Argument Construction",repo=langgenius/dify,0.024,0.75,3.232758620689655,0.016576,3.072
+"Lifecycle Stage=Tool Invocation, Root Cause=Data Transformation",repo=langgenius/dify,0.048,0.75,3.232758620689655,0.033152,3.072
+"Manifest=Silent Failures, Substage=Argument Construction",repo=langgenius/dify,0.024,0.75,3.232758620689655,0.016576,3.072
+"Manifest=Unhandled Errors, Root Cause=API Call",repo=langgenius/dify,0.024,0.75,3.232758620689655,0.016576,3.072
+Substage=Response Postprocessing,repo=langgenius/dify,0.024,0.75,3.232758620689655,0.016576,3.072
+Manifest=Tool Call Errors,Root Cause=Data Transformation,0.024,0.33333333333333337,3.2051282051282057,0.016512000000000002,1.344
+"Lifecycle Stage=Tool Invocation, Substage=Argument Construction, repo=langgenius/dify",Root Cause=Data Transformation,0.032,0.3333333333333333,3.2051282051282053,0.022016,1.3439999999999999
+Root Cause=Data Transformation,"Lifecycle Stage=Tool Invocation, Substage=Argument Construction, repo=langgenius/dify",0.032,0.3076923076923077,3.2051282051282053,0.022016,1.305777777777778
+Root Cause=Data Transformation,"Substage=Argument Construction, repo=langgenius/dify",0.032,0.3076923076923077,3.2051282051282053,0.022016,1.305777777777778
+"Substage=Argument Construction, repo=langgenius/dify",Root Cause=Data Transformation,0.032,0.3333333333333333,3.2051282051282053,0.022016,1.3439999999999999
+"Lifecycle Stage=Tool Invocation, Manifest=Unhandled Errors",Substage=Argument Construction,0.088,0.6111111111111112,3.1828703703703707,0.060351999999999996,2.0777142857142863
+Substage=Argument Construction,"Lifecycle Stage=Tool Invocation, Manifest=Unhandled Errors",0.088,0.4583333333333333,3.1828703703703707,0.060351999999999996,1.580307692307692
+Lifecycle Stage=Multi-Agent Coordination,Root Cause=Agent Handoff,0.04,0.5555555555555556,3.156565656565657,0.027328000000000005,1.8540000000000003
+"Lifecycle Stage=Execution, Root Cause=Branch Logic, repo=microsoft/semantic-kernel",Substage=Orchestration Error,0.024,0.42857142857142855,3.15126050420168,0.016384,1.512
+"Root Cause=Branch Logic, repo=microsoft/agent-framework","Lifecycle Stage=Execution, Manifest=Silent Failures",0.024,0.42857142857142855,3.15126050420168,0.016384,1.512
+"Lifecycle Stage=Execution, repo=microsoft/semantic-kernel",Substage=Streaming Failure,0.072,0.4285714285714285,3.1512605042016797,0.04915199999999999,1.5119999999999998
+Substage=Streaming Failure,"Lifecycle Stage=Execution, repo=microsoft/semantic-kernel",0.072,0.5294117647058822,3.1512605042016797,0.04915199999999999,1.7679999999999996
+"Lifecycle Stage=Tool Invocation, Manifest=Unhandled Errors, repo=microsoft/agent-framework",Substage=Argument Construction,0.024,0.6,3.125,0.01632,2.02
+"Lifecycle Stage=Tool Invocation, Root Cause=Tool Schema, repo=microsoft/semantic-kernel",Manifest=Unhandled Errors,0.024,1.0,3.125,0.01632,inf
+"Lifecycle Stage=Tool Invocation, repo=microsoft/autogen",Substage=Argument Construction,0.024,0.6,3.125,0.01632,2.02
+"Manifest=Silent Failures, repo=microsoft/semantic-kernel",Root Cause=Output Pipeline,0.024,0.3,3.125,0.01632,1.2914285714285716
+Root Cause=Validation,Manifest=Unhandled Errors,0.024,1.0,3.125,0.01632,inf
+"Lifecycle Stage=Initialization, Substage=Config or Params, repo=microsoft/agent-framework",Manifest=Incorrect Output,0.032,0.5714285714285714,3.1055900621118013,0.021696,1.904
+"Substage=Config or Params, repo=microsoft/agent-framework",Manifest=Incorrect Output,0.032,0.5714285714285714,3.1055900621118013,0.021696,1.904
+"Lifecycle Stage=Tool Invocation, Manifest=Unhandled Errors",Substage=Result Parsing,0.048,0.33333333333333337,2.9761904761904763,0.031872,1.332
+"Lifecycle Stage=Tool Invocation, Root Cause=Agent Handoff",Substage=Result Parsing,0.024,0.33333333333333337,2.9761904761904763,0.015936,1.332
+Root Cause=API Call,"Lifecycle Stage=Tool Invocation, Manifest=Unhandled Errors",0.024,0.42857142857142855,2.9761904761904763,0.015936,1.498
+Substage=Result Parsing,"Lifecycle Stage=Tool Invocation, Manifest=Unhandled Errors",0.048,0.42857142857142855,2.9761904761904763,0.031872,1.498
+"Lifecycle Stage=Execution, Manifest=Silent Failures, Substage=Streaming Failure",Root Cause=Branch Logic,0.032,0.5,2.976190476190476,0.021248,1.664
+Lifecycle Stage=Tool Invocation,Substage=Argument Construction,0.192,0.5714285714285714,2.976190476190476,0.127488,1.8853333333333333
+Lifecycle Stage=Tool Invocation,Substage=Result Parsing,0.112,0.3333333333333333,2.976190476190476,0.07436799999999999,1.3319999999999999
+"Lifecycle Stage=Tool Invocation, Manifest=Tool Call Errors",Substage=Argument Construction,0.032,0.5714285714285714,2.976190476190476,0.021248,1.8853333333333333
+"Manifest=Incorrect Output, Substage=Argument Construction",Lifecycle Stage=Tool Invocation,0.024,1.0,2.976190476190476,0.015936,inf
+"Manifest=Incorrect Output, Substage=Orchestration Error","Lifecycle Stage=Execution, repo=microsoft/semantic-kernel",0.024,0.5,2.976190476190476,0.015936,1.664
+"Manifest=Silent Failures, Substage=Argument Construction",Lifecycle Stage=Tool Invocation,0.032,1.0,2.976190476190476,0.021248,inf
+"Manifest=Silent Failures, Substage=Argument Construction, repo=langgenius/dify",Lifecycle Stage=Tool Invocation,0.024,1.0,2.976190476190476,0.015936,inf
+"Manifest=Silent Failures, Substage=Result Parsing",Lifecycle Stage=Tool Invocation,0.032,1.0,2.976190476190476,0.021248,inf
+"Manifest=Silent Failures, Substage=Streaming Failure","Lifecycle Stage=Execution, repo=microsoft/semantic-kernel",0.032,0.5,2.976190476190476,0.021248,1.664
+"Manifest=Silent Failures, Substage=Streaming Failure",Root Cause=Branch Logic,0.032,0.5,2.976190476190476,0.021248,1.664
+"Manifest=Tool Call Errors, Substage=Argument Construction",Lifecycle Stage=Tool Invocation,0.032,1.0,2.976190476190476,0.021248,inf
+"Manifest=Tool Call Errors, repo=microsoft/autogen",Lifecycle Stage=Tool Invocation,0.024,1.0,2.976190476190476,0.015936,inf
+"Manifest=Unhandled Errors, Root Cause=API Call, Substage=Argument Construction",Lifecycle Stage=Tool Invocation,0.024,1.0,2.976190476190476,0.015936,inf
+"Manifest=Unhandled Errors, Root Cause=API Call, Substage=Argument Construction, repo=langgenius/dify",Lifecycle Stage=Tool Invocation,0.024,1.0,2.976190476190476,0.015936,inf
+"Manifest=Unhandled Errors, Root Cause=API Call, repo=langgenius/dify",Lifecycle Stage=Tool Invocation,0.024,1.0,2.976190476190476,0.015936,inf
+"Manifest=Unhandled Errors, Root Cause=Tool Schema, Substage=Argument Construction",Lifecycle Stage=Tool Invocation,0.024,1.0,2.976190476190476,0.015936,inf
+"Manifest=Unhandled Errors, Substage=Argument Construction",Lifecycle Stage=Tool Invocation,0.088,1.0,2.976190476190476,0.058432,inf
+"Manifest=Unhandled Errors, Substage=Argument Construction, repo=langgenius/dify",Lifecycle Stage=Tool Invocation,0.032,1.0,2.976190476190476,0.021248,inf
+"Manifest=Unhandled Errors, Substage=Argument Construction, repo=microsoft/agent-framework",Lifecycle Stage=Tool Invocation,0.024,1.0,2.976190476190476,0.015936,inf
+"Manifest=Unhandled Errors, Substage=Result Parsing",Lifecycle Stage=Tool Invocation,0.048,1.0,2.976190476190476,0.031872,inf
+"Manifest=Unhandled Errors, Substage=Result Parsing, repo=microsoft/semantic-kernel",Lifecycle Stage=Tool Invocation,0.032,1.0,2.976190476190476,0.021248,inf
+Root Cause=API Call,"Lifecycle Stage=Tool Invocation, Substage=Argument Construction",0.032,0.5714285714285714,2.976190476190476,0.021248,1.8853333333333333
+Root Cause=API Call,Substage=Argument Construction,0.032,0.5714285714285714,2.976190476190476,0.021248,1.8853333333333333
+"Root Cause=API Call, Substage=Argument Construction",Lifecycle Stage=Tool Invocation,0.032,1.0,2.976190476190476,0.021248,inf
+"Root Cause=API Call, Substage=Argument Construction, repo=langgenius/dify",Lifecycle Stage=Tool Invocation,0.032,1.0,2.976190476190476,0.021248,inf
+"Root Cause=API Call, repo=langgenius/dify",Lifecycle Stage=Tool Invocation,0.032,1.0,2.976190476190476,0.021248,inf
+"Root Cause=Agent Handoff, Substage=Argument Construction",Lifecycle Stage=Tool Invocation,0.04,1.0,2.976190476190476,0.02656,inf
+"Root Cause=Agent Handoff, Substage=Result Parsing",Lifecycle Stage=Tool Invocation,0.024,1.0,2.976190476190476,0.015936,inf
+"Root Cause=Branch Logic, Substage=Argument Construction",Lifecycle Stage=Tool Invocation,0.024,1.0,2.976190476190476,0.015936,inf
+"Root Cause=Branch Logic, Substage=Result Parsing",Lifecycle Stage=Tool Invocation,0.024,1.0,2.976190476190476,0.015936,inf
+"Root Cause=Data Transformation, Substage=Argument Construction",Lifecycle Stage=Tool Invocation,0.048,1.0,2.976190476190476,0.031872,inf
+"Root Cause=Data Transformation, Substage=Argument Construction, repo=langgenius/dify",Lifecycle Stage=Tool Invocation,0.032,1.0,2.976190476190476,0.021248,inf
+Root Cause=Output Pipeline,"Manifest=Silent Failures, repo=microsoft/agent-framework",0.032,0.3333333333333333,2.976190476190476,0.021248,1.3319999999999999
+Root Cause=State Management,"Lifecycle Stage=Execution, repo=microsoft/semantic-kernel",0.024,0.5,2.976190476190476,0.015936,1.664
+"Root Cause=Tool Schema, Substage=Argument Construction",Lifecycle Stage=Tool Invocation,0.032,1.0,2.976190476190476,0.021248,inf
+Substage=Argument Construction,Lifecycle Stage=Tool Invocation,0.192,1.0,2.976190476190476,0.127488,inf
+"Substage=Argument Construction, repo=langgenius/dify",Lifecycle Stage=Tool Invocation,0.096,1.0,2.976190476190476,0.063744,inf
+"Substage=Argument Construction, repo=microsoft/agent-framework",Lifecycle Stage=Tool Invocation,0.04,1.0,2.976190476190476,0.02656,inf
+"Substage=Argument Construction, repo=microsoft/autogen",Lifecycle Stage=Tool Invocation,0.024,1.0,2.976190476190476,0.015936,inf
+"Substage=Argument Construction, repo=microsoft/semantic-kernel",Lifecycle Stage=Tool Invocation,0.032,1.0,2.976190476190476,0.021248,inf
+Substage=Result Parsing,Lifecycle Stage=Tool Invocation,0.112,1.0,2.976190476190476,0.07436799999999999,inf
+"Substage=Result Parsing, repo=langgenius/dify",Lifecycle Stage=Tool Invocation,0.032,1.0,2.976190476190476,0.021248,inf
+"Substage=Result Parsing, repo=microsoft/semantic-kernel",Lifecycle Stage=Tool Invocation,0.048,1.0,2.976190476190476,0.031872,inf
+Substage=Tool Discovery,Lifecycle Stage=Tool Invocation,0.032,1.0,2.976190476190476,0.021248,inf
+"Manifest=Silent Failures, repo=microsoft/semantic-kernel","Lifecycle Stage=Execution, Substage=Streaming Failure",0.032,0.4,2.941176470588235,0.02112,1.44
+"Manifest=Silent Failures, repo=microsoft/semantic-kernel",Substage=Streaming Failure,0.032,0.4,2.941176470588235,0.02112,1.44
+"Lifecycle Stage=Execution, Root Cause=Branch Logic, Substage=Orchestration Error",repo=microsoft/semantic-kernel,0.024,1.0,2.906976744186047,0.015744,inf
+"Root Cause=Branch Logic, Substage=Orchestration Error",repo=microsoft/semantic-kernel,0.024,1.0,2.906976744186047,0.015744,inf
+Root Cause=Output Pipeline,"Lifecycle Stage=Execution, repo=microsoft/agent-framework",0.04,0.4166666666666667,2.893518518518519,0.026176,1.4674285714285715
+"Lifecycle Stage=Tool Invocation, Root Cause=Agent Handoff",Substage=Argument Construction,0.04,0.5555555555555556,2.8935185185185186,0.026176,1.8180000000000003
+"Lifecycle Stage=Tool Invocation, repo=microsoft/agent-framework",Substage=Argument Construction,0.04,0.5555555555555556,2.8935185185185186,0.026176,1.8180000000000003
+"Lifecycle Stage=Tool Invocation, Manifest=Silent Failures",repo=langgenius/dify,0.048,0.6666666666666667,2.873563218390805,0.031296000000000004,2.3040000000000007
+"Lifecycle Stage=Tool Invocation, Root Cause=Data Transformation, Substage=Argument Construction",repo=langgenius/dify,0.032,0.6666666666666666,2.8735632183908044,0.020864,2.304
+"Root Cause=Data Transformation, Substage=Argument Construction",repo=langgenius/dify,0.032,0.6666666666666666,2.8735632183908044,0.020864,2.304
+"Lifecycle Stage=Initialization, Manifest=Incorrect Output, Substage=Config or Params",Root Cause=Agent Handoff,0.024,0.5,2.8409090909090913,0.015552000000000002,1.6480000000000001
+"Lifecycle Stage=Initialization, repo=microsoft/semantic-kernel",Root Cause=Agent Handoff,0.024,0.5,2.8409090909090913,0.015552000000000002,1.6480000000000001
+"Lifecycle Stage=Tool Invocation, Manifest=Incorrect Output",Root Cause=Agent Handoff,0.024,0.5,2.8409090909090913,0.015552000000000002,1.6480000000000001
+"Manifest=Incorrect Output, Substage=Config or Params",Root Cause=Agent Handoff,0.024,0.5,2.8409090909090913,0.015552000000000002,1.6480000000000001
+"Root Cause=Agent Handoff, repo=microsoft/semantic-kernel",Lifecycle Stage=Initialization,0.024,0.5,2.8409090909090913,0.015552000000000002,1.6480000000000001
+repo=microsoft/autogen,Root Cause=Agent Handoff,0.04,0.5,2.8409090909090913,0.025920000000000002,1.6480000000000001
+"Lifecycle Stage=Execution, Root Cause=Output Pipeline, repo=microsoft/semantic-kernel",Manifest=Silent Failures,0.024,0.75,2.7573529411764706,0.015295999999999999,2.912
+"Lifecycle Stage=Execution, Substage=Output Integrity",Manifest=Silent Failures,0.048,0.75,2.7573529411764706,0.030591999999999998,2.912
+"Lifecycle Stage=Execution, Substage=Output Integrity, repo=microsoft/agent-framework",Manifest=Silent Failures,0.024,0.75,2.7573529411764706,0.015295999999999999,2.912
+"Manifest=Incorrect Output, repo=microsoft/semantic-kernel","Lifecycle Stage=Execution, Substage=Orchestration Error",0.024,0.375,2.7573529411764706,0.015295999999999999,1.3824
+"Manifest=Incorrect Output, repo=microsoft/semantic-kernel",Substage=Orchestration Error,0.024,0.375,2.7573529411764706,0.015295999999999999,1.3824
+"Root Cause=Data Access, repo=langgenius/dify",Manifest=Silent Failures,0.024,0.75,2.7573529411764706,0.015295999999999999,2.912
+Substage=Output Integrity,Manifest=Silent Failures,0.048,0.75,2.7573529411764706,0.030591999999999998,2.912
+"Substage=Output Integrity, repo=microsoft/agent-framework",Manifest=Silent Failures,0.024,0.75,2.7573529411764706,0.015295999999999999,2.912
+Lifecycle Stage=Execution,Substage=Orchestration Error,0.136,0.3695652173913044,2.717391304347826,0.085952,1.3704827586206898
+Lifecycle Stage=Execution,Substage=Streaming Failure,0.136,0.3695652173913044,2.717391304347826,0.085952,1.3704827586206898
+"Lifecycle Stage=Initialization, Root Cause=Agent Handoff",Manifest=Incorrect Output,0.024,0.5,2.717391304347826,0.015168000000000001,1.6320000000000001
+"Manifest=Incorrect Output, Root Cause=Execution Order",Lifecycle Stage=Execution,0.04,1.0,2.717391304347826,0.02528,inf
+"Manifest=Incorrect Output, Root Cause=Execution Order, Substage=Orchestration Error",Lifecycle Stage=Execution,0.024,1.0,2.717391304347826,0.015168000000000001,inf
+"Manifest=Incorrect Output, Root Cause=Execution Order, repo=microsoft/semantic-kernel",Lifecycle Stage=Execution,0.024,1.0,2.717391304347826,0.015168000000000001,inf
+"Manifest=Incorrect Output, Substage=Orchestration Error",Lifecycle Stage=Execution,0.048,1.0,2.717391304347826,0.030336000000000002,inf
+"Manifest=Incorrect Output, Substage=Orchestration Error, repo=microsoft/semantic-kernel",Lifecycle Stage=Execution,0.024,1.0,2.717391304347826,0.015168000000000001,inf
+"Manifest=Silent Failures, Root Cause=Branch Logic, Substage=Streaming Failure",Lifecycle Stage=Execution,0.032,1.0,2.717391304347826,0.020224,inf
+"Manifest=Silent Failures, Root Cause=Output Pipeline, Substage=Output Integrity",Lifecycle Stage=Execution,0.024,1.0,2.717391304347826,0.015168000000000001,inf
+"Manifest=Silent Failures, Root Cause=Output Pipeline, Substage=Streaming Failure",Lifecycle Stage=Execution,0.032,1.0,2.717391304347826,0.020224,inf
+"Manifest=Silent Failures, Root Cause=Output Pipeline, repo=microsoft/semantic-kernel",Lifecycle Stage=Execution,0.024,1.0,2.717391304347826,0.015168000000000001,inf
+"Manifest=Silent Failures, Substage=Output Integrity",Lifecycle Stage=Execution,0.048,1.0,2.717391304347826,0.030336000000000002,inf
+"Manifest=Silent Failures, Substage=Output Integrity, repo=microsoft/agent-framework",Lifecycle Stage=Execution,0.024,1.0,2.717391304347826,0.015168000000000001,inf
+"Manifest=Silent Failures, Substage=Streaming Failure",Lifecycle Stage=Execution,0.064,1.0,2.717391304347826,0.040448,inf
+"Manifest=Silent Failures, Substage=Streaming Failure, repo=microsoft/agent-framework",Lifecycle Stage=Execution,0.032,1.0,2.717391304347826,0.020224,inf
+"Manifest=Silent Failures, Substage=Streaming Failure, repo=microsoft/semantic-kernel",Lifecycle Stage=Execution,0.032,1.0,2.717391304347826,0.020224,inf
+Manifest=System Unresponsiveness,Lifecycle Stage=Execution,0.032,1.0,2.717391304347826,0.020224,inf
+"Manifest=System Unresponsiveness, Substage=Orchestration Error",Lifecycle Stage=Execution,0.024,1.0,2.717391304347826,0.015168000000000001,inf
+"Manifest=System Unresponsiveness, repo=microsoft/semantic-kernel",Lifecycle Stage=Execution,0.024,1.0,2.717391304347826,0.015168000000000001,inf
+"Manifest=Unhandled Errors, Substage=Orchestration Error",Lifecycle Stage=Execution,0.024,1.0,2.717391304347826,0.015168000000000001,inf
+"Manifest=Unhandled Errors, Substage=Response Postprocessing",Lifecycle Stage=Execution,0.024,1.0,2.717391304347826,0.015168000000000001,inf
+"Root Cause=Branch Logic, Substage=Orchestration Error",Lifecycle Stage=Execution,0.024,1.0,2.717391304347826,0.015168000000000001,inf
+"Root Cause=Branch Logic, Substage=Orchestration Error, repo=microsoft/semantic-kernel",Lifecycle Stage=Execution,0.024,1.0,2.717391304347826,0.015168000000000001,inf
+"Root Cause=Branch Logic, Substage=Streaming Failure",Lifecycle Stage=Execution,0.048,1.0,2.717391304347826,0.030336000000000002,inf
+"Root Cause=Branch Logic, Substage=Streaming Failure, repo=microsoft/semantic-kernel",Lifecycle Stage=Execution,0.032,1.0,2.717391304347826,0.020224,inf
+"Root Cause=Execution Order, Substage=Orchestration Error",Lifecycle Stage=Execution,0.032,1.0,2.717391304347826,0.020224,inf
+"Root Cause=Execution Order, repo=microsoft/semantic-kernel",Lifecycle Stage=Execution,0.032,1.0,2.717391304347826,0.020224,inf
+"Root Cause=Output Pipeline, Substage=Output Integrity",Lifecycle Stage=Execution,0.024,1.0,2.717391304347826,0.015168000000000001,inf
+"Root Cause=Output Pipeline, Substage=Streaming Failure",Lifecycle Stage=Execution,0.056,1.0,2.717391304347826,0.035392,inf
+"Root Cause=Output Pipeline, Substage=Streaming Failure, repo=microsoft/agent-framework",Lifecycle Stage=Execution,0.032,1.0,2.717391304347826,0.020224,inf
+"Root Cause=Output Pipeline, Substage=Streaming Failure, repo=microsoft/semantic-kernel",Lifecycle Stage=Execution,0.024,1.0,2.717391304347826,0.015168000000000001,inf
+Substage=Orchestration Error,Lifecycle Stage=Execution,0.136,1.0,2.717391304347826,0.085952,inf
+"Substage=Orchestration Error, repo=microsoft/agent-framework",Lifecycle Stage=Execution,0.048,1.0,2.717391304347826,0.030336000000000002,inf
+"Substage=Orchestration Error, repo=microsoft/semantic-kernel",Lifecycle Stage=Execution,0.08,1.0,2.717391304347826,0.05056,inf
+Substage=Output Integrity,Lifecycle Stage=Execution,0.064,1.0,2.717391304347826,0.040448,inf
+"Substage=Output Integrity, repo=microsoft/agent-framework",Lifecycle Stage=Execution,0.032,1.0,2.717391304347826,0.020224,inf
+Substage=Response Postprocessing,Lifecycle Stage=Execution,0.032,1.0,2.717391304347826,0.020224,inf
+"Substage=Response Postprocessing, repo=langgenius/dify",Lifecycle Stage=Execution,0.024,1.0,2.717391304347826,0.015168000000000001,inf
+Substage=Streaming Failure,Lifecycle Stage=Execution,0.136,1.0,2.717391304347826,0.085952,inf
+"Substage=Streaming Failure, repo=microsoft/agent-framework",Lifecycle Stage=Execution,0.064,1.0,2.717391304347826,0.040448,inf
+"Substage=Streaming Failure, repo=microsoft/semantic-kernel",Lifecycle Stage=Execution,0.072,1.0,2.717391304347826,0.045503999999999996,inf
+"Lifecycle Stage=Execution, Root Cause=Branch Logic","Manifest=Silent Failures, repo=microsoft/agent-framework",0.024,0.3,2.6785714285714284,0.01504,1.2685714285714287
+"Lifecycle Stage=Execution, Root Cause=Output Pipeline","Manifest=Silent Failures, repo=microsoft/agent-framework",0.024,0.3,2.6785714285714284,0.01504,1.2685714285714287
+"Manifest=Unhandled Errors, Substage=Argument Construction","Lifecycle Stage=Tool Invocation, repo=langgenius/dify",0.032,0.36363636363636365,2.6737967914438503,0.020032,1.3577142857142857
+Root Cause=Data Transformation,repo=langgenius/dify,0.064,0.6153846153846154,2.6525198938992043,0.039872000000000005,1.9968000000000001
+"Lifecycle Stage=Execution, Substage=Streaming Failure, repo=microsoft/semantic-kernel",Root Cause=Branch Logic,0.032,0.4444444444444445,2.6455026455026456,0.019904,1.4975999999999998
+"Substage=Streaming Failure, repo=microsoft/semantic-kernel",Root Cause=Branch Logic,0.032,0.4444444444444445,2.6455026455026456,0.019904,1.4975999999999998
+"Manifest=Silent Failures, Root Cause=Branch Logic","Lifecycle Stage=Execution, repo=microsoft/agent-framework",0.024,0.375,2.604166666666667,0.014784,1.3696
+"Manifest=Silent Failures, Root Cause=Output Pipeline","Lifecycle Stage=Execution, repo=microsoft/agent-framework",0.024,0.375,2.604166666666667,0.014784,1.3696
+"Lifecycle Stage=Tool Invocation, Manifest=Incorrect Output",Substage=Argument Construction,0.024,0.5,2.6041666666666665,0.014784,1.616
+"Lifecycle Stage=Tool Invocation, Manifest=Silent Failures, repo=langgenius/dify",Substage=Argument Construction,0.024,0.5,2.6041666666666665,0.014784,1.616
+"Root Cause=Data Transformation, repo=langgenius/dify","Lifecycle Stage=Tool Invocation, Substage=Argument Construction",0.032,0.5,2.6041666666666665,0.019712,1.616
+"Root Cause=Data Transformation, repo=langgenius/dify",Substage=Argument Construction,0.032,0.5,2.6041666666666665,0.019712,1.616
+"Root Cause=Tool Schema, repo=microsoft/semantic-kernel",Manifest=Unhandled Errors,0.04,0.8333333333333334,2.6041666666666665,0.024640000000000002,4.080000000000001
+"Lifecycle Stage=Execution, Root Cause=Output Pipeline",Manifest=Silent Failures,0.056,0.7,2.5735294117647056,0.03424,2.4266666666666663
+"Root Cause=Output Pipeline, Substage=Streaming Failure","Lifecycle Stage=Execution, repo=microsoft/semantic-kernel",0.024,0.42857142857142855,2.551020408163265,0.014591999999999999,1.456
+Root Cause=Tool Schema,"Lifecycle Stage=Tool Invocation, Manifest=Unhandled Errors",0.032,0.36363636363636365,2.5252525252525255,0.019328000000000005,1.3451428571428572
+"Lifecycle Stage=Initialization, Substage=Config or Params",Manifest=Incorrect Output,0.048,0.46153846153846156,2.508361204013378,0.028864,1.5154285714285716
+Substage=Config or Params,Manifest=Incorrect Output,0.048,0.46153846153846156,2.508361204013378,0.028864,1.5154285714285716
+"Lifecycle Stage=Tool Invocation, Root Cause=Tool Schema",Manifest=Unhandled Errors,0.032,0.8,2.5,0.019200000000000002,3.4000000000000004
+"Lifecycle Stage=Tool Invocation, Root Cause=Branch Logic",repo=langgenius/dify,0.032,0.5714285714285714,2.463054187192118,0.019008,1.7919999999999998
+Root Cause=API Call,repo=langgenius/dify,0.032,0.5714285714285714,2.463054187192118,0.019008,1.7919999999999998
+"Lifecycle Stage=Execution, Manifest=Unhandled Errors",Substage=Orchestration Error,0.024,0.33333333333333337,2.450980392156863,0.014208,1.296
+"Lifecycle Stage=Execution, repo=microsoft/agent-framework",Substage=Orchestration Error,0.048,0.33333333333333337,2.450980392156863,0.028416,1.296
+"Root Cause=Branch Logic, repo=microsoft/semantic-kernel","Lifecycle Stage=Execution, Substage=Orchestration Error",0.024,0.33333333333333337,2.450980392156863,0.014208,1.296
+"Root Cause=Branch Logic, repo=microsoft/semantic-kernel",Substage=Orchestration Error,0.024,0.33333333333333337,2.450980392156863,0.014208,1.296
+Substage=Orchestration Error,"Lifecycle Stage=Execution, repo=microsoft/agent-framework",0.048,0.3529411764705882,2.450980392156863,0.028416,1.3229090909090908
+"Lifecycle Stage=Execution, Root Cause=Branch Logic, Substage=Streaming Failure",Manifest=Silent Failures,0.032,0.6666666666666666,2.4509803921568625,0.018944,2.1839999999999997
+"Root Cause=Branch Logic, Substage=Streaming Failure",Manifest=Silent Failures,0.032,0.6666666666666666,2.4509803921568625,0.018944,2.1839999999999997
+Root Cause=Output Pipeline,Manifest=Silent Failures,0.064,0.6666666666666666,2.4509803921568625,0.037888,2.1839999999999997
+"Root Cause=Output Pipeline, repo=microsoft/agent-framework",Manifest=Silent Failures,0.032,0.6666666666666666,2.4509803921568625,0.018944,2.1839999999999997
+"Lifecycle Stage=Initialization, Manifest=Incorrect Output",Root Cause=Agent Handoff,0.024,0.42857142857142855,2.435064935064935,0.014144,1.4420000000000002
+"Manifest=Incorrect Output, Root Cause=Agent Handoff",Lifecycle Stage=Initialization,0.024,0.42857142857142855,2.435064935064935,0.014144,1.4420000000000002
+"Root Cause=Agent Handoff, repo=microsoft/agent-framework",Manifest=Incorrect Output,0.032,0.4444444444444445,2.4154589371980677,0.018752,1.4688
+Root Cause=Data Transformation,"Lifecycle Stage=Tool Invocation, Substage=Argument Construction",0.048,0.46153846153846156,2.4038461538461537,0.028032,1.5005714285714287
+Root Cause=Data Transformation,Substage=Argument Construction,0.048,0.46153846153846156,2.4038461538461537,0.028032,1.5005714285714287
+"Root Cause=Branch Logic, repo=langgenius/dify",Lifecycle Stage=Tool Invocation,0.032,0.8,2.380952380952381,0.01856,3.3200000000000003
+"Manifest=Silent Failures, Root Cause=Output Pipeline",Lifecycle Stage=Execution,0.056,0.875,2.3777173913043477,0.032448000000000005,5.056
+"Lifecycle Stage=Execution, Substage=Response Postprocessing",Manifest=Unhandled Errors,0.024,0.75,2.34375,0.01376,2.7199999999999998
+"Lifecycle Stage=Tool Invocation, Root Cause=API Call, Substage=Argument Construction",Manifest=Unhandled Errors,0.024,0.75,2.34375,0.01376,2.7199999999999998
+"Lifecycle Stage=Tool Invocation, Root Cause=API Call, Substage=Argument Construction, repo=langgenius/dify",Manifest=Unhandled Errors,0.024,0.75,2.34375,0.01376,2.7199999999999998
+"Lifecycle Stage=Tool Invocation, Root Cause=API Call, repo=langgenius/dify",Manifest=Unhandled Errors,0.024,0.75,2.34375,0.01376,2.7199999999999998
+"Lifecycle Stage=Tool Invocation, Root Cause=Tool Schema, Substage=Argument Construction",Manifest=Unhandled Errors,0.024,0.75,2.34375,0.01376,2.7199999999999998
+"Root Cause=API Call, Substage=Argument Construction",Manifest=Unhandled Errors,0.024,0.75,2.34375,0.01376,2.7199999999999998
+"Root Cause=API Call, Substage=Argument Construction, repo=langgenius/dify",Manifest=Unhandled Errors,0.024,0.75,2.34375,0.01376,2.7199999999999998
+"Root Cause=API Call, repo=langgenius/dify",Manifest=Unhandled Errors,0.024,0.75,2.34375,0.01376,2.7199999999999998
+"Root Cause=Data Access, repo=microsoft/agent-framework",Manifest=Unhandled Errors,0.024,0.75,2.34375,0.01376,2.7199999999999998
+"Root Cause=Tool Schema, Substage=Argument Construction",Manifest=Unhandled Errors,0.024,0.75,2.34375,0.01376,2.7199999999999998
+Substage=Response Postprocessing,Manifest=Unhandled Errors,0.024,0.75,2.34375,0.01376,2.7199999999999998
+Root Cause=Execution Order,Lifecycle Stage=Execution,0.048,0.8571428571428571,2.329192546583851,0.027392,4.423999999999999
+"Lifecycle Stage=Tool Invocation, Manifest=Silent Failures",Substage=Argument Construction,0.032,0.4444444444444445,2.314814814814815,0.018176,1.4544000000000001
+Manifest=Tool Call Errors,Lifecycle Stage=Tool Invocation,0.056,0.7777777777777779,2.314814814814815,0.031808,2.9880000000000013
+Manifest=Tool Call Errors,"Lifecycle Stage=Tool Invocation, Substage=Argument Construction",0.032,0.4444444444444445,2.314814814814815,0.018176,1.4544000000000001
+Manifest=Tool Call Errors,Substage=Argument Construction,0.032,0.4444444444444445,2.314814814814815,0.018176,1.4544000000000001
+"Substage=Argument Construction, repo=langgenius/dify","Lifecycle Stage=Tool Invocation, Manifest=Unhandled Errors",0.032,0.3333333333333333,2.314814814814815,0.018176,1.2839999999999998
+"Manifest=Incorrect Output, repo=microsoft/agent-framework",Lifecycle Stage=Initialization,0.032,0.4,2.272727272727273,0.017920000000000002,1.3733333333333335
+"Manifest=Incorrect Output, repo=microsoft/agent-framework",Root Cause=Agent Handoff,0.032,0.4,2.272727272727273,0.017920000000000002,1.3733333333333335
+Root Cause=Output Pipeline,Lifecycle Stage=Execution,0.08,0.8333333333333334,2.2644927536231885,0.044672,3.7920000000000007
+"Root Cause=Output Pipeline, repo=microsoft/agent-framework",Lifecycle Stage=Execution,0.04,0.8333333333333334,2.2644927536231885,0.022336,3.7920000000000007
+"Lifecycle Stage=Execution, Manifest=Silent Failures, repo=microsoft/agent-framework",Root Cause=Branch Logic,0.024,0.375,2.232142857142857,0.013248,1.3312
+"Manifest=Silent Failures, Root Cause=Output Pipeline","Lifecycle Stage=Execution, repo=microsoft/semantic-kernel",0.024,0.375,2.232142857142857,0.013248,1.3312
+"Manifest=Unhandled Errors, Root Cause=API Call",Lifecycle Stage=Tool Invocation,0.024,0.75,2.232142857142857,0.013248,2.6559999999999997
+"Root Cause=Data Transformation, repo=langgenius/dify",Lifecycle Stage=Tool Invocation,0.048,0.75,2.232142857142857,0.026496,2.6559999999999997
+"Lifecycle Stage=Tool Invocation, Root Cause=Branch Logic",Substage=Argument Construction,0.024,0.42857142857142855,2.2321428571428568,0.013248,1.4140000000000001
+"Manifest=Unhandled Errors, Root Cause=Tool Schema","Lifecycle Stage=Tool Invocation, Substage=Argument Construction",0.024,0.42857142857142855,2.2321428571428568,0.013248,1.4140000000000001
+"Manifest=Unhandled Errors, Root Cause=Tool Schema",Substage=Argument Construction,0.024,0.42857142857142855,2.2321428571428568,0.013248,1.4140000000000001
+"Lifecycle Stage=Execution, Root Cause=Branch Logic",Substage=Orchestration Error,0.024,0.3,2.205882352941176,0.01312,1.2342857142857144
+"Lifecycle Stage=Execution, Root Cause=Output Pipeline, repo=microsoft/agent-framework",Manifest=Silent Failures,0.024,0.6,2.205882352941176,0.01312,1.8199999999999998
+"Root Cause=Output Pipeline, repo=microsoft/semantic-kernel",Manifest=Silent Failures,0.024,0.6,2.205882352941176,0.01312,1.8199999999999998
+"Lifecycle Stage=Initialization, Substage=Config or Params",Root Cause=Agent Handoff,0.04,0.38461538461538464,2.1853146853146854,0.021696000000000003,1.339
+Substage=Config or Params,Root Cause=Agent Handoff,0.04,0.38461538461538464,2.1853146853146854,0.021696000000000003,1.339
+"Lifecycle Stage=Execution, Manifest=System Unresponsiveness",repo=microsoft/semantic-kernel,0.024,0.75,2.180232558139535,0.012992000000000002,2.624
+"Lifecycle Stage=Execution, Root Cause=State Management",repo=microsoft/semantic-kernel,0.024,0.75,2.180232558139535,0.012992000000000002,2.624
+"Lifecycle Stage=Initialization, Manifest=Silent Failures",repo=microsoft/agent-framework,0.024,0.75,2.180232558139535,0.012992000000000002,2.624
+"Lifecycle Stage=Multi-Agent Coordination, Substage=Handoff Policy",repo=microsoft/semantic-kernel,0.024,0.75,2.180232558139535,0.012992000000000002,2.624
+"Lifecycle Stage=Tool Invocation, Manifest=Unhandled Errors, Root Cause=Tool Schema",repo=microsoft/semantic-kernel,0.024,0.75,2.180232558139535,0.012992000000000002,2.624
+Manifest=Execution Loops,repo=microsoft/semantic-kernel,0.024,0.75,2.180232558139535,0.012992000000000002,2.624
+Manifest=System Unresponsiveness,repo=microsoft/semantic-kernel,0.024,0.75,2.180232558139535,0.012992000000000002,2.624
+Substage=Handoff Policy,repo=microsoft/semantic-kernel,0.024,0.75,2.180232558139535,0.012992000000000002,2.624
+"Root Cause=Output Pipeline, repo=microsoft/semantic-kernel",Lifecycle Stage=Execution,0.032,0.8,2.173913043478261,0.01728,3.1600000000000006
+"Lifecycle Stage=Tool Invocation, Manifest=Incorrect Output",repo=langgenius/dify,0.024,0.5,2.155172413793103,0.012864,1.536
+"Lifecycle Stage=Tool Invocation, Substage=Argument Construction",repo=langgenius/dify,0.096,0.5,2.155172413793103,0.051456,1.536
+"Manifest=Unhandled Errors, Root Cause=Branch Logic",repo=langgenius/dify,0.024,0.5,2.155172413793103,0.012864,1.536
+Substage=Argument Construction,repo=langgenius/dify,0.096,0.5,2.155172413793103,0.051456,1.536
+repo=langgenius/dify,"Lifecycle Stage=Tool Invocation, Substage=Argument Construction",0.096,0.41379310344827586,2.155172413793103,0.051456,1.3783529411764706
+repo=langgenius/dify,Substage=Argument Construction,0.096,0.41379310344827586,2.155172413793103,0.051456,1.3783529411764706
+Root Cause=API Call,Lifecycle Stage=Tool Invocation,0.04,0.7142857142857143,2.1258503401360542,0.021183999999999998,2.324
+"Root Cause=Branch Logic, repo=microsoft/semantic-kernel",Lifecycle Stage=Execution,0.056,0.7777777777777779,2.1135265700483097,0.029504000000000002,2.8440000000000016
+"Lifecycle Stage=Execution, Root Cause=Output Pipeline, Substage=Streaming Failure",Manifest=Silent Failures,0.032,0.5714285714285714,2.1008403361344534,0.016767999999999998,1.6986666666666665
+"Lifecycle Stage=Execution, Substage=Streaming Failure",Root Cause=Branch Logic,0.048,0.3529411764705882,2.1008403361344534,0.025151999999999997,1.2858181818181817
+"Root Cause=Branch Logic, repo=microsoft/agent-framework",Manifest=Silent Failures,0.032,0.5714285714285714,2.1008403361344534,0.016767999999999998,1.6986666666666665
+"Root Cause=Output Pipeline, Substage=Streaming Failure",Manifest=Silent Failures,0.032,0.5714285714285714,2.1008403361344534,0.016767999999999998,1.6986666666666665
+Substage=Streaming Failure,Root Cause=Branch Logic,0.048,0.3529411764705882,2.1008403361344534,0.025151999999999997,1.2858181818181817
+"Manifest=Unhandled Errors, repo=langgenius/dify","Lifecycle Stage=Tool Invocation, Substage=Argument Construction",0.032,0.4,2.0833333333333335,0.016640000000000002,1.346666666666667
+"Manifest=Unhandled Errors, repo=langgenius/dify",Substage=Argument Construction,0.032,0.4,2.0833333333333335,0.016640000000000002,1.346666666666667
+"Lifecycle Stage=Tool Invocation, Substage=Result Parsing, repo=microsoft/semantic-kernel",Manifest=Unhandled Errors,0.032,0.6666666666666666,2.083333333333333,0.016640000000000002,2.0399999999999996
+"Substage=Result Parsing, repo=microsoft/semantic-kernel",Manifest=Unhandled Errors,0.032,0.6666666666666666,2.083333333333333,0.016640000000000002,2.0399999999999996
+"Manifest=Unhandled Errors, Root Cause=Tool Schema",repo=microsoft/semantic-kernel,0.04,0.7142857142857143,2.0764119601328908,0.020736,2.2960000000000003
+Manifest=Execution Loops,Lifecycle Stage=Execution,0.024,0.75,2.0380434782608696,0.012224,2.528
+"Manifest=Silent Failures, Root Cause=Branch Logic, repo=microsoft/agent-framework",Lifecycle Stage=Execution,0.024,0.75,2.0380434782608696,0.012224,2.528
+"Manifest=Silent Failures, Root Cause=Output Pipeline, repo=microsoft/agent-framework",Lifecycle Stage=Execution,0.024,0.75,2.0380434782608696,0.012224,2.528
+"Root Cause=State Management, repo=microsoft/semantic-kernel",Lifecycle Stage=Execution,0.024,0.75,2.0380434782608696,0.012224,2.528
+"Lifecycle Stage=Execution, Root Cause=Branch Logic",repo=microsoft/semantic-kernel,0.056,0.7,2.0348837209302326,0.028480000000000002,2.1866666666666665
+Root Cause=Tool Schema,Manifest=Unhandled Errors,0.056,0.6363636363636365,1.988636363636364,0.027840000000000004,1.8700000000000003
+"Lifecycle Stage=Execution, repo=microsoft/semantic-kernel",Root Cause=Branch Logic,0.056,0.3333333333333333,1.984126984126984,0.027776,1.2479999999999998
+Root Cause=Branch Logic,"Lifecycle Stage=Execution, repo=microsoft/semantic-kernel",0.056,0.3333333333333333,1.984126984126984,0.027776,1.2479999999999998
+Root Cause=Output Pipeline,"Lifecycle Stage=Execution, repo=microsoft/semantic-kernel",0.032,0.3333333333333333,1.984126984126984,0.015872,1.2479999999999998
+"Lifecycle Stage=Initialization, repo=microsoft/agent-framework",Manifest=Incorrect Output,0.032,0.36363636363636365,1.9762845849802373,0.015808000000000003,1.2822857142857145
+"Lifecycle Stage=Execution, Root Cause=Branch Logic, Substage=Streaming Failure",repo=microsoft/semantic-kernel,0.032,0.6666666666666666,1.9379844961240311,0.015488000000000002,1.968
+"Lifecycle Stage=Execution, Root Cause=Execution Order",repo=microsoft/semantic-kernel,0.032,0.6666666666666666,1.9379844961240311,0.015488000000000002,1.968
+"Lifecycle Stage=Initialization, Manifest=Incorrect Output, Substage=Config or Params",repo=microsoft/agent-framework,0.032,0.6666666666666666,1.9379844961240311,0.015488000000000002,1.968
+"Lifecycle Stage=Tool Invocation, Manifest=Unhandled Errors, Substage=Result Parsing",repo=microsoft/semantic-kernel,0.032,0.6666666666666666,1.9379844961240311,0.015488000000000002,1.968
+"Manifest=Incorrect Output, Substage=Config or Params",repo=microsoft/agent-framework,0.032,0.6666666666666666,1.9379844961240311,0.015488000000000002,1.968
+"Manifest=Unhandled Errors, Substage=Result Parsing",repo=microsoft/semantic-kernel,0.032,0.6666666666666666,1.9379844961240311,0.015488000000000002,1.968
+"Root Cause=Branch Logic, Substage=Streaming Failure",repo=microsoft/semantic-kernel,0.032,0.6666666666666666,1.9379844961240311,0.015488000000000002,1.968
+Root Cause=State Management,repo=microsoft/semantic-kernel,0.032,0.6666666666666666,1.9379844961240311,0.015488000000000002,1.968
+"Lifecycle Stage=Execution, Substage=Orchestration Error",Manifest=Incorrect Output,0.048,0.3529411764705882,1.918158567774936,0.022976,1.261090909090909
+Substage=Orchestration Error,Manifest=Incorrect Output,0.048,0.3529411764705882,1.918158567774936,0.022976,1.261090909090909
+"Lifecycle Stage=Tool Invocation, repo=microsoft/semantic-kernel",Substage=Argument Construction,0.032,0.36363636363636365,1.893939393939394,0.015104000000000003,1.2697142857142858
+Root Cause=Tool Schema,"Lifecycle Stage=Tool Invocation, Substage=Argument Construction",0.032,0.36363636363636365,1.893939393939394,0.015104000000000003,1.2697142857142858
+Root Cause=Tool Schema,Substage=Argument Construction,0.032,0.36363636363636365,1.893939393939394,0.015104000000000003,1.2697142857142858
+"Lifecycle Stage=Tool Invocation, Root Cause=API Call",Manifest=Unhandled Errors,0.024,0.6,1.875,0.0112,1.6999999999999997
+"Lifecycle Stage=Tool Invocation, Substage=Argument Construction, repo=microsoft/agent-framework",Manifest=Unhandled Errors,0.024,0.6,1.875,0.0112,1.6999999999999997
+"Root Cause=Agent Handoff, repo=microsoft/autogen",Manifest=Unhandled Errors,0.024,0.6,1.875,0.0112,1.6999999999999997
+"Root Cause=Branch Logic, repo=langgenius/dify",Manifest=Unhandled Errors,0.024,0.6,1.875,0.0112,1.6999999999999997
+Root Cause=Data Access,Manifest=Unhandled Errors,0.048,0.6,1.875,0.0224,1.6999999999999997
+"Substage=Argument Construction, repo=microsoft/agent-framework",Manifest=Unhandled Errors,0.024,0.6,1.875,0.0112,1.6999999999999997
+"Lifecycle Stage=Execution, Root Cause=Branch Logic",Manifest=Silent Failures,0.04,0.5,1.838235294117647,0.01824,1.456
+"Lifecycle Stage=Execution, Substage=Streaming Failure, repo=microsoft/agent-framework",Manifest=Silent Failures,0.032,0.5,1.838235294117647,0.014591999999999997,1.456
+"Lifecycle Stage=Execution, repo=langgenius/dify",Manifest=Silent Failures,0.024,0.5,1.838235294117647,0.010943999999999999,1.456
+"Root Cause=Agent Handoff, repo=microsoft/semantic-kernel",Manifest=Silent Failures,0.024,0.5,1.838235294117647,0.010943999999999999,1.456
+"Substage=Streaming Failure, repo=microsoft/agent-framework",Manifest=Silent Failures,0.032,0.5,1.838235294117647,0.014591999999999997,1.456
+Root Cause=Data Transformation,Lifecycle Stage=Tool Invocation,0.064,0.6153846153846154,1.8315018315018314,0.029056,1.7264
+"Lifecycle Stage=Tool Invocation, Root Cause=Agent Handoff",Manifest=Incorrect Output,0.024,0.33333333333333337,1.811594202898551,0.010752000000000001,1.2240000000000002
+Root Cause=State Management,Lifecycle Stage=Execution,0.032,0.6666666666666666,1.8115942028985506,0.014336000000000002,1.896
+"Lifecycle Stage=Execution, Substage=Orchestration Error, repo=microsoft/semantic-kernel",Root Cause=Branch Logic,0.024,0.3,1.7857142857142856,0.01056,1.1885714285714286
+"Manifest=Incorrect Output, repo=langgenius/dify",Lifecycle Stage=Tool Invocation,0.024,0.6,1.7857142857142856,0.01056,1.6599999999999997
+"Manifest=Silent Failures, repo=langgenius/dify",Lifecycle Stage=Tool Invocation,0.048,0.6,1.7857142857142856,0.02112,1.6599999999999997
+"Manifest=Unhandled Errors, Root Cause=Tool Schema, repo=microsoft/semantic-kernel",Lifecycle Stage=Tool Invocation,0.024,0.6,1.7857142857142856,0.01056,1.6599999999999997
+"Manifest=Unhandled Errors, repo=langgenius/dify",Root Cause=Branch Logic,0.024,0.3,1.7857142857142856,0.01056,1.1885714285714286
+Root Cause=API Call,Manifest=Unhandled Errors,0.032,0.5714285714285714,1.7857142857142856,0.014079999999999999,1.5866666666666664
+"Root Cause=Agent Handoff, repo=microsoft/autogen",Lifecycle Stage=Tool Invocation,0.024,0.6,1.7857142857142856,0.01056,1.6599999999999997
+"Substage=Orchestration Error, repo=microsoft/semantic-kernel",Root Cause=Branch Logic,0.024,0.3,1.7857142857142856,0.01056,1.1885714285714286
+Lifecycle Stage=Tool Invocation,repo=langgenius/dify,0.136,0.40476190476190477,1.7446633825944171,0.058048,1.29024
+repo=langgenius/dify,Lifecycle Stage=Tool Invocation,0.136,0.5862068965517242,1.7446633825944171,0.058048,1.6046666666666667
+"Lifecycle Stage=Execution, Manifest=Incorrect Output, Root Cause=Execution Order",repo=microsoft/semantic-kernel,0.024,0.6,1.744186046511628,0.01024,1.64
+"Lifecycle Stage=Execution, Manifest=Silent Failures, Root Cause=Branch Logic",repo=microsoft/agent-framework,0.024,0.6,1.744186046511628,0.01024,1.64
+"Lifecycle Stage=Initialization, Root Cause=Agent Handoff, Substage=Config or Params",repo=microsoft/semantic-kernel,0.024,0.6,1.744186046511628,0.01024,1.64
+"Lifecycle Stage=Multi-Agent Coordination, Root Cause=Agent Handoff",repo=microsoft/agent-framework,0.024,0.6,1.744186046511628,0.01024,1.64
+"Lifecycle Stage=Tool Invocation, Root Cause=Tool Schema",repo=microsoft/semantic-kernel,0.024,0.6,1.744186046511628,0.01024,1.64
+"Manifest=Incorrect Output, Root Cause=Execution Order",repo=microsoft/semantic-kernel,0.024,0.6,1.744186046511628,0.01024,1.64
+Manifest=Output Completeness,repo=microsoft/semantic-kernel,0.024,0.6,1.744186046511628,0.01024,1.64
+"Root Cause=Agent Handoff, Substage=Config or Params",repo=microsoft/semantic-kernel,0.024,0.6,1.744186046511628,0.01024,1.64
+"Lifecycle Stage=Tool Invocation, repo=microsoft/agent-framework",Manifest=Unhandled Errors,0.04,0.5555555555555556,1.7361111111111112,0.016960000000000003,1.53
+"Lifecycle Stage=Execution, Substage=Streaming Failure",Manifest=Silent Failures,0.064,0.47058823529411764,1.7301038062283736,0.027007999999999997,1.375111111111111
+Substage=Streaming Failure,Manifest=Silent Failures,0.064,0.47058823529411764,1.7301038062283736,0.027007999999999997,1.375111111111111
+Lifecycle Stage=Initialization,Manifest=Incorrect Output,0.056,0.31818181818181823,1.7292490118577077,0.023616000000000005,1.1968
+Manifest=Incorrect Output,Lifecycle Stage=Initialization,0.056,0.30434782608695654,1.7292490118577077,0.023616000000000005,1.1845
+Manifest=Incorrect Output,Root Cause=Agent Handoff,0.056,0.30434782608695654,1.7292490118577077,0.023616000000000005,1.1845
+Root Cause=Agent Handoff,Manifest=Incorrect Output,0.056,0.31818181818181823,1.7292490118577077,0.023616000000000005,1.1968
+Root Cause=Data Access,repo=langgenius/dify,0.032,0.4,1.7241379310344829,0.01344,1.28
+"Lifecycle Stage=Execution, Substage=Orchestration Error",repo=microsoft/semantic-kernel,0.08,0.5882352941176471,1.7099863201094394,0.033216,1.5931428571428572
+Substage=Orchestration Error,repo=microsoft/semantic-kernel,0.08,0.5882352941176471,1.7099863201094394,0.033216,1.5931428571428572
+"Lifecycle Stage=Tool Invocation, repo=microsoft/semantic-kernel",Manifest=Unhandled Errors,0.048,0.5454545454545455,1.7045454545454548,0.019840000000000003,1.496
+"Manifest=Silent Failures, repo=microsoft/semantic-kernel",Root Cause=Agent Handoff,0.024,0.3,1.7045454545454546,0.009920000000000002,1.1771428571428573
+Root Cause=Data Access,Lifecycle Stage=Initialization,0.024,0.3,1.7045454545454546,0.009920000000000002,1.1771428571428573
+"Manifest=Unhandled Errors, Root Cause=Tool Schema",Lifecycle Stage=Tool Invocation,0.032,0.5714285714285714,1.7006802721088434,0.013183999999999998,1.549333333333333
+"Manifest=Incorrect Output, repo=microsoft/semantic-kernel",Lifecycle Stage=Execution,0.04,0.625,1.6983695652173914,0.016448,1.6853333333333333
+"Manifest=Silent Failures, Root Cause=Branch Logic",Lifecycle Stage=Execution,0.04,0.625,1.6983695652173914,0.016448,1.6853333333333333
+"Lifecycle Stage=Execution, Root Cause=Output Pipeline, Substage=Streaming Failure",repo=microsoft/agent-framework,0.032,0.5714285714285714,1.6611295681063123,0.012736,1.5306666666666666
+"Lifecycle Stage=Initialization, Manifest=Incorrect Output",repo=microsoft/agent-framework,0.032,0.5714285714285714,1.6611295681063123,0.012736,1.5306666666666666
+"Manifest=Incorrect Output, Root Cause=Agent Handoff",repo=microsoft/agent-framework,0.032,0.5714285714285714,1.6611295681063123,0.012736,1.5306666666666666
+Root Cause=Execution Order,repo=microsoft/semantic-kernel,0.032,0.5714285714285714,1.6611295681063123,0.012736,1.5306666666666666
+"Root Cause=Output Pipeline, Substage=Streaming Failure",repo=microsoft/agent-framework,0.032,0.5714285714285714,1.6611295681063123,0.012736,1.5306666666666666
+"Lifecycle Stage=Execution, Substage=Streaming Failure, repo=microsoft/semantic-kernel",Manifest=Silent Failures,0.032,0.4444444444444445,1.6339869281045751,0.012416,1.3104
+"Lifecycle Stage=Execution, repo=microsoft/agent-framework",Manifest=Silent Failures,0.064,0.4444444444444445,1.6339869281045751,0.024832,1.3104
+"Substage=Streaming Failure, repo=microsoft/semantic-kernel",Manifest=Silent Failures,0.032,0.4444444444444445,1.6339869281045751,0.012416,1.3104
+"Lifecycle Stage=Execution, Substage=Orchestration Error, repo=microsoft/semantic-kernel",Manifest=Incorrect Output,0.024,0.3,1.6304347826086956,0.00928,1.165714285714286
+"Manifest=Silent Failures, repo=microsoft/semantic-kernel",Lifecycle Stage=Execution,0.048,0.6,1.6304347826086956,0.01856,1.5799999999999998
+"Substage=Orchestration Error, repo=microsoft/semantic-kernel",Manifest=Incorrect Output,0.024,0.3,1.6304347826086956,0.00928,1.165714285714286
+"Lifecycle Stage=Execution, Manifest=Incorrect Output",repo=microsoft/semantic-kernel,0.04,0.5555555555555556,1.6149870801033595,0.015232000000000006,1.4760000000000002
+Root Cause=Tool Schema,repo=microsoft/semantic-kernel,0.048,0.5454545454545455,1.5856236786469349,0.017728000000000004,1.4432000000000003
+"Lifecycle Stage=Tool Invocation, Manifest=Unhandled Errors, Substage=Argument Construction",repo=langgenius/dify,0.032,0.36363636363636365,1.567398119122257,0.011584,1.2068571428571429
+"Manifest=Unhandled Errors, Substage=Argument Construction",repo=langgenius/dify,0.032,0.36363636363636365,1.567398119122257,0.011584,1.2068571428571429
+"Lifecycle Stage=Initialization, Substage=Config or Params",repo=microsoft/agent-framework,0.056,0.5384615384615385,1.565295169946333,0.020224000000000006,1.4213333333333336
+Substage=Config or Params,repo=microsoft/agent-framework,0.056,0.5384615384615385,1.565295169946333,0.020224000000000006,1.4213333333333336
+"Lifecycle Stage=Initialization, repo=microsoft/semantic-kernel",Manifest=Unhandled Errors,0.024,0.5,1.5625,0.00864,1.3599999999999999
+"Manifest=Silent Failures, repo=langgenius/dify","Lifecycle Stage=Tool Invocation, Substage=Argument Construction",0.024,0.3,1.5625,0.00864,1.1542857142857144
+"Manifest=Silent Failures, repo=langgenius/dify",Substage=Argument Construction,0.024,0.3,1.5625,0.00864,1.1542857142857144
+"Manifest=Unhandled Errors, repo=microsoft/agent-framework","Lifecycle Stage=Tool Invocation, Substage=Argument Construction",0.024,0.3,1.5625,0.00864,1.1542857142857144
+"Manifest=Unhandled Errors, repo=microsoft/agent-framework",Substage=Argument Construction,0.024,0.3,1.5625,0.00864,1.1542857142857144
+repo=microsoft/autogen,"Lifecycle Stage=Tool Invocation, Substage=Argument Construction",0.024,0.3,1.5625,0.00864,1.1542857142857144
+repo=microsoft/autogen,Manifest=Unhandled Errors,0.04,0.5,1.5625,0.0144,1.3599999999999999
+repo=microsoft/autogen,Substage=Argument Construction,0.024,0.3,1.5625,0.00864,1.1542857142857144
+"Manifest=Silent Failures, repo=microsoft/agent-framework",Lifecycle Stage=Execution,0.064,0.5714285714285714,1.5527950310559007,0.022784,1.4746666666666666
+"Lifecycle Stage=Execution, Substage=Streaming Failure",repo=microsoft/semantic-kernel,0.072,0.5294117647058822,1.538987688098495,0.025215999999999995,1.3939999999999997
+Substage=Streaming Failure,repo=microsoft/semantic-kernel,0.072,0.5294117647058822,1.538987688098495,0.025215999999999995,1.3939999999999997
+"Manifest=Unhandled Errors, Root Cause=Branch Logic",Lifecycle Stage=Tool Invocation,0.024,0.5,1.488095238095238,0.007872,1.3279999999999998
+"Manifest=Unhandled Errors, repo=langgenius/dify",Lifecycle Stage=Tool Invocation,0.04,0.5,1.488095238095238,0.01312,1.3279999999999998
+"Manifest=Unhandled Errors, repo=microsoft/agent-framework",Lifecycle Stage=Tool Invocation,0.04,0.5,1.488095238095238,0.01312,1.3279999999999998
+"Root Cause=Agent Handoff, repo=microsoft/semantic-kernel",Lifecycle Stage=Tool Invocation,0.024,0.5,1.488095238095238,0.007872,1.3279999999999998
+"Root Cause=Tool Schema, repo=microsoft/semantic-kernel",Lifecycle Stage=Tool Invocation,0.024,0.5,1.488095238095238,0.007872,1.3279999999999998
+repo=microsoft/autogen,Lifecycle Stage=Tool Invocation,0.04,0.5,1.488095238095238,0.01312,1.3279999999999998
+"Lifecycle Stage=Execution, Manifest=Incorrect Output, Substage=Orchestration Error",repo=microsoft/semantic-kernel,0.024,0.5,1.4534883720930234,0.007488000000000002,1.312
+"Lifecycle Stage=Execution, Manifest=Silent Failures, Substage=Output Integrity",repo=microsoft/agent-framework,0.024,0.5,1.4534883720930234,0.007488000000000002,1.312
+"Lifecycle Stage=Execution, Manifest=Silent Failures, Substage=Streaming Failure",repo=microsoft/agent-framework,0.032,0.5,1.4534883720930234,0.009984000000000003,1.312
+"Lifecycle Stage=Execution, Manifest=Silent Failures, Substage=Streaming Failure",repo=microsoft/semantic-kernel,0.032,0.5,1.4534883720930234,0.009984000000000003,1.312
+"Lifecycle Stage=Execution, Root Cause=Output Pipeline",repo=microsoft/agent-framework,0.04,0.5,1.4534883720930234,0.012480000000000002,1.312
+"Lifecycle Stage=Execution, Substage=Output Integrity",repo=microsoft/agent-framework,0.032,0.5,1.4534883720930234,0.009984000000000003,1.312
+Lifecycle Stage=Initialization,repo=microsoft/agent-framework,0.088,0.5,1.4534883720930234,0.027456,1.312
+"Lifecycle Stage=Initialization, Root Cause=Agent Handoff",repo=microsoft/semantic-kernel,0.024,0.5,1.4534883720930234,0.007488000000000002,1.312
+"Lifecycle Stage=Initialization, Substage=Resource Loading",repo=microsoft/agent-framework,0.024,0.5,1.4534883720930234,0.007488000000000002,1.312
+"Manifest=Incorrect Output, Substage=Orchestration Error",repo=microsoft/semantic-kernel,0.024,0.5,1.4534883720930234,0.007488000000000002,1.312
+"Manifest=Silent Failures, Root Cause=Agent Handoff",repo=microsoft/semantic-kernel,0.024,0.5,1.4534883720930234,0.007488000000000002,1.312
+"Manifest=Silent Failures, Root Cause=Branch Logic",repo=microsoft/agent-framework,0.032,0.5,1.4534883720930234,0.009984000000000003,1.312
+"Manifest=Silent Failures, Root Cause=Output Pipeline",repo=microsoft/agent-framework,0.032,0.5,1.4534883720930234,0.009984000000000003,1.312
+"Manifest=Silent Failures, Substage=Output Integrity",repo=microsoft/agent-framework,0.024,0.5,1.4534883720930234,0.007488000000000002,1.312
+"Manifest=Silent Failures, Substage=Streaming Failure",repo=microsoft/agent-framework,0.032,0.5,1.4534883720930234,0.009984000000000003,1.312
+"Manifest=Silent Failures, Substage=Streaming Failure",repo=microsoft/semantic-kernel,0.032,0.5,1.4534883720930234,0.009984000000000003,1.312
+"Manifest=Unhandled Errors, Root Cause=Branch Logic",repo=microsoft/semantic-kernel,0.024,0.5,1.4534883720930234,0.007488000000000002,1.312
+"Manifest=Unhandled Errors, Root Cause=Data Access",repo=microsoft/agent-framework,0.024,0.5,1.4534883720930234,0.007488000000000002,1.312
+Root Cause=Output Pipeline,repo=microsoft/agent-framework,0.048,0.5,1.4534883720930234,0.014976000000000003,1.312
+Substage=Output Integrity,repo=microsoft/agent-framework,0.032,0.5,1.4534883720930234,0.009984000000000003,1.312
+Substage=Resource Loading,repo=microsoft/agent-framework,0.024,0.5,1.4534883720930234,0.007488000000000002,1.312
+Manifest=Tool Call Errors,repo=langgenius/dify,0.024,0.33333333333333337,1.4367816091954024,0.007296,1.1520000000000001
+"Lifecycle Stage=Tool Invocation, Substage=Argument Construction",Manifest=Unhandled Errors,0.088,0.4583333333333333,1.4322916666666665,0.026559999999999993,1.255384615384615
+Substage=Argument Construction,Manifest=Unhandled Errors,0.088,0.4583333333333333,1.4322916666666665,0.026559999999999993,1.255384615384615
+Root Cause=Branch Logic,Manifest=Silent Failures,0.064,0.38095238095238093,1.4005602240896358,0.018303999999999994,1.176
+"Lifecycle Stage=Execution, Manifest=Silent Failures",repo=microsoft/agent-framework,0.064,0.47058823529411764,1.3679890560875514,0.017216000000000002,1.239111111111111
+"Lifecycle Stage=Execution, Substage=Streaming Failure",repo=microsoft/agent-framework,0.064,0.47058823529411764,1.3679890560875514,0.017216000000000002,1.239111111111111
+Substage=Streaming Failure,repo=microsoft/agent-framework,0.064,0.47058823529411764,1.3679890560875514,0.017216000000000002,1.239111111111111
+Lifecycle Stage=Execution,Manifest=Silent Failures,0.136,0.3695652173913044,1.358695652173913,0.035904000000000005,1.1547586206896554
+Manifest=Silent Failures,Lifecycle Stage=Execution,0.136,0.5,1.358695652173913,0.035904000000000005,1.264
+Root Cause=Tool Schema,Lifecycle Stage=Tool Invocation,0.04,0.4545454545454546,1.352813852813853,0.010432,1.2173333333333334
+"Lifecycle Stage=Tool Invocation, Root Cause=Branch Logic",Manifest=Unhandled Errors,0.024,0.42857142857142855,1.3392857142857142,0.006079999999999999,1.19
+"Lifecycle Stage=Tool Invocation, Substage=Result Parsing",Manifest=Unhandled Errors,0.048,0.42857142857142855,1.3392857142857142,0.012159999999999997,1.19
+Substage=Result Parsing,Manifest=Unhandled Errors,0.048,0.42857142857142855,1.3392857142857142,0.012159999999999997,1.19
+Lifecycle Stage=Tool Invocation,Manifest=Unhandled Errors,0.144,0.4285714285714285,1.339285714285714,0.036479999999999985,1.1899999999999997
+Manifest=Unhandled Errors,Lifecycle Stage=Tool Invocation,0.144,0.44999999999999996,1.339285714285714,0.036479999999999985,1.207272727272727
+Lifecycle Stage=Execution,repo=microsoft/semantic-kernel,0.168,0.4565217391304348,1.3270980788675433,0.04140800000000003,1.2070400000000001
+repo=microsoft/semantic-kernel,Lifecycle Stage=Execution,0.168,0.4883720930232559,1.3270980788675433,0.04140800000000003,1.2352727272727275
+"Lifecycle Stage=Tool Invocation, repo=langgenius/dify",Manifest=Silent Failures,0.048,0.3529411764705882,1.2975778546712802,0.011007999999999997,1.125090909090909
+Root Cause=Branch Logic,Lifecycle Stage=Execution,0.08,0.47619047619047616,1.2939958592132506,0.018175999999999998,1.2065454545454546
+Lifecycle Stage=Multi-Agent Coordination,repo=microsoft/agent-framework,0.032,0.4444444444444445,1.2919896640826876,0.007232000000000006,1.1808
+"Manifest=Incorrect Output, Root Cause=Agent Handoff",Lifecycle Stage=Tool Invocation,0.024,0.42857142857142855,1.2755102040816324,0.005183999999999998,1.162
+repo=langgenius/dify,Manifest=Silent Failures,0.08,0.3448275862068965,1.2677484787018254,0.016895999999999994,1.1111578947368421
+Manifest=Incorrect Output,repo=microsoft/agent-framework,0.08,0.4347826086956522,1.263902932254803,0.01670400000000001,1.1606153846153848
+"Lifecycle Stage=Execution, Manifest=Silent Failures, Root Cause=Output Pipeline",repo=microsoft/agent-framework,0.024,0.42857142857142855,1.2458471760797343,0.004736000000000001,1.1480000000000001
+"Lifecycle Stage=Execution, Manifest=Silent Failures, Root Cause=Output Pipeline",repo=microsoft/semantic-kernel,0.024,0.42857142857142855,1.2458471760797343,0.004736000000000001,1.1480000000000001
+"Lifecycle Stage=Execution, Root Cause=Output Pipeline, Substage=Streaming Failure",repo=microsoft/semantic-kernel,0.024,0.42857142857142855,1.2458471760797343,0.004736000000000001,1.1480000000000001
+"Lifecycle Stage=Tool Invocation, Substage=Result Parsing",repo=microsoft/semantic-kernel,0.048,0.42857142857142855,1.2458471760797343,0.009472000000000001,1.1480000000000001
+"Root Cause=Output Pipeline, Substage=Streaming Failure",repo=microsoft/semantic-kernel,0.024,0.42857142857142855,1.2458471760797343,0.004736000000000001,1.1480000000000001
+Substage=Result Parsing,repo=microsoft/semantic-kernel,0.048,0.42857142857142855,1.2458471760797343,0.009472000000000001,1.1480000000000001
+Root Cause=Branch Logic,repo=microsoft/semantic-kernel,0.072,0.4285714285714285,1.245847176079734,0.014207999999999998,1.148
+Lifecycle Stage=Multi-Agent Coordination,Manifest=Silent Failures,0.024,0.33333333333333337,1.2254901960784315,0.004416,1.092
+Root Cause=Agent Handoff,Lifecycle Stage=Tool Invocation,0.072,0.40909090909090906,1.2175324675324675,0.012863999999999993,1.1236923076923075
+Root Cause=Output Pipeline,repo=microsoft/semantic-kernel,0.04,0.4166666666666667,1.2112403100775195,0.006976000000000003,1.1245714285714288
+"Lifecycle Stage=Initialization, Substage=Config or Params",Manifest=Unhandled Errors,0.04,0.38461538461538464,1.2019230769230769,0.006720000000000004,1.1049999999999998
+Substage=Config or Params,Manifest=Unhandled Errors,0.04,0.38461538461538464,1.2019230769230769,0.006720000000000004,1.1049999999999998
+Manifest=Silent Failures,repo=microsoft/agent-framework,0.112,0.4117647058823529,1.1969904240766074,0.018432000000000004,1.1152
+repo=microsoft/agent-framework,Manifest=Silent Failures,0.112,0.32558139534883723,1.1969904240766074,0.018432000000000004,1.079448275862069
+"Manifest=Unhandled Errors, repo=microsoft/semantic-kernel",Lifecycle Stage=Tool Invocation,0.048,0.4,1.1904761904761905,0.007679999999999999,1.1066666666666667
+Root Cause=Data Access,Lifecycle Stage=Tool Invocation,0.032,0.4,1.1904761904761905,0.0051199999999999996,1.1066666666666667
+Root Cause=Agent Handoff,repo=microsoft/agent-framework,0.072,0.40909090909090906,1.1892177589852009,0.011456000000000001,1.110153846153846
+"Root Cause=Branch Logic, repo=microsoft/agent-framework",Lifecycle Stage=Execution,0.024,0.42857142857142855,1.1645962732919255,0.003391999999999999,1.106
+"Lifecycle Stage=Execution, Root Cause=Output Pipeline",repo=microsoft/semantic-kernel,0.032,0.4,1.1627906976744187,0.004480000000000001,1.0933333333333335
+Root Cause=Data Access,repo=microsoft/agent-framework,0.032,0.4,1.1627906976744187,0.004480000000000001,1.0933333333333335
+repo=microsoft/agent-framework,Lifecycle Stage=Execution,0.144,0.4186046511627907,1.1375126390293226,0.017408000000000007,1.0870400000000002
+Lifecycle Stage=Execution,repo=microsoft/agent-framework,0.144,0.3913043478260869,1.1375126390293224,0.017408000000000007,1.0777142857142856
+Lifecycle Stage=Initialization,Manifest=Unhandled Errors,0.064,0.36363636363636365,1.1363636363636365,0.007680000000000006,1.0685714285714285
+Root Cause=Data Transformation,Manifest=Silent Failures,0.032,0.3076923076923077,1.1312217194570136,0.003712,1.0515555555555556
+Root Cause=Data Transformation,repo=microsoft/agent-framework,0.04,0.38461538461538464,1.118067978533095,0.0042240000000000055,1.066
+Root Cause=Data Access,Manifest=Silent Failures,0.024,0.3,1.102941176470588,0.002239999999999999,1.04
+"Lifecycle Stage=Initialization, Manifest=Unhandled Errors",repo=microsoft/semantic-kernel,0.024,0.375,1.0901162790697676,0.001984000000000003,1.0496
+"Manifest=Silent Failures, Root Cause=Output Pipeline",repo=microsoft/semantic-kernel,0.024,0.375,1.0901162790697676,0.001984000000000003,1.0496
+Manifest=Unhandled Errors,repo=microsoft/semantic-kernel,0.12,0.375,1.0901162790697676,0.009919999999999998,1.0496
+repo=microsoft/semantic-kernel,Manifest=Unhandled Errors,0.12,0.3488372093023256,1.0901162790697674,0.009919999999999998,1.044285714285714
+repo=langgenius/dify,Manifest=Unhandled Errors,0.08,0.3448275862068965,1.0775862068965516,0.005760000000000001,1.0378947368421052
+Manifest=Incorrect Output,Lifecycle Stage=Execution,0.072,0.3913043478260869,1.0633270321361057,0.004288,1.0382857142857143
+Lifecycle Stage=Multi-Agent Coordination,Manifest=Unhandled Errors,0.024,0.33333333333333337,1.0416666666666667,0.0009600000000000025,1.02
+"Root Cause=Branch Logic, repo=microsoft/semantic-kernel",Manifest=Unhandled Errors,0.024,0.33333333333333337,1.0416666666666667,0.0009600000000000025,1.02
+"Lifecycle Stage=Tool Invocation, Substage=Argument Construction, repo=langgenius/dify",Manifest=Unhandled Errors,0.032,0.3333333333333333,1.0416666666666665,0.0012799999999999999,1.0199999999999998
+"Substage=Argument Construction, repo=langgenius/dify",Manifest=Unhandled Errors,0.032,0.3333333333333333,1.0416666666666665,0.0012799999999999999,1.0199999999999998
+"Lifecycle Stage=Execution, Manifest=Silent Failures",repo=microsoft/semantic-kernel,0.048,0.3529411764705882,1.0259917920656634,0.0012160000000000018,1.0138181818181817
+"Lifecycle Stage=Execution, Substage=Orchestration Error",repo=microsoft/agent-framework,0.048,0.3529411764705882,1.0259917920656634,0.0012160000000000018,1.0138181818181817
+Substage=Orchestration Error,repo=microsoft/agent-framework,0.048,0.3529411764705882,1.0259917920656634,0.0012160000000000018,1.0138181818181817
+Manifest=Incorrect Output,repo=microsoft/semantic-kernel,0.064,0.34782608695652173,1.0111223458038423,0.0007040000000000102,1.0058666666666667

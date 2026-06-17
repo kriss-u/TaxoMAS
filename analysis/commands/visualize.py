@@ -349,6 +349,74 @@ def _build_sankey(
 # ─── Heatmaps ────────────────────────────────────────────────────────────────
 
 
+def _heatmap_single(
+    pivot: pd.DataFrame,
+    col_title: str,
+    y_label: str,
+    cmap: str,
+    path: Path,
+    wrap_y: bool = False,
+) -> None:
+    """Render a single co-occurrence heatmap with compact square cells and a colorbar."""
+    n_cols = len(pivot.columns)
+    n_rows = len(pivot.index)
+    cell = 0.35
+    fig_w = n_cols * cell + 3.5
+    fig_h = n_rows * cell + 1.5
+
+    vmax = max(int(pivot.values.max()), 1)
+    fig, ax = plt.subplots(figsize=(fig_w, fig_h))
+    sns.heatmap(
+        pivot,
+        ax=ax,
+        cmap=cmap,
+        vmin=0,
+        vmax=vmax,
+        linewidths=0.3,
+        linecolor="#dddddd",
+        annot=True,
+        fmt="d",
+        annot_kws={"size": FONT["annot"] + 3},
+        square=True,
+        cbar=True,
+        cbar_kws={"shrink": 0.6},
+    )
+    ax.set_title(
+        col_title,
+        fontsize=FONT["axis_label"],
+        fontfamily=FONT["family"],
+        fontweight="bold",
+        pad=5,
+    )
+    ax.set_ylabel(
+        y_label,
+        fontsize=FONT["axis_label"],
+        fontfamily=FONT["family"],
+        fontweight="bold",
+    )
+    ax.set_xlabel("")
+
+    if wrap_y:
+        wrapped = [
+            "\n".join(
+                textwrap.wrap(
+                    lbl.get_text(), width=12, break_long_words=False, break_on_hyphens=False
+                )
+            )
+            for lbl in ax.get_yticklabels()
+        ]
+        ax.set_yticklabels(wrapped, fontsize=FONT["tick"], rotation=0)
+    else:
+        ax.tick_params(axis="y", labelsize=FONT["tick"], rotation=0)
+
+    ax.tick_params(axis="x", labelsize=FONT["tick"], rotation=45)
+    plt.setp(ax.get_xticklabels(), ha="right")
+
+    fig.savefig(str(path), dpi=DPI, format="pdf", bbox_inches="tight")
+    plt.close(fig)
+    print(f"  Saved: {path}")
+
+
 def _heatmap_rc_manifest(
     df: pd.DataFrame, output_dir: Path, top_k: dict | None = None
 ) -> None:
@@ -358,46 +426,76 @@ def _heatmap_rc_manifest(
         top_rc = _top_categories(data["Root Cause"], top_k["root_cause"])
         top_m = _top_categories(data["Manifest"], top_k["manifest"])
         data = data[data["Root Cause"].isin(top_rc) & data["Manifest"].isin(top_m)]
-    pivot = data.groupby(["Root Cause", "Manifest"]).size().unstack(fill_value=0)
+    pivot = data.groupby(["Manifest", "Root Cause"]).size().unstack(fill_value=0)
     pivot = pivot.loc[pivot.sum(axis=1).sort_values(ascending=False).index]
 
     if pivot.empty:
         print("  Skipped heatmap_rc_manifest: no data after grouping.")
         return
 
-    fig, ax = plt.subplots(figsize=cfg["figsize"])
-    sns.heatmap(
+    _heatmap_single(
         pivot,
-        ax=ax,
+        col_title="Root Cause",
+        y_label="Manifestation",
         cmap=cfg["cmap"],
-        linewidths=0.4,
-        linecolor="#dddddd",
-        annot=True,
-        fmt="d",
-        annot_kws={"size": FONT["annot"]},
-        cbar=False,
+        path=output_dir / "heatmap_rc_manifest.pdf",
     )
-    ax.set_xlabel(
-        "Manifest",
-        fontsize=FONT["axis_label"],
-        fontfamily=FONT["family"],
-        fontweight="bold",
-    )
-    ax.set_ylabel(
-        "Root Cause",
-        fontsize=FONT["axis_label"],
-        fontfamily=FONT["family"],
-        fontweight="bold",
-    )
-    ax.tick_params(axis="x", labelsize=FONT["tick"], rotation=45)
-    ax.tick_params(axis="y", labelsize=FONT["tick"], rotation=0)
-    plt.xticks(ha="right")
-    plt.tight_layout()
 
-    path = output_dir / "heatmap_rc_manifest.pdf"
-    fig.savefig(str(path), dpi=DPI, format="pdf", bbox_inches="tight")
-    plt.close(fig)
-    print(f"  Saved: {path}")
+
+def _heatmap_stage_rc(
+    df: pd.DataFrame, output_dir: Path, top_k: dict | None = None
+) -> None:
+    cfg = HEATMAP["stage_rc"]
+    stage_order = cfg["stage_order"]
+    data = df
+    if top_k:
+        top_rc = _top_categories(data["Root Cause"], top_k["root_cause"])
+        top_s = _top_categories(data["Lifecycle Stage"], top_k["lifecycle"])
+        data = data[data["Root Cause"].isin(top_rc) & data["Lifecycle Stage"].isin(top_s)]
+    pivot = data.groupby(["Lifecycle Stage", "Root Cause"]).size().unstack(fill_value=0)
+    existing = [s for s in stage_order if s in data["Lifecycle Stage"].unique()]
+    pivot = pivot.reindex(existing).fillna(0).astype(int)
+
+    if pivot.empty:
+        print("  Skipped heatmap_stage_rc: no data after grouping.")
+        return
+
+    _heatmap_single(
+        pivot,
+        col_title="Root Cause",
+        y_label="Lifecycle Stage",
+        cmap=cfg["cmap"],
+        path=output_dir / "heatmap_stage_rc.pdf",
+        wrap_y=True,
+    )
+
+
+def _heatmap_stage_manifest(
+    df: pd.DataFrame, output_dir: Path, top_k: dict | None = None
+) -> None:
+    cfg = HEATMAP["stage_manifest"]
+    stage_order = cfg["stage_order"]
+    data = df
+    if top_k:
+        top_m = _top_categories(data["Manifest"], top_k["manifest"])
+        top_s = _top_categories(data["Lifecycle Stage"], top_k["lifecycle"])
+        data = data[data["Manifest"].isin(top_m) & data["Lifecycle Stage"].isin(top_s)]
+    pivot = data.groupby(["Lifecycle Stage", "Manifest"]).size().unstack(fill_value=0)
+    existing = [s for s in stage_order if s in data["Lifecycle Stage"].unique()]
+    pivot = pivot.reindex(existing).fillna(0).astype(int)
+
+    if pivot.empty:
+        print("  Skipped heatmap_stage_manifest: no data after grouping.")
+        return
+
+    _heatmap_single(
+        pivot,
+        col_title="Manifestation",
+        y_label="Lifecycle Stage",
+        cmap=cfg["cmap"],
+        path=output_dir / "heatmap_stage_manifest.pdf",
+        wrap_y=True,
+    )
 
 
 def _heatmap_stage_rc_manifest(
@@ -586,6 +684,12 @@ def run(df: pd.DataFrame, args: argparse.Namespace) -> None:
 
     print("Building Root Cause × Manifest heatmap…")
     _heatmap_rc_manifest(df, output_dir, top_k)
+
+    print("Building Lifecycle Stage × Root Cause heatmap…")
+    _heatmap_stage_rc(df, output_dir, top_k)
+
+    print("Building Lifecycle Stage × Manifest heatmap…")
+    _heatmap_stage_manifest(df, output_dir, top_k)
 
     print("Building Lifecycle Stage × Root Cause | Manifest heatmap…")
     _heatmap_stage_rc_manifest(df, output_dir, top_k)

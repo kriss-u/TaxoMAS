@@ -16,7 +16,9 @@
 #
 # Usage:
 #   ./run_all.sh
-#   ./run_all.sh --skip-group    # skip step 1 if classified data already exists
+#   ./run_all.sh --force-all
+#   ./run_all.sh --exclude repo1 repo2         # exclude repos; auto-names output dir
+#   ./run_all.sh --exclude repo1 --output-dir output/my-run
 
 set -euo pipefail
 
@@ -25,8 +27,45 @@ cd "$SCRIPT_DIR"
 
 CLASSIFIED="data/issues-classified.csv"
 FORCE_ALL=0
-for arg in "$@"; do
-    [[ "$arg" == "--force-all" ]] && FORCE_ALL=1
+EXCLUDE_REPOS=()
+OUTPUT_DIR=""
+
+while [[ $# -gt 0 ]]; do
+    case "$1" in
+        --force-all)
+            FORCE_ALL=1
+            shift
+            ;;
+        --exclude)
+            shift
+            while [[ $# -gt 0 ]] && [[ "$1" != --* ]]; do
+                EXCLUDE_REPOS+=("$1")
+                shift
+            done
+            ;;
+        --output-dir)
+            OUTPUT_DIR="$2"
+            shift 2
+            ;;
+        *)
+            echo "Unknown argument: $1" >&2
+            exit 1
+            ;;
+    esac
+done
+
+if [[ "${#EXCLUDE_REPOS[@]}" -gt 0 ]] && [[ -z "$OUTPUT_DIR" ]]; then
+    joined=$(IFS=_; echo "${EXCLUDE_REPOS[*]+"${EXCLUDE_REPOS[*]}"}")
+    OUTPUT_DIR="output/excl_${joined}"
+fi
+
+if [[ -z "$OUTPUT_DIR" ]]; then
+    OUTPUT_DIR="output"
+fi
+
+EXCLUDE_ARGS=()
+for repo in "${EXCLUDE_REPOS[@]+"${EXCLUDE_REPOS[@]}"}"; do
+    EXCLUDE_ARGS+=(--exclude-repos "$repo")
 done
 
 banner() {
@@ -44,36 +83,36 @@ else
 fi
 
 banner "STEP 2 / 11 — taxonomy: issue taxonomy tree"
-python analyze.py taxonomy
+python analyze.py "${EXCLUDE_ARGS[@]+"${EXCLUDE_ARGS[@]}"}" taxonomy --output "${OUTPUT_DIR}/taxonomy-hierarchy.json"
 
 banner "STEP 3 / 11 — validate: inter-annotator agreement + classify two-annotator file"
 python analyze.py validate --mode both --sweep --seed 42
 
 banner "STEP 4 / 11 — summary: dataset overview"
-python analyze.py summary
+python analyze.py "${EXCLUDE_ARGS[@]+"${EXCLUDE_ARGS[@]}"}" summary
 
 banner "STEP 5 / 11 — pareto: frequency distribution and 80/20 charts"
-python analyze.py pareto
+python analyze.py "${EXCLUDE_ARGS[@]+"${EXCLUDE_ARGS[@]}"}" pareto --output "${OUTPUT_DIR}"
 
 banner "STEP 6 / 11 — profile: per-framework vulnerability heatmaps"
-python analyze.py profile
+python analyze.py "${EXCLUDE_ARGS[@]+"${EXCLUDE_ARGS[@]}"}" profile --output "${OUTPUT_DIR}"
 
 banner "STEP 7 / 11 — association: market basket / rule mining"
-python analyze.py association
+python analyze.py "${EXCLUDE_ARGS[@]+"${EXCLUDE_ARGS[@]}"}" association --output "${OUTPUT_DIR}"
 
 banner "STEP 8 / 11 — correlate: chi-squared independence tests"
-python analyze.py correlate
+python analyze.py "${EXCLUDE_ARGS[@]+"${EXCLUDE_ARGS[@]}"}" correlate
 
 banner "STEP 9 / 11 — network: co-occurrence correlation network"
-python analyze.py network
+python analyze.py "${EXCLUDE_ARGS[@]+"${EXCLUDE_ARGS[@]}"}" network --output "${OUTPUT_DIR}"
 
 banner "STEP 10 / 11 — visualize: Sankey + heatmap PDFs"
-python analyze.py visualize --highlight-mode top_n --highlight-top-n 10 --heatmap-topk-enable --heatmap-topk l5r10m6
+python analyze.py "${EXCLUDE_ARGS[@]+"${EXCLUDE_ARGS[@]}"}" visualize --output "${OUTPUT_DIR}" --highlight-mode top_n --highlight-top-n 10 --heatmap-topk-enable --heatmap-topk l5r10m6
 
 banner "STEP 11 / 11 — appendix: appendix tables (Markdown)"
-python analyze.py appendix --seed 42
+python analyze.py "${EXCLUDE_ARGS[@]+"${EXCLUDE_ARGS[@]}"}" appendix --output "${OUTPUT_DIR}/appendix" --seed 42
 
 echo ""
 echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
-echo "  Pipeline complete. Outputs in: output/"
+echo "  Pipeline complete. Outputs in: ${OUTPUT_DIR}"
 echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"

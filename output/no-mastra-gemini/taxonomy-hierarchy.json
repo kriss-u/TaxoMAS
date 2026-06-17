@@ -1,0 +1,3196 @@
+{
+  "Root Causes": {
+    "count": 125,
+    "issues": [
+      "microsoft/autogen#663",
+      "microsoft/autogen#802",
+      "microsoft/autogen#984",
+      "microsoft/autogen#1238",
+      "microsoft/autogen#1440",
+      "microsoft/autogen#1553",
+      "microsoft/autogen#2643",
+      "microsoft/autogen#3247",
+      "microsoft/autogen#3408",
+      "microsoft/autogen#5736",
+      "microsoft/agent-framework#465",
+      "microsoft/agent-framework#1024",
+      "microsoft/agent-framework#1176",
+      "microsoft/agent-framework#1222",
+      "microsoft/agent-framework#1232",
+      "microsoft/agent-framework#1241",
+      "microsoft/agent-framework#1295",
+      "microsoft/agent-framework#1318",
+      "microsoft/agent-framework#1331",
+      "microsoft/agent-framework#1336",
+      "microsoft/agent-framework#1453",
+      "microsoft/agent-framework#1563",
+      "microsoft/agent-framework#1564",
+      "microsoft/agent-framework#1576",
+      "microsoft/agent-framework#1725",
+      "microsoft/agent-framework#1760",
+      "microsoft/agent-framework#1876",
+      "microsoft/agent-framework#2213",
+      "microsoft/agent-framework#2261",
+      "microsoft/agent-framework#2386",
+      "microsoft/agent-framework#2545",
+      "microsoft/agent-framework#2562",
+      "microsoft/agent-framework#2570",
+      "microsoft/agent-framework#2655",
+      "microsoft/agent-framework#2716",
+      "microsoft/agent-framework#2718",
+      "microsoft/agent-framework#2891",
+      "microsoft/agent-framework#3286",
+      "microsoft/agent-framework#3460",
+      "microsoft/agent-framework#3502",
+      "microsoft/agent-framework#3507",
+      "microsoft/agent-framework#3766",
+      "microsoft/agent-framework#3849",
+      "microsoft/agent-framework#3855",
+      "microsoft/agent-framework#3950",
+      "microsoft/agent-framework#4095",
+      "microsoft/agent-framework#4278",
+      "microsoft/agent-framework#4299",
+      "microsoft/agent-framework#4303",
+      "microsoft/agent-framework#4304",
+      "microsoft/agent-framework#4305",
+      "microsoft/agent-framework#4499",
+      "microsoft/agent-framework#5173",
+      "langgenius/dify#4051",
+      "langgenius/dify#4473",
+      "langgenius/dify#4686",
+      "langgenius/dify#5237",
+      "langgenius/dify#5343",
+      "langgenius/dify#5496",
+      "langgenius/dify#6191",
+      "langgenius/dify#6948",
+      "langgenius/dify#9033",
+      "langgenius/dify#11656",
+      "langgenius/dify#11877",
+      "langgenius/dify#12168",
+      "langgenius/dify#12518",
+      "langgenius/dify#12645",
+      "langgenius/dify#12762",
+      "langgenius/dify#14494",
+      "langgenius/dify#14607",
+      "langgenius/dify#15442",
+      "langgenius/dify#15825",
+      "langgenius/dify#17080",
+      "langgenius/dify#17731",
+      "langgenius/dify#17917",
+      "langgenius/dify#18375",
+      "langgenius/dify#19188",
+      "langgenius/dify#19887",
+      "langgenius/dify#21093",
+      "langgenius/dify#26264",
+      "langgenius/dify#27468",
+      "langgenius/dify#30729",
+      "microsoft/semantic-kernel#5449",
+      "microsoft/semantic-kernel#5485",
+      "microsoft/semantic-kernel#5513",
+      "microsoft/semantic-kernel#6036",
+      "microsoft/semantic-kernel#6040",
+      "microsoft/semantic-kernel#6922",
+      "microsoft/semantic-kernel#7075",
+      "microsoft/semantic-kernel#7183",
+      "microsoft/semantic-kernel#7321",
+      "microsoft/semantic-kernel#7414",
+      "microsoft/semantic-kernel#8677",
+      "microsoft/semantic-kernel#9233",
+      "microsoft/semantic-kernel#9245",
+      "microsoft/semantic-kernel#9340",
+      "microsoft/semantic-kernel#9352",
+      "microsoft/semantic-kernel#9364",
+      "microsoft/semantic-kernel#9579",
+      "microsoft/semantic-kernel#9638",
+      "microsoft/semantic-kernel#9672",
+      "microsoft/semantic-kernel#9673",
+      "microsoft/semantic-kernel#9723",
+      "microsoft/semantic-kernel#10141",
+      "microsoft/semantic-kernel#10162",
+      "microsoft/semantic-kernel#10317",
+      "microsoft/semantic-kernel#10375",
+      "microsoft/semantic-kernel#11393",
+      "microsoft/semantic-kernel#11588",
+      "microsoft/semantic-kernel#11847",
+      "microsoft/semantic-kernel#11998",
+      "microsoft/semantic-kernel#11999",
+      "microsoft/semantic-kernel#12007",
+      "microsoft/semantic-kernel#12296",
+      "microsoft/semantic-kernel#12411",
+      "microsoft/semantic-kernel#12422",
+      "microsoft/semantic-kernel#12435",
+      "microsoft/semantic-kernel#12449",
+      "microsoft/semantic-kernel#12746",
+      "microsoft/semantic-kernel#12770",
+      "microsoft/semantic-kernel#12775",
+      "microsoft/semantic-kernel#12802",
+      "microsoft/semantic-kernel#12848",
+      "microsoft/semantic-kernel#13053",
+      "microsoft/semantic-kernel#13149"
+    ],
+    "children": {
+      "Output Constraints": {
+        "count": 2,
+        "issues": [
+          "microsoft/autogen#663",
+          "microsoft/semantic-kernel#6040"
+        ],
+        "children": {}
+      },
+      "Tool Schema": {
+        "count": 11,
+        "issues": [
+          "microsoft/autogen#3247",
+          "microsoft/autogen#5736",
+          "microsoft/agent-framework#1453",
+          "microsoft/agent-framework#3460",
+          "langgenius/dify#4051",
+          "microsoft/semantic-kernel#5485",
+          "microsoft/semantic-kernel#7414",
+          "microsoft/semantic-kernel#9245",
+          "microsoft/semantic-kernel#10317",
+          "microsoft/semantic-kernel#10375",
+          "microsoft/semantic-kernel#11588"
+        ],
+        "children": {}
+      },
+      "Agent Termination": {
+        "count": 3,
+        "issues": [
+          "microsoft/autogen#802",
+          "microsoft/agent-framework#2716",
+          "microsoft/semantic-kernel#9364"
+        ],
+        "children": {}
+      },
+      "Output Pipeline": {
+        "count": 12,
+        "issues": [
+          "microsoft/agent-framework#1295",
+          "microsoft/agent-framework#1336",
+          "microsoft/agent-framework#1760",
+          "microsoft/agent-framework#2213",
+          "microsoft/agent-framework#4095",
+          "microsoft/agent-framework#4499",
+          "langgenius/dify#19188",
+          "microsoft/semantic-kernel#6036",
+          "microsoft/semantic-kernel#7183",
+          "microsoft/semantic-kernel#8677",
+          "microsoft/semantic-kernel#9233",
+          "microsoft/semantic-kernel#9352"
+        ],
+        "children": {}
+      },
+      "Agent Handoff": {
+        "count": 22,
+        "issues": [
+          "microsoft/autogen#1238",
+          "microsoft/autogen#1440",
+          "microsoft/autogen#1553",
+          "microsoft/autogen#2643",
+          "microsoft/autogen#3408",
+          "microsoft/agent-framework#1241",
+          "microsoft/agent-framework#1725",
+          "microsoft/agent-framework#2261",
+          "microsoft/agent-framework#2570",
+          "microsoft/agent-framework#3502",
+          "microsoft/agent-framework#3507",
+          "microsoft/agent-framework#3766",
+          "microsoft/agent-framework#3849",
+          "microsoft/agent-framework#5173",
+          "langgenius/dify#5343",
+          "langgenius/dify#27468",
+          "microsoft/semantic-kernel#5513",
+          "microsoft/semantic-kernel#9673",
+          "microsoft/semantic-kernel#10162",
+          "microsoft/semantic-kernel#12770",
+          "microsoft/semantic-kernel#12775",
+          "microsoft/semantic-kernel#13053"
+        ],
+        "children": {}
+      },
+      "State Management": {
+        "count": 6,
+        "issues": [
+          "microsoft/agent-framework#1876",
+          "langgenius/dify#4473",
+          "microsoft/semantic-kernel#7321",
+          "microsoft/semantic-kernel#9638",
+          "microsoft/semantic-kernel#12435",
+          "microsoft/semantic-kernel#12848"
+        ],
+        "children": {}
+      },
+      "Branch Logic": {
+        "count": 21,
+        "issues": [
+          "microsoft/agent-framework#1331",
+          "microsoft/agent-framework#2718",
+          "microsoft/agent-framework#3286",
+          "microsoft/agent-framework#3855",
+          "microsoft/agent-framework#3950",
+          "microsoft/agent-framework#4278",
+          "microsoft/agent-framework#4299",
+          "langgenius/dify#5496",
+          "langgenius/dify#11656",
+          "langgenius/dify#14494",
+          "langgenius/dify#15825",
+          "langgenius/dify#18375",
+          "microsoft/semantic-kernel#5449",
+          "microsoft/semantic-kernel#7075",
+          "microsoft/semantic-kernel#9672",
+          "microsoft/semantic-kernel#9723",
+          "microsoft/semantic-kernel#11847",
+          "microsoft/semantic-kernel#12296",
+          "microsoft/semantic-kernel#12411",
+          "microsoft/semantic-kernel#12449",
+          "microsoft/semantic-kernel#12802"
+        ],
+        "children": {}
+      },
+      "Execution Order": {
+        "count": 7,
+        "issues": [
+          "microsoft/agent-framework#1318",
+          "microsoft/agent-framework#2655",
+          "langgenius/dify#5237",
+          "microsoft/semantic-kernel#10141",
+          "microsoft/semantic-kernel#11998",
+          "microsoft/semantic-kernel#11999",
+          "microsoft/semantic-kernel#12007"
+        ],
+        "children": {}
+      },
+      "Concurrency": {
+        "count": 1,
+        "issues": [
+          "microsoft/agent-framework#1222"
+        ],
+        "children": {}
+      },
+      "Data Access": {
+        "count": 10,
+        "issues": [
+          "microsoft/autogen#984",
+          "microsoft/agent-framework#465",
+          "microsoft/agent-framework#1024",
+          "microsoft/agent-framework#1563",
+          "microsoft/agent-framework#4305",
+          "langgenius/dify#6191",
+          "langgenius/dify#12518",
+          "langgenius/dify#12762",
+          "langgenius/dify#21093",
+          "microsoft/semantic-kernel#12746"
+        ],
+        "children": {}
+      },
+      "Data Transformation": {
+        "count": 13,
+        "issues": [
+          "microsoft/agent-framework#1232",
+          "microsoft/agent-framework#2562",
+          "microsoft/agent-framework#2891",
+          "microsoft/agent-framework#4303",
+          "microsoft/agent-framework#4304",
+          "langgenius/dify#6948",
+          "langgenius/dify#12645",
+          "langgenius/dify#15442",
+          "langgenius/dify#17080",
+          "langgenius/dify#17731",
+          "langgenius/dify#19887",
+          "langgenius/dify#26264",
+          "langgenius/dify#30729"
+        ],
+        "children": {}
+      },
+      "API Call": {
+        "count": 7,
+        "issues": [
+          "microsoft/agent-framework#1576",
+          "langgenius/dify#4686",
+          "langgenius/dify#9033",
+          "langgenius/dify#12168",
+          "langgenius/dify#14607",
+          "microsoft/semantic-kernel#6922",
+          "microsoft/semantic-kernel#11393"
+        ],
+        "children": {}
+      },
+      "Validation": {
+        "count": 3,
+        "issues": [
+          "microsoft/agent-framework#2545",
+          "langgenius/dify#11877",
+          "microsoft/semantic-kernel#9340"
+        ],
+        "children": {}
+      },
+      "Error Handling": {
+        "count": 4,
+        "issues": [
+          "microsoft/agent-framework#1176",
+          "microsoft/agent-framework#1564",
+          "microsoft/semantic-kernel#9579",
+          "microsoft/semantic-kernel#13149"
+        ],
+        "children": {}
+      },
+      "Configuration": {
+        "count": 3,
+        "issues": [
+          "microsoft/agent-framework#2386",
+          "langgenius/dify#17917",
+          "microsoft/semantic-kernel#12422"
+        ],
+        "children": {}
+      }
+    }
+  },
+  "Manifestations": {
+    "count": 125,
+    "issues": [
+      "microsoft/autogen#663",
+      "microsoft/autogen#802",
+      "microsoft/autogen#984",
+      "microsoft/autogen#1238",
+      "microsoft/autogen#1440",
+      "microsoft/autogen#1553",
+      "microsoft/autogen#2643",
+      "microsoft/autogen#3247",
+      "microsoft/autogen#3408",
+      "microsoft/autogen#5736",
+      "microsoft/agent-framework#465",
+      "microsoft/agent-framework#1024",
+      "microsoft/agent-framework#1176",
+      "microsoft/agent-framework#1222",
+      "microsoft/agent-framework#1232",
+      "microsoft/agent-framework#1241",
+      "microsoft/agent-framework#1295",
+      "microsoft/agent-framework#1318",
+      "microsoft/agent-framework#1331",
+      "microsoft/agent-framework#1336",
+      "microsoft/agent-framework#1453",
+      "microsoft/agent-framework#1563",
+      "microsoft/agent-framework#1564",
+      "microsoft/agent-framework#1576",
+      "microsoft/agent-framework#1725",
+      "microsoft/agent-framework#1760",
+      "microsoft/agent-framework#1876",
+      "microsoft/agent-framework#2213",
+      "microsoft/agent-framework#2261",
+      "microsoft/agent-framework#2386",
+      "microsoft/agent-framework#2545",
+      "microsoft/agent-framework#2562",
+      "microsoft/agent-framework#2570",
+      "microsoft/agent-framework#2655",
+      "microsoft/agent-framework#2716",
+      "microsoft/agent-framework#2718",
+      "microsoft/agent-framework#2891",
+      "microsoft/agent-framework#3286",
+      "microsoft/agent-framework#3460",
+      "microsoft/agent-framework#3502",
+      "microsoft/agent-framework#3507",
+      "microsoft/agent-framework#3766",
+      "microsoft/agent-framework#3849",
+      "microsoft/agent-framework#3855",
+      "microsoft/agent-framework#3950",
+      "microsoft/agent-framework#4095",
+      "microsoft/agent-framework#4278",
+      "microsoft/agent-framework#4299",
+      "microsoft/agent-framework#4303",
+      "microsoft/agent-framework#4304",
+      "microsoft/agent-framework#4305",
+      "microsoft/agent-framework#4499",
+      "microsoft/agent-framework#5173",
+      "langgenius/dify#4051",
+      "langgenius/dify#4473",
+      "langgenius/dify#4686",
+      "langgenius/dify#5237",
+      "langgenius/dify#5343",
+      "langgenius/dify#5496",
+      "langgenius/dify#6191",
+      "langgenius/dify#6948",
+      "langgenius/dify#9033",
+      "langgenius/dify#11656",
+      "langgenius/dify#11877",
+      "langgenius/dify#12168",
+      "langgenius/dify#12518",
+      "langgenius/dify#12645",
+      "langgenius/dify#12762",
+      "langgenius/dify#14494",
+      "langgenius/dify#14607",
+      "langgenius/dify#15442",
+      "langgenius/dify#15825",
+      "langgenius/dify#17080",
+      "langgenius/dify#17731",
+      "langgenius/dify#17917",
+      "langgenius/dify#18375",
+      "langgenius/dify#19188",
+      "langgenius/dify#19887",
+      "langgenius/dify#21093",
+      "langgenius/dify#26264",
+      "langgenius/dify#27468",
+      "langgenius/dify#30729",
+      "microsoft/semantic-kernel#5449",
+      "microsoft/semantic-kernel#5485",
+      "microsoft/semantic-kernel#5513",
+      "microsoft/semantic-kernel#6036",
+      "microsoft/semantic-kernel#6040",
+      "microsoft/semantic-kernel#6922",
+      "microsoft/semantic-kernel#7075",
+      "microsoft/semantic-kernel#7183",
+      "microsoft/semantic-kernel#7321",
+      "microsoft/semantic-kernel#7414",
+      "microsoft/semantic-kernel#8677",
+      "microsoft/semantic-kernel#9233",
+      "microsoft/semantic-kernel#9245",
+      "microsoft/semantic-kernel#9340",
+      "microsoft/semantic-kernel#9352",
+      "microsoft/semantic-kernel#9364",
+      "microsoft/semantic-kernel#9579",
+      "microsoft/semantic-kernel#9638",
+      "microsoft/semantic-kernel#9672",
+      "microsoft/semantic-kernel#9673",
+      "microsoft/semantic-kernel#9723",
+      "microsoft/semantic-kernel#10141",
+      "microsoft/semantic-kernel#10162",
+      "microsoft/semantic-kernel#10317",
+      "microsoft/semantic-kernel#10375",
+      "microsoft/semantic-kernel#11393",
+      "microsoft/semantic-kernel#11588",
+      "microsoft/semantic-kernel#11847",
+      "microsoft/semantic-kernel#11998",
+      "microsoft/semantic-kernel#11999",
+      "microsoft/semantic-kernel#12007",
+      "microsoft/semantic-kernel#12296",
+      "microsoft/semantic-kernel#12411",
+      "microsoft/semantic-kernel#12422",
+      "microsoft/semantic-kernel#12435",
+      "microsoft/semantic-kernel#12449",
+      "microsoft/semantic-kernel#12746",
+      "microsoft/semantic-kernel#12770",
+      "microsoft/semantic-kernel#12775",
+      "microsoft/semantic-kernel#12802",
+      "microsoft/semantic-kernel#12848",
+      "microsoft/semantic-kernel#13053",
+      "microsoft/semantic-kernel#13149"
+    ],
+    "children": {
+      "Unhandled Errors": {
+        "count": 40,
+        "issues": [
+          "microsoft/autogen#984",
+          "microsoft/autogen#1440",
+          "microsoft/autogen#2643",
+          "microsoft/autogen#3247",
+          "microsoft/autogen#3408",
+          "microsoft/agent-framework#1024",
+          "microsoft/agent-framework#1176",
+          "microsoft/agent-framework#1318",
+          "microsoft/agent-framework#1563",
+          "microsoft/agent-framework#1576",
+          "microsoft/agent-framework#2545",
+          "microsoft/agent-framework#2891",
+          "microsoft/agent-framework#3502",
+          "microsoft/agent-framework#4304",
+          "microsoft/agent-framework#4305",
+          "langgenius/dify#4051",
+          "langgenius/dify#4686",
+          "langgenius/dify#5496",
+          "langgenius/dify#11656",
+          "langgenius/dify#11877",
+          "langgenius/dify#12168",
+          "langgenius/dify#12518",
+          "langgenius/dify#14607",
+          "langgenius/dify#15825",
+          "langgenius/dify#26264",
+          "microsoft/semantic-kernel#5485",
+          "microsoft/semantic-kernel#5513",
+          "microsoft/semantic-kernel#6040",
+          "microsoft/semantic-kernel#7414",
+          "microsoft/semantic-kernel#9245",
+          "microsoft/semantic-kernel#9340",
+          "microsoft/semantic-kernel#9638",
+          "microsoft/semantic-kernel#9723",
+          "microsoft/semantic-kernel#10317",
+          "microsoft/semantic-kernel#10375",
+          "microsoft/semantic-kernel#12296",
+          "microsoft/semantic-kernel#12422",
+          "microsoft/semantic-kernel#12435",
+          "microsoft/semantic-kernel#12746",
+          "microsoft/semantic-kernel#12802"
+        ],
+        "children": {}
+      },
+      "Tool Call Errors": {
+        "count": 9,
+        "issues": [
+          "microsoft/autogen#1238",
+          "microsoft/autogen#1553",
+          "microsoft/autogen#5736",
+          "microsoft/agent-framework#3286",
+          "microsoft/agent-framework#3855",
+          "langgenius/dify#17080",
+          "langgenius/dify#19887",
+          "langgenius/dify#30729",
+          "microsoft/semantic-kernel#10141"
+        ],
+        "children": {}
+      },
+      "Incorrect Output": {
+        "count": 23,
+        "issues": [
+          "microsoft/agent-framework#1241",
+          "microsoft/agent-framework#1564",
+          "microsoft/agent-framework#1725",
+          "microsoft/agent-framework#2386",
+          "microsoft/agent-framework#2562",
+          "microsoft/agent-framework#2570",
+          "microsoft/agent-framework#2655",
+          "microsoft/agent-framework#2716",
+          "microsoft/agent-framework#3507",
+          "microsoft/agent-framework#4299",
+          "langgenius/dify#5237",
+          "langgenius/dify#5343",
+          "langgenius/dify#6948",
+          "langgenius/dify#17731",
+          "langgenius/dify#17917",
+          "microsoft/semantic-kernel#7075",
+          "microsoft/semantic-kernel#7321",
+          "microsoft/semantic-kernel#10162",
+          "microsoft/semantic-kernel#11588",
+          "microsoft/semantic-kernel#11998",
+          "microsoft/semantic-kernel#11999",
+          "microsoft/semantic-kernel#12007",
+          "microsoft/semantic-kernel#12775"
+        ],
+        "children": {}
+      },
+      "Output Completeness": {
+        "count": 5,
+        "issues": [
+          "microsoft/agent-framework#1876",
+          "microsoft/agent-framework#3766",
+          "microsoft/semantic-kernel#7183",
+          "microsoft/semantic-kernel#9233",
+          "microsoft/semantic-kernel#12848"
+        ],
+        "children": {}
+      },
+      "Silent Failures": {
+        "count": 34,
+        "issues": [
+          "microsoft/agent-framework#1232",
+          "microsoft/agent-framework#1331",
+          "microsoft/agent-framework#1336",
+          "microsoft/agent-framework#1453",
+          "microsoft/agent-framework#2213",
+          "microsoft/agent-framework#2261",
+          "microsoft/agent-framework#2718",
+          "microsoft/agent-framework#3460",
+          "microsoft/agent-framework#3950",
+          "microsoft/agent-framework#4095",
+          "microsoft/agent-framework#4278",
+          "microsoft/agent-framework#4303",
+          "microsoft/agent-framework#4499",
+          "microsoft/agent-framework#5173",
+          "langgenius/dify#4473",
+          "langgenius/dify#6191",
+          "langgenius/dify#12645",
+          "langgenius/dify#12762",
+          "langgenius/dify#14494",
+          "langgenius/dify#15442",
+          "langgenius/dify#18375",
+          "langgenius/dify#19188",
+          "langgenius/dify#21093",
+          "langgenius/dify#27468",
+          "microsoft/semantic-kernel#6036",
+          "microsoft/semantic-kernel#6922",
+          "microsoft/semantic-kernel#8677",
+          "microsoft/semantic-kernel#9352",
+          "microsoft/semantic-kernel#9673",
+          "microsoft/semantic-kernel#11393",
+          "microsoft/semantic-kernel#11847",
+          "microsoft/semantic-kernel#12411",
+          "microsoft/semantic-kernel#12770",
+          "microsoft/semantic-kernel#13053"
+        ],
+        "children": {}
+      },
+      "Context Loss": {
+        "count": 1,
+        "issues": [
+          "microsoft/agent-framework#465"
+        ],
+        "children": {}
+      },
+      "Wrong Agent": {
+        "count": 2,
+        "issues": [
+          "microsoft/autogen#663",
+          "microsoft/autogen#802"
+        ],
+        "children": {}
+      },
+      "State Corruption": {
+        "count": 3,
+        "issues": [
+          "microsoft/agent-framework#1295",
+          "microsoft/agent-framework#1760",
+          "langgenius/dify#9033"
+        ],
+        "children": {}
+      },
+      "Execution Loops": {
+        "count": 4,
+        "issues": [
+          "microsoft/agent-framework#3849",
+          "microsoft/semantic-kernel#9364",
+          "microsoft/semantic-kernel#9579",
+          "microsoft/semantic-kernel#9672"
+        ],
+        "children": {}
+      },
+      "System Unresponsiveness": {
+        "count": 4,
+        "issues": [
+          "microsoft/agent-framework#1222",
+          "microsoft/semantic-kernel#5449",
+          "microsoft/semantic-kernel#12449",
+          "microsoft/semantic-kernel#13149"
+        ],
+        "children": {}
+      }
+    }
+  },
+  "Lifecycle Stages": {
+    "count": 125,
+    "issues": [
+      "microsoft/autogen#663",
+      "microsoft/autogen#802",
+      "microsoft/autogen#984",
+      "microsoft/autogen#1238",
+      "microsoft/autogen#1440",
+      "microsoft/autogen#1553",
+      "microsoft/autogen#2643",
+      "microsoft/autogen#3247",
+      "microsoft/autogen#3408",
+      "microsoft/autogen#5736",
+      "microsoft/agent-framework#465",
+      "microsoft/agent-framework#1024",
+      "microsoft/agent-framework#1176",
+      "microsoft/agent-framework#1222",
+      "microsoft/agent-framework#1232",
+      "microsoft/agent-framework#1241",
+      "microsoft/agent-framework#1295",
+      "microsoft/agent-framework#1318",
+      "microsoft/agent-framework#1331",
+      "microsoft/agent-framework#1336",
+      "microsoft/agent-framework#1453",
+      "microsoft/agent-framework#1563",
+      "microsoft/agent-framework#1564",
+      "microsoft/agent-framework#1576",
+      "microsoft/agent-framework#1725",
+      "microsoft/agent-framework#1760",
+      "microsoft/agent-framework#1876",
+      "microsoft/agent-framework#2213",
+      "microsoft/agent-framework#2261",
+      "microsoft/agent-framework#2386",
+      "microsoft/agent-framework#2545",
+      "microsoft/agent-framework#2562",
+      "microsoft/agent-framework#2570",
+      "microsoft/agent-framework#2655",
+      "microsoft/agent-framework#2716",
+      "microsoft/agent-framework#2718",
+      "microsoft/agent-framework#2891",
+      "microsoft/agent-framework#3286",
+      "microsoft/agent-framework#3460",
+      "microsoft/agent-framework#3502",
+      "microsoft/agent-framework#3507",
+      "microsoft/agent-framework#3766",
+      "microsoft/agent-framework#3849",
+      "microsoft/agent-framework#3855",
+      "microsoft/agent-framework#3950",
+      "microsoft/agent-framework#4095",
+      "microsoft/agent-framework#4278",
+      "microsoft/agent-framework#4299",
+      "microsoft/agent-framework#4303",
+      "microsoft/agent-framework#4304",
+      "microsoft/agent-framework#4305",
+      "microsoft/agent-framework#4499",
+      "microsoft/agent-framework#5173",
+      "langgenius/dify#4051",
+      "langgenius/dify#4473",
+      "langgenius/dify#4686",
+      "langgenius/dify#5237",
+      "langgenius/dify#5343",
+      "langgenius/dify#5496",
+      "langgenius/dify#6191",
+      "langgenius/dify#6948",
+      "langgenius/dify#9033",
+      "langgenius/dify#11656",
+      "langgenius/dify#11877",
+      "langgenius/dify#12168",
+      "langgenius/dify#12518",
+      "langgenius/dify#12645",
+      "langgenius/dify#12762",
+      "langgenius/dify#14494",
+      "langgenius/dify#14607",
+      "langgenius/dify#15442",
+      "langgenius/dify#15825",
+      "langgenius/dify#17080",
+      "langgenius/dify#17731",
+      "langgenius/dify#17917",
+      "langgenius/dify#18375",
+      "langgenius/dify#19188",
+      "langgenius/dify#19887",
+      "langgenius/dify#21093",
+      "langgenius/dify#26264",
+      "langgenius/dify#27468",
+      "langgenius/dify#30729",
+      "microsoft/semantic-kernel#5449",
+      "microsoft/semantic-kernel#5485",
+      "microsoft/semantic-kernel#5513",
+      "microsoft/semantic-kernel#6036",
+      "microsoft/semantic-kernel#6040",
+      "microsoft/semantic-kernel#6922",
+      "microsoft/semantic-kernel#7075",
+      "microsoft/semantic-kernel#7183",
+      "microsoft/semantic-kernel#7321",
+      "microsoft/semantic-kernel#7414",
+      "microsoft/semantic-kernel#8677",
+      "microsoft/semantic-kernel#9233",
+      "microsoft/semantic-kernel#9245",
+      "microsoft/semantic-kernel#9340",
+      "microsoft/semantic-kernel#9352",
+      "microsoft/semantic-kernel#9364",
+      "microsoft/semantic-kernel#9579",
+      "microsoft/semantic-kernel#9638",
+      "microsoft/semantic-kernel#9672",
+      "microsoft/semantic-kernel#9673",
+      "microsoft/semantic-kernel#9723",
+      "microsoft/semantic-kernel#10141",
+      "microsoft/semantic-kernel#10162",
+      "microsoft/semantic-kernel#10317",
+      "microsoft/semantic-kernel#10375",
+      "microsoft/semantic-kernel#11393",
+      "microsoft/semantic-kernel#11588",
+      "microsoft/semantic-kernel#11847",
+      "microsoft/semantic-kernel#11998",
+      "microsoft/semantic-kernel#11999",
+      "microsoft/semantic-kernel#12007",
+      "microsoft/semantic-kernel#12296",
+      "microsoft/semantic-kernel#12411",
+      "microsoft/semantic-kernel#12422",
+      "microsoft/semantic-kernel#12435",
+      "microsoft/semantic-kernel#12449",
+      "microsoft/semantic-kernel#12746",
+      "microsoft/semantic-kernel#12770",
+      "microsoft/semantic-kernel#12775",
+      "microsoft/semantic-kernel#12802",
+      "microsoft/semantic-kernel#12848",
+      "microsoft/semantic-kernel#13053",
+      "microsoft/semantic-kernel#13149"
+    ],
+    "children": {
+      "Initialization": {
+        "count": 22,
+        "issues": [
+          "microsoft/autogen#3408",
+          "microsoft/agent-framework#465",
+          "microsoft/agent-framework#1024",
+          "microsoft/agent-framework#1318",
+          "microsoft/agent-framework#1453",
+          "microsoft/agent-framework#1725",
+          "microsoft/agent-framework#1876",
+          "microsoft/agent-framework#2386",
+          "microsoft/agent-framework#2570",
+          "microsoft/agent-framework#4278",
+          "microsoft/agent-framework#4299",
+          "microsoft/agent-framework#4303",
+          "langgenius/dify#12518",
+          "langgenius/dify#15825",
+          "langgenius/dify#17917",
+          "langgenius/dify#19887",
+          "microsoft/semantic-kernel#5513",
+          "microsoft/semantic-kernel#9340",
+          "microsoft/semantic-kernel#10162",
+          "microsoft/semantic-kernel#11588",
+          "microsoft/semantic-kernel#12770",
+          "microsoft/semantic-kernel#12802"
+        ],
+        "children": {
+          "Config or Params": {
+            "count": 13,
+            "issues": [
+              "microsoft/agent-framework#1024",
+              "microsoft/agent-framework#1318",
+              "microsoft/agent-framework#1725",
+              "microsoft/agent-framework#2386",
+              "microsoft/agent-framework#2570",
+              "microsoft/agent-framework#4278",
+              "microsoft/agent-framework#4299",
+              "langgenius/dify#15825",
+              "langgenius/dify#17917",
+              "microsoft/semantic-kernel#5513",
+              "microsoft/semantic-kernel#9340",
+              "microsoft/semantic-kernel#10162",
+              "microsoft/semantic-kernel#12770"
+            ]
+          },
+          "Resource Loading": {
+            "count": 6,
+            "issues": [
+              "microsoft/agent-framework#1453",
+              "microsoft/agent-framework#1876",
+              "microsoft/agent-framework#4303",
+              "langgenius/dify#12518",
+              "langgenius/dify#19887",
+              "microsoft/semantic-kernel#11588"
+            ]
+          },
+          "State Restoration": {
+            "count": 3,
+            "issues": [
+              "microsoft/autogen#3408",
+              "microsoft/agent-framework#465",
+              "microsoft/semantic-kernel#12802"
+            ]
+          }
+        }
+      },
+      "Planning": {
+        "count": 3,
+        "issues": [
+          "microsoft/autogen#663",
+          "langgenius/dify#11877",
+          "microsoft/semantic-kernel#6040"
+        ],
+        "children": {
+          "Input Validation": {
+            "count": 1,
+            "issues": [
+              "langgenius/dify#11877"
+            ]
+          },
+          "Agent Routing": {
+            "count": 2,
+            "issues": [
+              "microsoft/autogen#663",
+              "microsoft/semantic-kernel#6040"
+            ]
+          }
+        }
+      },
+      "Tool Invocation": {
+        "count": 42,
+        "issues": [
+          "microsoft/autogen#1238",
+          "microsoft/autogen#1440",
+          "microsoft/autogen#1553",
+          "microsoft/autogen#3247",
+          "microsoft/autogen#5736",
+          "microsoft/agent-framework#1176",
+          "microsoft/agent-framework#1564",
+          "microsoft/agent-framework#2891",
+          "microsoft/agent-framework#3286",
+          "microsoft/agent-framework#3502",
+          "microsoft/agent-framework#3507",
+          "microsoft/agent-framework#3855",
+          "microsoft/agent-framework#4304",
+          "microsoft/agent-framework#4305",
+          "langgenius/dify#4686",
+          "langgenius/dify#5343",
+          "langgenius/dify#5496",
+          "langgenius/dify#6948",
+          "langgenius/dify#9033",
+          "langgenius/dify#11656",
+          "langgenius/dify#12168",
+          "langgenius/dify#12645",
+          "langgenius/dify#12762",
+          "langgenius/dify#14494",
+          "langgenius/dify#14607",
+          "langgenius/dify#15442",
+          "langgenius/dify#17080",
+          "langgenius/dify#17731",
+          "langgenius/dify#18375",
+          "langgenius/dify#21093",
+          "langgenius/dify#30729",
+          "microsoft/semantic-kernel#5485",
+          "microsoft/semantic-kernel#6922",
+          "microsoft/semantic-kernel#9245",
+          "microsoft/semantic-kernel#9673",
+          "microsoft/semantic-kernel#10375",
+          "microsoft/semantic-kernel#12296",
+          "microsoft/semantic-kernel#12422",
+          "microsoft/semantic-kernel#12746",
+          "microsoft/semantic-kernel#12775",
+          "microsoft/semantic-kernel#12848",
+          "microsoft/semantic-kernel#13053"
+        ],
+        "children": {
+          "Tool Discovery": {
+            "count": 4,
+            "issues": [
+              "microsoft/agent-framework#1176",
+              "microsoft/agent-framework#3855",
+              "langgenius/dify#12762",
+              "microsoft/semantic-kernel#12775"
+            ]
+          },
+          "Argument Construction": {
+            "count": 24,
+            "issues": [
+              "microsoft/autogen#1440",
+              "microsoft/autogen#3247",
+              "microsoft/autogen#5736",
+              "microsoft/agent-framework#2891",
+              "microsoft/agent-framework#3286",
+              "microsoft/agent-framework#3502",
+              "microsoft/agent-framework#3507",
+              "microsoft/agent-framework#4304",
+              "langgenius/dify#4686",
+              "langgenius/dify#5343",
+              "langgenius/dify#6948",
+              "langgenius/dify#9033",
+              "langgenius/dify#11656",
+              "langgenius/dify#12168",
+              "langgenius/dify#14494",
+              "langgenius/dify#14607",
+              "langgenius/dify#15442",
+              "langgenius/dify#17080",
+              "langgenius/dify#21093",
+              "langgenius/dify#30729",
+              "microsoft/semantic-kernel#5485",
+              "microsoft/semantic-kernel#10375",
+              "microsoft/semantic-kernel#12848",
+              "microsoft/semantic-kernel#13053"
+            ]
+          },
+          "Result Parsing": {
+            "count": 14,
+            "issues": [
+              "microsoft/autogen#1238",
+              "microsoft/autogen#1553",
+              "microsoft/agent-framework#1564",
+              "microsoft/agent-framework#4305",
+              "langgenius/dify#5496",
+              "langgenius/dify#12645",
+              "langgenius/dify#17731",
+              "langgenius/dify#18375",
+              "microsoft/semantic-kernel#6922",
+              "microsoft/semantic-kernel#9245",
+              "microsoft/semantic-kernel#9673",
+              "microsoft/semantic-kernel#12296",
+              "microsoft/semantic-kernel#12422",
+              "microsoft/semantic-kernel#12746"
+            ]
+          }
+        }
+      },
+      "Execution": {
+        "count": 46,
+        "issues": [
+          "microsoft/autogen#984",
+          "microsoft/agent-framework#1222",
+          "microsoft/agent-framework#1295",
+          "microsoft/agent-framework#1331",
+          "microsoft/agent-framework#1336",
+          "microsoft/agent-framework#1563",
+          "microsoft/agent-framework#1576",
+          "microsoft/agent-framework#1760",
+          "microsoft/agent-framework#2213",
+          "microsoft/agent-framework#2261",
+          "microsoft/agent-framework#2545",
+          "microsoft/agent-framework#2562",
+          "microsoft/agent-framework#2655",
+          "microsoft/agent-framework#2716",
+          "microsoft/agent-framework#2718",
+          "microsoft/agent-framework#3460",
+          "microsoft/agent-framework#3849",
+          "microsoft/agent-framework#3950",
+          "microsoft/agent-framework#4095",
+          "langgenius/dify#4051",
+          "langgenius/dify#4473",
+          "langgenius/dify#5237",
+          "langgenius/dify#6191",
+          "langgenius/dify#19188",
+          "langgenius/dify#26264",
+          "microsoft/semantic-kernel#5449",
+          "microsoft/semantic-kernel#6036",
+          "microsoft/semantic-kernel#7075",
+          "microsoft/semantic-kernel#7321",
+          "microsoft/semantic-kernel#8677",
+          "microsoft/semantic-kernel#9233",
+          "microsoft/semantic-kernel#9352",
+          "microsoft/semantic-kernel#9364",
+          "microsoft/semantic-kernel#9638",
+          "microsoft/semantic-kernel#9672",
+          "microsoft/semantic-kernel#9723",
+          "microsoft/semantic-kernel#10141",
+          "microsoft/semantic-kernel#11393",
+          "microsoft/semantic-kernel#11847",
+          "microsoft/semantic-kernel#11998",
+          "microsoft/semantic-kernel#11999",
+          "microsoft/semantic-kernel#12007",
+          "microsoft/semantic-kernel#12411",
+          "microsoft/semantic-kernel#12435",
+          "microsoft/semantic-kernel#12449",
+          "microsoft/semantic-kernel#13149"
+        ],
+        "children": {
+          "Orchestration Error": {
+            "count": 17,
+            "issues": [
+              "microsoft/agent-framework#1222",
+              "microsoft/agent-framework#1576",
+              "microsoft/agent-framework#2261",
+              "microsoft/agent-framework#2545",
+              "microsoft/agent-framework#2655",
+              "microsoft/agent-framework#2716",
+              "langgenius/dify#5237",
+              "microsoft/semantic-kernel#5449",
+              "microsoft/semantic-kernel#7075",
+              "microsoft/semantic-kernel#7321",
+              "microsoft/semantic-kernel#9364",
+              "microsoft/semantic-kernel#9638",
+              "microsoft/semantic-kernel#9672",
+              "microsoft/semantic-kernel#10141",
+              "microsoft/semantic-kernel#11393",
+              "microsoft/semantic-kernel#11998",
+              "microsoft/semantic-kernel#13149"
+            ]
+          },
+          "Streaming Failure": {
+            "count": 17,
+            "issues": [
+              "microsoft/agent-framework#1295",
+              "microsoft/agent-framework#1336",
+              "microsoft/agent-framework#1563",
+              "microsoft/agent-framework#1760",
+              "microsoft/agent-framework#2213",
+              "microsoft/agent-framework#2718",
+              "microsoft/agent-framework#3849",
+              "microsoft/agent-framework#3950",
+              "microsoft/semantic-kernel#8677",
+              "microsoft/semantic-kernel#9233",
+              "microsoft/semantic-kernel#9352",
+              "microsoft/semantic-kernel#9723",
+              "microsoft/semantic-kernel#11847",
+              "microsoft/semantic-kernel#11999",
+              "microsoft/semantic-kernel#12007",
+              "microsoft/semantic-kernel#12411",
+              "microsoft/semantic-kernel#12449"
+            ]
+          },
+          "Output Integrity": {
+            "count": 8,
+            "issues": [
+              "microsoft/agent-framework#1331",
+              "microsoft/agent-framework#2562",
+              "microsoft/agent-framework#3460",
+              "microsoft/agent-framework#4095",
+              "langgenius/dify#6191",
+              "langgenius/dify#19188",
+              "microsoft/semantic-kernel#6036",
+              "microsoft/semantic-kernel#12435"
+            ]
+          },
+          "Response Postprocessing": {
+            "count": 4,
+            "issues": [
+              "microsoft/autogen#984",
+              "langgenius/dify#4051",
+              "langgenius/dify#4473",
+              "langgenius/dify#26264"
+            ]
+          }
+        }
+      },
+      "Multi-Agent Coordination": {
+        "count": 9,
+        "issues": [
+          "microsoft/autogen#2643",
+          "microsoft/agent-framework#1241",
+          "microsoft/agent-framework#3766",
+          "microsoft/agent-framework#4499",
+          "microsoft/agent-framework#5173",
+          "langgenius/dify#27468",
+          "microsoft/semantic-kernel#7183",
+          "microsoft/semantic-kernel#7414",
+          "microsoft/semantic-kernel#10317"
+        ],
+        "children": {
+          "Agent Graph Assembly": {
+            "count": 2,
+            "issues": [
+              "microsoft/autogen#2643",
+              "microsoft/agent-framework#5173"
+            ]
+          },
+          "Shared Context": {
+            "count": 3,
+            "issues": [
+              "microsoft/agent-framework#1241",
+              "microsoft/agent-framework#3766",
+              "langgenius/dify#27468"
+            ]
+          },
+          "Handoff Policy": {
+            "count": 4,
+            "issues": [
+              "microsoft/agent-framework#4499",
+              "microsoft/semantic-kernel#7183",
+              "microsoft/semantic-kernel#7414",
+              "microsoft/semantic-kernel#10317"
+            ]
+          }
+        }
+      },
+      "Output Validation": {
+        "count": 1,
+        "issues": [
+          "microsoft/agent-framework#1232"
+        ],
+        "children": {
+          "Data Fidelity": {
+            "count": 1,
+            "issues": [
+              "microsoft/agent-framework#1232"
+            ]
+          }
+        }
+      },
+      "Feedback & Recovery": {
+        "count": 1,
+        "issues": [
+          "microsoft/semantic-kernel#9579"
+        ],
+        "children": {
+          "Retry Failure": {
+            "count": 1,
+            "issues": [
+              "microsoft/semantic-kernel#9579"
+            ]
+          }
+        }
+      },
+      "Termination": {
+        "count": 1,
+        "issues": [
+          "microsoft/autogen#802"
+        ],
+        "children": {
+          "Handoff on Exit": {
+            "count": 1,
+            "issues": [
+              "microsoft/autogen#802"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "Repositories": {
+    "count": 125,
+    "issues": [
+      "microsoft/autogen#663",
+      "microsoft/autogen#802",
+      "microsoft/autogen#984",
+      "microsoft/autogen#1238",
+      "microsoft/autogen#1440",
+      "microsoft/autogen#1553",
+      "microsoft/autogen#2643",
+      "microsoft/autogen#3247",
+      "microsoft/autogen#3408",
+      "microsoft/autogen#5736",
+      "microsoft/agent-framework#465",
+      "microsoft/agent-framework#1024",
+      "microsoft/agent-framework#1176",
+      "microsoft/agent-framework#1222",
+      "microsoft/agent-framework#1232",
+      "microsoft/agent-framework#1241",
+      "microsoft/agent-framework#1295",
+      "microsoft/agent-framework#1318",
+      "microsoft/agent-framework#1331",
+      "microsoft/agent-framework#1336",
+      "microsoft/agent-framework#1453",
+      "microsoft/agent-framework#1563",
+      "microsoft/agent-framework#1564",
+      "microsoft/agent-framework#1576",
+      "microsoft/agent-framework#1725",
+      "microsoft/agent-framework#1760",
+      "microsoft/agent-framework#1876",
+      "microsoft/agent-framework#2213",
+      "microsoft/agent-framework#2261",
+      "microsoft/agent-framework#2386",
+      "microsoft/agent-framework#2545",
+      "microsoft/agent-framework#2562",
+      "microsoft/agent-framework#2570",
+      "microsoft/agent-framework#2655",
+      "microsoft/agent-framework#2716",
+      "microsoft/agent-framework#2718",
+      "microsoft/agent-framework#2891",
+      "microsoft/agent-framework#3286",
+      "microsoft/agent-framework#3460",
+      "microsoft/agent-framework#3502",
+      "microsoft/agent-framework#3507",
+      "microsoft/agent-framework#3766",
+      "microsoft/agent-framework#3849",
+      "microsoft/agent-framework#3855",
+      "microsoft/agent-framework#3950",
+      "microsoft/agent-framework#4095",
+      "microsoft/agent-framework#4278",
+      "microsoft/agent-framework#4299",
+      "microsoft/agent-framework#4303",
+      "microsoft/agent-framework#4304",
+      "microsoft/agent-framework#4305",
+      "microsoft/agent-framework#4499",
+      "microsoft/agent-framework#5173",
+      "langgenius/dify#4051",
+      "langgenius/dify#4473",
+      "langgenius/dify#4686",
+      "langgenius/dify#5237",
+      "langgenius/dify#5343",
+      "langgenius/dify#5496",
+      "langgenius/dify#6191",
+      "langgenius/dify#6948",
+      "langgenius/dify#9033",
+      "langgenius/dify#11656",
+      "langgenius/dify#11877",
+      "langgenius/dify#12168",
+      "langgenius/dify#12518",
+      "langgenius/dify#12645",
+      "langgenius/dify#12762",
+      "langgenius/dify#14494",
+      "langgenius/dify#14607",
+      "langgenius/dify#15442",
+      "langgenius/dify#15825",
+      "langgenius/dify#17080",
+      "langgenius/dify#17731",
+      "langgenius/dify#17917",
+      "langgenius/dify#18375",
+      "langgenius/dify#19188",
+      "langgenius/dify#19887",
+      "langgenius/dify#21093",
+      "langgenius/dify#26264",
+      "langgenius/dify#27468",
+      "langgenius/dify#30729",
+      "microsoft/semantic-kernel#5449",
+      "microsoft/semantic-kernel#5485",
+      "microsoft/semantic-kernel#5513",
+      "microsoft/semantic-kernel#6036",
+      "microsoft/semantic-kernel#6040",
+      "microsoft/semantic-kernel#6922",
+      "microsoft/semantic-kernel#7075",
+      "microsoft/semantic-kernel#7183",
+      "microsoft/semantic-kernel#7321",
+      "microsoft/semantic-kernel#7414",
+      "microsoft/semantic-kernel#8677",
+      "microsoft/semantic-kernel#9233",
+      "microsoft/semantic-kernel#9245",
+      "microsoft/semantic-kernel#9340",
+      "microsoft/semantic-kernel#9352",
+      "microsoft/semantic-kernel#9364",
+      "microsoft/semantic-kernel#9579",
+      "microsoft/semantic-kernel#9638",
+      "microsoft/semantic-kernel#9672",
+      "microsoft/semantic-kernel#9673",
+      "microsoft/semantic-kernel#9723",
+      "microsoft/semantic-kernel#10141",
+      "microsoft/semantic-kernel#10162",
+      "microsoft/semantic-kernel#10317",
+      "microsoft/semantic-kernel#10375",
+      "microsoft/semantic-kernel#11393",
+      "microsoft/semantic-kernel#11588",
+      "microsoft/semantic-kernel#11847",
+      "microsoft/semantic-kernel#11998",
+      "microsoft/semantic-kernel#11999",
+      "microsoft/semantic-kernel#12007",
+      "microsoft/semantic-kernel#12296",
+      "microsoft/semantic-kernel#12411",
+      "microsoft/semantic-kernel#12422",
+      "microsoft/semantic-kernel#12435",
+      "microsoft/semantic-kernel#12449",
+      "microsoft/semantic-kernel#12746",
+      "microsoft/semantic-kernel#12770",
+      "microsoft/semantic-kernel#12775",
+      "microsoft/semantic-kernel#12802",
+      "microsoft/semantic-kernel#12848",
+      "microsoft/semantic-kernel#13053",
+      "microsoft/semantic-kernel#13149"
+    ],
+    "children": {
+      "langgenius/dify": {
+        "count": 29,
+        "issues": [
+          "langgenius/dify#4051",
+          "langgenius/dify#4473",
+          "langgenius/dify#4686",
+          "langgenius/dify#5237",
+          "langgenius/dify#5343",
+          "langgenius/dify#5496",
+          "langgenius/dify#6191",
+          "langgenius/dify#6948",
+          "langgenius/dify#9033",
+          "langgenius/dify#11656",
+          "langgenius/dify#11877",
+          "langgenius/dify#12168",
+          "langgenius/dify#12518",
+          "langgenius/dify#12645",
+          "langgenius/dify#12762",
+          "langgenius/dify#14494",
+          "langgenius/dify#14607",
+          "langgenius/dify#15442",
+          "langgenius/dify#15825",
+          "langgenius/dify#17080",
+          "langgenius/dify#17731",
+          "langgenius/dify#17917",
+          "langgenius/dify#18375",
+          "langgenius/dify#19188",
+          "langgenius/dify#19887",
+          "langgenius/dify#21093",
+          "langgenius/dify#26264",
+          "langgenius/dify#27468",
+          "langgenius/dify#30729"
+        ],
+        "Root Causes": {
+          "count": 29,
+          "issues": [
+            "langgenius/dify#4051",
+            "langgenius/dify#4473",
+            "langgenius/dify#4686",
+            "langgenius/dify#5237",
+            "langgenius/dify#5343",
+            "langgenius/dify#5496",
+            "langgenius/dify#6191",
+            "langgenius/dify#6948",
+            "langgenius/dify#9033",
+            "langgenius/dify#11656",
+            "langgenius/dify#11877",
+            "langgenius/dify#12168",
+            "langgenius/dify#12518",
+            "langgenius/dify#12645",
+            "langgenius/dify#12762",
+            "langgenius/dify#14494",
+            "langgenius/dify#14607",
+            "langgenius/dify#15442",
+            "langgenius/dify#15825",
+            "langgenius/dify#17080",
+            "langgenius/dify#17731",
+            "langgenius/dify#17917",
+            "langgenius/dify#18375",
+            "langgenius/dify#19188",
+            "langgenius/dify#19887",
+            "langgenius/dify#21093",
+            "langgenius/dify#26264",
+            "langgenius/dify#27468",
+            "langgenius/dify#30729"
+          ],
+          "children": {
+            "Tool Schema": {
+              "count": 1,
+              "issues": [
+                "langgenius/dify#4051"
+              ],
+              "children": {}
+            },
+            "Output Pipeline": {
+              "count": 1,
+              "issues": [
+                "langgenius/dify#19188"
+              ],
+              "children": {}
+            },
+            "Agent Handoff": {
+              "count": 2,
+              "issues": [
+                "langgenius/dify#5343",
+                "langgenius/dify#27468"
+              ],
+              "children": {}
+            },
+            "State Management": {
+              "count": 1,
+              "issues": [
+                "langgenius/dify#4473"
+              ],
+              "children": {}
+            },
+            "Branch Logic": {
+              "count": 5,
+              "issues": [
+                "langgenius/dify#5496",
+                "langgenius/dify#11656",
+                "langgenius/dify#14494",
+                "langgenius/dify#15825",
+                "langgenius/dify#18375"
+              ],
+              "children": {}
+            },
+            "Execution Order": {
+              "count": 1,
+              "issues": [
+                "langgenius/dify#5237"
+              ],
+              "children": {}
+            },
+            "Data Access": {
+              "count": 4,
+              "issues": [
+                "langgenius/dify#6191",
+                "langgenius/dify#12518",
+                "langgenius/dify#12762",
+                "langgenius/dify#21093"
+              ],
+              "children": {}
+            },
+            "Data Transformation": {
+              "count": 8,
+              "issues": [
+                "langgenius/dify#6948",
+                "langgenius/dify#12645",
+                "langgenius/dify#15442",
+                "langgenius/dify#17080",
+                "langgenius/dify#17731",
+                "langgenius/dify#19887",
+                "langgenius/dify#26264",
+                "langgenius/dify#30729"
+              ],
+              "children": {}
+            },
+            "API Call": {
+              "count": 4,
+              "issues": [
+                "langgenius/dify#4686",
+                "langgenius/dify#9033",
+                "langgenius/dify#12168",
+                "langgenius/dify#14607"
+              ],
+              "children": {}
+            },
+            "Validation": {
+              "count": 1,
+              "issues": [
+                "langgenius/dify#11877"
+              ],
+              "children": {}
+            },
+            "Configuration": {
+              "count": 1,
+              "issues": [
+                "langgenius/dify#17917"
+              ],
+              "children": {}
+            }
+          }
+        },
+        "Manifestations": {
+          "count": 29,
+          "issues": [
+            "langgenius/dify#4051",
+            "langgenius/dify#4473",
+            "langgenius/dify#4686",
+            "langgenius/dify#5237",
+            "langgenius/dify#5343",
+            "langgenius/dify#5496",
+            "langgenius/dify#6191",
+            "langgenius/dify#6948",
+            "langgenius/dify#9033",
+            "langgenius/dify#11656",
+            "langgenius/dify#11877",
+            "langgenius/dify#12168",
+            "langgenius/dify#12518",
+            "langgenius/dify#12645",
+            "langgenius/dify#12762",
+            "langgenius/dify#14494",
+            "langgenius/dify#14607",
+            "langgenius/dify#15442",
+            "langgenius/dify#15825",
+            "langgenius/dify#17080",
+            "langgenius/dify#17731",
+            "langgenius/dify#17917",
+            "langgenius/dify#18375",
+            "langgenius/dify#19188",
+            "langgenius/dify#19887",
+            "langgenius/dify#21093",
+            "langgenius/dify#26264",
+            "langgenius/dify#27468",
+            "langgenius/dify#30729"
+          ],
+          "children": {
+            "Unhandled Errors": {
+              "count": 10,
+              "issues": [
+                "langgenius/dify#4051",
+                "langgenius/dify#4686",
+                "langgenius/dify#5496",
+                "langgenius/dify#11656",
+                "langgenius/dify#11877",
+                "langgenius/dify#12168",
+                "langgenius/dify#12518",
+                "langgenius/dify#14607",
+                "langgenius/dify#15825",
+                "langgenius/dify#26264"
+              ],
+              "children": {}
+            },
+            "Tool Call Errors": {
+              "count": 3,
+              "issues": [
+                "langgenius/dify#17080",
+                "langgenius/dify#19887",
+                "langgenius/dify#30729"
+              ],
+              "children": {}
+            },
+            "Incorrect Output": {
+              "count": 5,
+              "issues": [
+                "langgenius/dify#5237",
+                "langgenius/dify#5343",
+                "langgenius/dify#6948",
+                "langgenius/dify#17731",
+                "langgenius/dify#17917"
+              ],
+              "children": {}
+            },
+            "Silent Failures": {
+              "count": 10,
+              "issues": [
+                "langgenius/dify#4473",
+                "langgenius/dify#6191",
+                "langgenius/dify#12645",
+                "langgenius/dify#12762",
+                "langgenius/dify#14494",
+                "langgenius/dify#15442",
+                "langgenius/dify#18375",
+                "langgenius/dify#19188",
+                "langgenius/dify#21093",
+                "langgenius/dify#27468"
+              ],
+              "children": {}
+            },
+            "State Corruption": {
+              "count": 1,
+              "issues": [
+                "langgenius/dify#9033"
+              ],
+              "children": {}
+            }
+          }
+        },
+        "Lifecycle Stages": {
+          "count": 29,
+          "issues": [
+            "langgenius/dify#4051",
+            "langgenius/dify#4473",
+            "langgenius/dify#4686",
+            "langgenius/dify#5237",
+            "langgenius/dify#5343",
+            "langgenius/dify#5496",
+            "langgenius/dify#6191",
+            "langgenius/dify#6948",
+            "langgenius/dify#9033",
+            "langgenius/dify#11656",
+            "langgenius/dify#11877",
+            "langgenius/dify#12168",
+            "langgenius/dify#12518",
+            "langgenius/dify#12645",
+            "langgenius/dify#12762",
+            "langgenius/dify#14494",
+            "langgenius/dify#14607",
+            "langgenius/dify#15442",
+            "langgenius/dify#15825",
+            "langgenius/dify#17080",
+            "langgenius/dify#17731",
+            "langgenius/dify#17917",
+            "langgenius/dify#18375",
+            "langgenius/dify#19188",
+            "langgenius/dify#19887",
+            "langgenius/dify#21093",
+            "langgenius/dify#26264",
+            "langgenius/dify#27468",
+            "langgenius/dify#30729"
+          ],
+          "children": {
+            "Initialization": {
+              "count": 4,
+              "issues": [
+                "langgenius/dify#12518",
+                "langgenius/dify#15825",
+                "langgenius/dify#17917",
+                "langgenius/dify#19887"
+              ],
+              "children": {
+                "Config or Params": {
+                  "count": 2,
+                  "issues": [
+                    "langgenius/dify#15825",
+                    "langgenius/dify#17917"
+                  ]
+                },
+                "Resource Loading": {
+                  "count": 2,
+                  "issues": [
+                    "langgenius/dify#12518",
+                    "langgenius/dify#19887"
+                  ]
+                }
+              }
+            },
+            "Planning": {
+              "count": 1,
+              "issues": [
+                "langgenius/dify#11877"
+              ],
+              "children": {
+                "Input Validation": {
+                  "count": 1,
+                  "issues": [
+                    "langgenius/dify#11877"
+                  ]
+                }
+              }
+            },
+            "Tool Invocation": {
+              "count": 17,
+              "issues": [
+                "langgenius/dify#4686",
+                "langgenius/dify#5343",
+                "langgenius/dify#5496",
+                "langgenius/dify#6948",
+                "langgenius/dify#9033",
+                "langgenius/dify#11656",
+                "langgenius/dify#12168",
+                "langgenius/dify#12645",
+                "langgenius/dify#12762",
+                "langgenius/dify#14494",
+                "langgenius/dify#14607",
+                "langgenius/dify#15442",
+                "langgenius/dify#17080",
+                "langgenius/dify#17731",
+                "langgenius/dify#18375",
+                "langgenius/dify#21093",
+                "langgenius/dify#30729"
+              ],
+              "children": {
+                "Tool Discovery": {
+                  "count": 1,
+                  "issues": [
+                    "langgenius/dify#12762"
+                  ]
+                },
+                "Argument Construction": {
+                  "count": 12,
+                  "issues": [
+                    "langgenius/dify#4686",
+                    "langgenius/dify#5343",
+                    "langgenius/dify#6948",
+                    "langgenius/dify#9033",
+                    "langgenius/dify#11656",
+                    "langgenius/dify#12168",
+                    "langgenius/dify#14494",
+                    "langgenius/dify#14607",
+                    "langgenius/dify#15442",
+                    "langgenius/dify#17080",
+                    "langgenius/dify#21093",
+                    "langgenius/dify#30729"
+                  ]
+                },
+                "Result Parsing": {
+                  "count": 4,
+                  "issues": [
+                    "langgenius/dify#5496",
+                    "langgenius/dify#12645",
+                    "langgenius/dify#17731",
+                    "langgenius/dify#18375"
+                  ]
+                }
+              }
+            },
+            "Execution": {
+              "count": 6,
+              "issues": [
+                "langgenius/dify#4051",
+                "langgenius/dify#4473",
+                "langgenius/dify#5237",
+                "langgenius/dify#6191",
+                "langgenius/dify#19188",
+                "langgenius/dify#26264"
+              ],
+              "children": {
+                "Orchestration Error": {
+                  "count": 1,
+                  "issues": [
+                    "langgenius/dify#5237"
+                  ]
+                },
+                "Output Integrity": {
+                  "count": 2,
+                  "issues": [
+                    "langgenius/dify#6191",
+                    "langgenius/dify#19188"
+                  ]
+                },
+                "Response Postprocessing": {
+                  "count": 3,
+                  "issues": [
+                    "langgenius/dify#4051",
+                    "langgenius/dify#4473",
+                    "langgenius/dify#26264"
+                  ]
+                }
+              }
+            },
+            "Multi-Agent Coordination": {
+              "count": 1,
+              "issues": [
+                "langgenius/dify#27468"
+              ],
+              "children": {
+                "Shared Context": {
+                  "count": 1,
+                  "issues": [
+                    "langgenius/dify#27468"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      "microsoft/agent-framework": {
+        "count": 43,
+        "issues": [
+          "microsoft/agent-framework#465",
+          "microsoft/agent-framework#1024",
+          "microsoft/agent-framework#1176",
+          "microsoft/agent-framework#1222",
+          "microsoft/agent-framework#1232",
+          "microsoft/agent-framework#1241",
+          "microsoft/agent-framework#1295",
+          "microsoft/agent-framework#1318",
+          "microsoft/agent-framework#1331",
+          "microsoft/agent-framework#1336",
+          "microsoft/agent-framework#1453",
+          "microsoft/agent-framework#1563",
+          "microsoft/agent-framework#1564",
+          "microsoft/agent-framework#1576",
+          "microsoft/agent-framework#1725",
+          "microsoft/agent-framework#1760",
+          "microsoft/agent-framework#1876",
+          "microsoft/agent-framework#2213",
+          "microsoft/agent-framework#2261",
+          "microsoft/agent-framework#2386",
+          "microsoft/agent-framework#2545",
+          "microsoft/agent-framework#2562",
+          "microsoft/agent-framework#2570",
+          "microsoft/agent-framework#2655",
+          "microsoft/agent-framework#2716",
+          "microsoft/agent-framework#2718",
+          "microsoft/agent-framework#2891",
+          "microsoft/agent-framework#3286",
+          "microsoft/agent-framework#3460",
+          "microsoft/agent-framework#3502",
+          "microsoft/agent-framework#3507",
+          "microsoft/agent-framework#3766",
+          "microsoft/agent-framework#3849",
+          "microsoft/agent-framework#3855",
+          "microsoft/agent-framework#3950",
+          "microsoft/agent-framework#4095",
+          "microsoft/agent-framework#4278",
+          "microsoft/agent-framework#4299",
+          "microsoft/agent-framework#4303",
+          "microsoft/agent-framework#4304",
+          "microsoft/agent-framework#4305",
+          "microsoft/agent-framework#4499",
+          "microsoft/agent-framework#5173"
+        ],
+        "Root Causes": {
+          "count": 43,
+          "issues": [
+            "microsoft/agent-framework#465",
+            "microsoft/agent-framework#1024",
+            "microsoft/agent-framework#1176",
+            "microsoft/agent-framework#1222",
+            "microsoft/agent-framework#1232",
+            "microsoft/agent-framework#1241",
+            "microsoft/agent-framework#1295",
+            "microsoft/agent-framework#1318",
+            "microsoft/agent-framework#1331",
+            "microsoft/agent-framework#1336",
+            "microsoft/agent-framework#1453",
+            "microsoft/agent-framework#1563",
+            "microsoft/agent-framework#1564",
+            "microsoft/agent-framework#1576",
+            "microsoft/agent-framework#1725",
+            "microsoft/agent-framework#1760",
+            "microsoft/agent-framework#1876",
+            "microsoft/agent-framework#2213",
+            "microsoft/agent-framework#2261",
+            "microsoft/agent-framework#2386",
+            "microsoft/agent-framework#2545",
+            "microsoft/agent-framework#2562",
+            "microsoft/agent-framework#2570",
+            "microsoft/agent-framework#2655",
+            "microsoft/agent-framework#2716",
+            "microsoft/agent-framework#2718",
+            "microsoft/agent-framework#2891",
+            "microsoft/agent-framework#3286",
+            "microsoft/agent-framework#3460",
+            "microsoft/agent-framework#3502",
+            "microsoft/agent-framework#3507",
+            "microsoft/agent-framework#3766",
+            "microsoft/agent-framework#3849",
+            "microsoft/agent-framework#3855",
+            "microsoft/agent-framework#3950",
+            "microsoft/agent-framework#4095",
+            "microsoft/agent-framework#4278",
+            "microsoft/agent-framework#4299",
+            "microsoft/agent-framework#4303",
+            "microsoft/agent-framework#4304",
+            "microsoft/agent-framework#4305",
+            "microsoft/agent-framework#4499",
+            "microsoft/agent-framework#5173"
+          ],
+          "children": {
+            "Tool Schema": {
+              "count": 2,
+              "issues": [
+                "microsoft/agent-framework#1453",
+                "microsoft/agent-framework#3460"
+              ],
+              "children": {}
+            },
+            "Agent Termination": {
+              "count": 1,
+              "issues": [
+                "microsoft/agent-framework#2716"
+              ],
+              "children": {}
+            },
+            "Output Pipeline": {
+              "count": 6,
+              "issues": [
+                "microsoft/agent-framework#1295",
+                "microsoft/agent-framework#1336",
+                "microsoft/agent-framework#1760",
+                "microsoft/agent-framework#2213",
+                "microsoft/agent-framework#4095",
+                "microsoft/agent-framework#4499"
+              ],
+              "children": {}
+            },
+            "Agent Handoff": {
+              "count": 9,
+              "issues": [
+                "microsoft/agent-framework#1241",
+                "microsoft/agent-framework#1725",
+                "microsoft/agent-framework#2261",
+                "microsoft/agent-framework#2570",
+                "microsoft/agent-framework#3502",
+                "microsoft/agent-framework#3507",
+                "microsoft/agent-framework#3766",
+                "microsoft/agent-framework#3849",
+                "microsoft/agent-framework#5173"
+              ],
+              "children": {}
+            },
+            "State Management": {
+              "count": 1,
+              "issues": [
+                "microsoft/agent-framework#1876"
+              ],
+              "children": {}
+            },
+            "Branch Logic": {
+              "count": 7,
+              "issues": [
+                "microsoft/agent-framework#1331",
+                "microsoft/agent-framework#2718",
+                "microsoft/agent-framework#3286",
+                "microsoft/agent-framework#3855",
+                "microsoft/agent-framework#3950",
+                "microsoft/agent-framework#4278",
+                "microsoft/agent-framework#4299"
+              ],
+              "children": {}
+            },
+            "Execution Order": {
+              "count": 2,
+              "issues": [
+                "microsoft/agent-framework#1318",
+                "microsoft/agent-framework#2655"
+              ],
+              "children": {}
+            },
+            "Concurrency": {
+              "count": 1,
+              "issues": [
+                "microsoft/agent-framework#1222"
+              ],
+              "children": {}
+            },
+            "Data Access": {
+              "count": 4,
+              "issues": [
+                "microsoft/agent-framework#465",
+                "microsoft/agent-framework#1024",
+                "microsoft/agent-framework#1563",
+                "microsoft/agent-framework#4305"
+              ],
+              "children": {}
+            },
+            "Data Transformation": {
+              "count": 5,
+              "issues": [
+                "microsoft/agent-framework#1232",
+                "microsoft/agent-framework#2562",
+                "microsoft/agent-framework#2891",
+                "microsoft/agent-framework#4303",
+                "microsoft/agent-framework#4304"
+              ],
+              "children": {}
+            },
+            "API Call": {
+              "count": 1,
+              "issues": [
+                "microsoft/agent-framework#1576"
+              ],
+              "children": {}
+            },
+            "Validation": {
+              "count": 1,
+              "issues": [
+                "microsoft/agent-framework#2545"
+              ],
+              "children": {}
+            },
+            "Error Handling": {
+              "count": 2,
+              "issues": [
+                "microsoft/agent-framework#1176",
+                "microsoft/agent-framework#1564"
+              ],
+              "children": {}
+            },
+            "Configuration": {
+              "count": 1,
+              "issues": [
+                "microsoft/agent-framework#2386"
+              ],
+              "children": {}
+            }
+          }
+        },
+        "Manifestations": {
+          "count": 43,
+          "issues": [
+            "microsoft/agent-framework#465",
+            "microsoft/agent-framework#1024",
+            "microsoft/agent-framework#1176",
+            "microsoft/agent-framework#1222",
+            "microsoft/agent-framework#1232",
+            "microsoft/agent-framework#1241",
+            "microsoft/agent-framework#1295",
+            "microsoft/agent-framework#1318",
+            "microsoft/agent-framework#1331",
+            "microsoft/agent-framework#1336",
+            "microsoft/agent-framework#1453",
+            "microsoft/agent-framework#1563",
+            "microsoft/agent-framework#1564",
+            "microsoft/agent-framework#1576",
+            "microsoft/agent-framework#1725",
+            "microsoft/agent-framework#1760",
+            "microsoft/agent-framework#1876",
+            "microsoft/agent-framework#2213",
+            "microsoft/agent-framework#2261",
+            "microsoft/agent-framework#2386",
+            "microsoft/agent-framework#2545",
+            "microsoft/agent-framework#2562",
+            "microsoft/agent-framework#2570",
+            "microsoft/agent-framework#2655",
+            "microsoft/agent-framework#2716",
+            "microsoft/agent-framework#2718",
+            "microsoft/agent-framework#2891",
+            "microsoft/agent-framework#3286",
+            "microsoft/agent-framework#3460",
+            "microsoft/agent-framework#3502",
+            "microsoft/agent-framework#3507",
+            "microsoft/agent-framework#3766",
+            "microsoft/agent-framework#3849",
+            "microsoft/agent-framework#3855",
+            "microsoft/agent-framework#3950",
+            "microsoft/agent-framework#4095",
+            "microsoft/agent-framework#4278",
+            "microsoft/agent-framework#4299",
+            "microsoft/agent-framework#4303",
+            "microsoft/agent-framework#4304",
+            "microsoft/agent-framework#4305",
+            "microsoft/agent-framework#4499",
+            "microsoft/agent-framework#5173"
+          ],
+          "children": {
+            "Unhandled Errors": {
+              "count": 10,
+              "issues": [
+                "microsoft/agent-framework#1024",
+                "microsoft/agent-framework#1176",
+                "microsoft/agent-framework#1318",
+                "microsoft/agent-framework#1563",
+                "microsoft/agent-framework#1576",
+                "microsoft/agent-framework#2545",
+                "microsoft/agent-framework#2891",
+                "microsoft/agent-framework#3502",
+                "microsoft/agent-framework#4304",
+                "microsoft/agent-framework#4305"
+              ],
+              "children": {}
+            },
+            "Tool Call Errors": {
+              "count": 2,
+              "issues": [
+                "microsoft/agent-framework#3286",
+                "microsoft/agent-framework#3855"
+              ],
+              "children": {}
+            },
+            "Incorrect Output": {
+              "count": 10,
+              "issues": [
+                "microsoft/agent-framework#1241",
+                "microsoft/agent-framework#1564",
+                "microsoft/agent-framework#1725",
+                "microsoft/agent-framework#2386",
+                "microsoft/agent-framework#2562",
+                "microsoft/agent-framework#2570",
+                "microsoft/agent-framework#2655",
+                "microsoft/agent-framework#2716",
+                "microsoft/agent-framework#3507",
+                "microsoft/agent-framework#4299"
+              ],
+              "children": {}
+            },
+            "Output Completeness": {
+              "count": 2,
+              "issues": [
+                "microsoft/agent-framework#1876",
+                "microsoft/agent-framework#3766"
+              ],
+              "children": {}
+            },
+            "Silent Failures": {
+              "count": 14,
+              "issues": [
+                "microsoft/agent-framework#1232",
+                "microsoft/agent-framework#1331",
+                "microsoft/agent-framework#1336",
+                "microsoft/agent-framework#1453",
+                "microsoft/agent-framework#2213",
+                "microsoft/agent-framework#2261",
+                "microsoft/agent-framework#2718",
+                "microsoft/agent-framework#3460",
+                "microsoft/agent-framework#3950",
+                "microsoft/agent-framework#4095",
+                "microsoft/agent-framework#4278",
+                "microsoft/agent-framework#4303",
+                "microsoft/agent-framework#4499",
+                "microsoft/agent-framework#5173"
+              ],
+              "children": {}
+            },
+            "Context Loss": {
+              "count": 1,
+              "issues": [
+                "microsoft/agent-framework#465"
+              ],
+              "children": {}
+            },
+            "State Corruption": {
+              "count": 2,
+              "issues": [
+                "microsoft/agent-framework#1295",
+                "microsoft/agent-framework#1760"
+              ],
+              "children": {}
+            },
+            "Execution Loops": {
+              "count": 1,
+              "issues": [
+                "microsoft/agent-framework#3849"
+              ],
+              "children": {}
+            },
+            "System Unresponsiveness": {
+              "count": 1,
+              "issues": [
+                "microsoft/agent-framework#1222"
+              ],
+              "children": {}
+            }
+          }
+        },
+        "Lifecycle Stages": {
+          "count": 43,
+          "issues": [
+            "microsoft/agent-framework#465",
+            "microsoft/agent-framework#1024",
+            "microsoft/agent-framework#1176",
+            "microsoft/agent-framework#1222",
+            "microsoft/agent-framework#1232",
+            "microsoft/agent-framework#1241",
+            "microsoft/agent-framework#1295",
+            "microsoft/agent-framework#1318",
+            "microsoft/agent-framework#1331",
+            "microsoft/agent-framework#1336",
+            "microsoft/agent-framework#1453",
+            "microsoft/agent-framework#1563",
+            "microsoft/agent-framework#1564",
+            "microsoft/agent-framework#1576",
+            "microsoft/agent-framework#1725",
+            "microsoft/agent-framework#1760",
+            "microsoft/agent-framework#1876",
+            "microsoft/agent-framework#2213",
+            "microsoft/agent-framework#2261",
+            "microsoft/agent-framework#2386",
+            "microsoft/agent-framework#2545",
+            "microsoft/agent-framework#2562",
+            "microsoft/agent-framework#2570",
+            "microsoft/agent-framework#2655",
+            "microsoft/agent-framework#2716",
+            "microsoft/agent-framework#2718",
+            "microsoft/agent-framework#2891",
+            "microsoft/agent-framework#3286",
+            "microsoft/agent-framework#3460",
+            "microsoft/agent-framework#3502",
+            "microsoft/agent-framework#3507",
+            "microsoft/agent-framework#3766",
+            "microsoft/agent-framework#3849",
+            "microsoft/agent-framework#3855",
+            "microsoft/agent-framework#3950",
+            "microsoft/agent-framework#4095",
+            "microsoft/agent-framework#4278",
+            "microsoft/agent-framework#4299",
+            "microsoft/agent-framework#4303",
+            "microsoft/agent-framework#4304",
+            "microsoft/agent-framework#4305",
+            "microsoft/agent-framework#4499",
+            "microsoft/agent-framework#5173"
+          ],
+          "children": {
+            "Initialization": {
+              "count": 11,
+              "issues": [
+                "microsoft/agent-framework#465",
+                "microsoft/agent-framework#1024",
+                "microsoft/agent-framework#1318",
+                "microsoft/agent-framework#1453",
+                "microsoft/agent-framework#1725",
+                "microsoft/agent-framework#1876",
+                "microsoft/agent-framework#2386",
+                "microsoft/agent-framework#2570",
+                "microsoft/agent-framework#4278",
+                "microsoft/agent-framework#4299",
+                "microsoft/agent-framework#4303"
+              ],
+              "children": {
+                "Config or Params": {
+                  "count": 7,
+                  "issues": [
+                    "microsoft/agent-framework#1024",
+                    "microsoft/agent-framework#1318",
+                    "microsoft/agent-framework#1725",
+                    "microsoft/agent-framework#2386",
+                    "microsoft/agent-framework#2570",
+                    "microsoft/agent-framework#4278",
+                    "microsoft/agent-framework#4299"
+                  ]
+                },
+                "Resource Loading": {
+                  "count": 3,
+                  "issues": [
+                    "microsoft/agent-framework#1453",
+                    "microsoft/agent-framework#1876",
+                    "microsoft/agent-framework#4303"
+                  ]
+                },
+                "State Restoration": {
+                  "count": 1,
+                  "issues": [
+                    "microsoft/agent-framework#465"
+                  ]
+                }
+              }
+            },
+            "Tool Invocation": {
+              "count": 9,
+              "issues": [
+                "microsoft/agent-framework#1176",
+                "microsoft/agent-framework#1564",
+                "microsoft/agent-framework#2891",
+                "microsoft/agent-framework#3286",
+                "microsoft/agent-framework#3502",
+                "microsoft/agent-framework#3507",
+                "microsoft/agent-framework#3855",
+                "microsoft/agent-framework#4304",
+                "microsoft/agent-framework#4305"
+              ],
+              "children": {
+                "Tool Discovery": {
+                  "count": 2,
+                  "issues": [
+                    "microsoft/agent-framework#1176",
+                    "microsoft/agent-framework#3855"
+                  ]
+                },
+                "Argument Construction": {
+                  "count": 5,
+                  "issues": [
+                    "microsoft/agent-framework#2891",
+                    "microsoft/agent-framework#3286",
+                    "microsoft/agent-framework#3502",
+                    "microsoft/agent-framework#3507",
+                    "microsoft/agent-framework#4304"
+                  ]
+                },
+                "Result Parsing": {
+                  "count": 2,
+                  "issues": [
+                    "microsoft/agent-framework#1564",
+                    "microsoft/agent-framework#4305"
+                  ]
+                }
+              }
+            },
+            "Execution": {
+              "count": 18,
+              "issues": [
+                "microsoft/agent-framework#1222",
+                "microsoft/agent-framework#1295",
+                "microsoft/agent-framework#1331",
+                "microsoft/agent-framework#1336",
+                "microsoft/agent-framework#1563",
+                "microsoft/agent-framework#1576",
+                "microsoft/agent-framework#1760",
+                "microsoft/agent-framework#2213",
+                "microsoft/agent-framework#2261",
+                "microsoft/agent-framework#2545",
+                "microsoft/agent-framework#2562",
+                "microsoft/agent-framework#2655",
+                "microsoft/agent-framework#2716",
+                "microsoft/agent-framework#2718",
+                "microsoft/agent-framework#3460",
+                "microsoft/agent-framework#3849",
+                "microsoft/agent-framework#3950",
+                "microsoft/agent-framework#4095"
+              ],
+              "children": {
+                "Orchestration Error": {
+                  "count": 6,
+                  "issues": [
+                    "microsoft/agent-framework#1222",
+                    "microsoft/agent-framework#1576",
+                    "microsoft/agent-framework#2261",
+                    "microsoft/agent-framework#2545",
+                    "microsoft/agent-framework#2655",
+                    "microsoft/agent-framework#2716"
+                  ]
+                },
+                "Streaming Failure": {
+                  "count": 8,
+                  "issues": [
+                    "microsoft/agent-framework#1295",
+                    "microsoft/agent-framework#1336",
+                    "microsoft/agent-framework#1563",
+                    "microsoft/agent-framework#1760",
+                    "microsoft/agent-framework#2213",
+                    "microsoft/agent-framework#2718",
+                    "microsoft/agent-framework#3849",
+                    "microsoft/agent-framework#3950"
+                  ]
+                },
+                "Output Integrity": {
+                  "count": 4,
+                  "issues": [
+                    "microsoft/agent-framework#1331",
+                    "microsoft/agent-framework#2562",
+                    "microsoft/agent-framework#3460",
+                    "microsoft/agent-framework#4095"
+                  ]
+                }
+              }
+            },
+            "Multi-Agent Coordination": {
+              "count": 4,
+              "issues": [
+                "microsoft/agent-framework#1241",
+                "microsoft/agent-framework#3766",
+                "microsoft/agent-framework#4499",
+                "microsoft/agent-framework#5173"
+              ],
+              "children": {
+                "Agent Graph Assembly": {
+                  "count": 1,
+                  "issues": [
+                    "microsoft/agent-framework#5173"
+                  ]
+                },
+                "Shared Context": {
+                  "count": 2,
+                  "issues": [
+                    "microsoft/agent-framework#1241",
+                    "microsoft/agent-framework#3766"
+                  ]
+                },
+                "Handoff Policy": {
+                  "count": 1,
+                  "issues": [
+                    "microsoft/agent-framework#4499"
+                  ]
+                }
+              }
+            },
+            "Output Validation": {
+              "count": 1,
+              "issues": [
+                "microsoft/agent-framework#1232"
+              ],
+              "children": {
+                "Data Fidelity": {
+                  "count": 1,
+                  "issues": [
+                    "microsoft/agent-framework#1232"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      "microsoft/autogen": {
+        "count": 10,
+        "issues": [
+          "microsoft/autogen#663",
+          "microsoft/autogen#802",
+          "microsoft/autogen#984",
+          "microsoft/autogen#1238",
+          "microsoft/autogen#1440",
+          "microsoft/autogen#1553",
+          "microsoft/autogen#2643",
+          "microsoft/autogen#3247",
+          "microsoft/autogen#3408",
+          "microsoft/autogen#5736"
+        ],
+        "Root Causes": {
+          "count": 10,
+          "issues": [
+            "microsoft/autogen#663",
+            "microsoft/autogen#802",
+            "microsoft/autogen#984",
+            "microsoft/autogen#1238",
+            "microsoft/autogen#1440",
+            "microsoft/autogen#1553",
+            "microsoft/autogen#2643",
+            "microsoft/autogen#3247",
+            "microsoft/autogen#3408",
+            "microsoft/autogen#5736"
+          ],
+          "children": {
+            "Output Constraints": {
+              "count": 1,
+              "issues": [
+                "microsoft/autogen#663"
+              ],
+              "children": {}
+            },
+            "Tool Schema": {
+              "count": 2,
+              "issues": [
+                "microsoft/autogen#3247",
+                "microsoft/autogen#5736"
+              ],
+              "children": {}
+            },
+            "Agent Termination": {
+              "count": 1,
+              "issues": [
+                "microsoft/autogen#802"
+              ],
+              "children": {}
+            },
+            "Agent Handoff": {
+              "count": 5,
+              "issues": [
+                "microsoft/autogen#1238",
+                "microsoft/autogen#1440",
+                "microsoft/autogen#1553",
+                "microsoft/autogen#2643",
+                "microsoft/autogen#3408"
+              ],
+              "children": {}
+            },
+            "Data Access": {
+              "count": 1,
+              "issues": [
+                "microsoft/autogen#984"
+              ],
+              "children": {}
+            }
+          }
+        },
+        "Manifestations": {
+          "count": 10,
+          "issues": [
+            "microsoft/autogen#663",
+            "microsoft/autogen#802",
+            "microsoft/autogen#984",
+            "microsoft/autogen#1238",
+            "microsoft/autogen#1440",
+            "microsoft/autogen#1553",
+            "microsoft/autogen#2643",
+            "microsoft/autogen#3247",
+            "microsoft/autogen#3408",
+            "microsoft/autogen#5736"
+          ],
+          "children": {
+            "Unhandled Errors": {
+              "count": 5,
+              "issues": [
+                "microsoft/autogen#984",
+                "microsoft/autogen#1440",
+                "microsoft/autogen#2643",
+                "microsoft/autogen#3247",
+                "microsoft/autogen#3408"
+              ],
+              "children": {}
+            },
+            "Tool Call Errors": {
+              "count": 3,
+              "issues": [
+                "microsoft/autogen#1238",
+                "microsoft/autogen#1553",
+                "microsoft/autogen#5736"
+              ],
+              "children": {}
+            },
+            "Wrong Agent": {
+              "count": 2,
+              "issues": [
+                "microsoft/autogen#663",
+                "microsoft/autogen#802"
+              ],
+              "children": {}
+            }
+          }
+        },
+        "Lifecycle Stages": {
+          "count": 10,
+          "issues": [
+            "microsoft/autogen#663",
+            "microsoft/autogen#802",
+            "microsoft/autogen#984",
+            "microsoft/autogen#1238",
+            "microsoft/autogen#1440",
+            "microsoft/autogen#1553",
+            "microsoft/autogen#2643",
+            "microsoft/autogen#3247",
+            "microsoft/autogen#3408",
+            "microsoft/autogen#5736"
+          ],
+          "children": {
+            "Initialization": {
+              "count": 1,
+              "issues": [
+                "microsoft/autogen#3408"
+              ],
+              "children": {
+                "State Restoration": {
+                  "count": 1,
+                  "issues": [
+                    "microsoft/autogen#3408"
+                  ]
+                }
+              }
+            },
+            "Planning": {
+              "count": 1,
+              "issues": [
+                "microsoft/autogen#663"
+              ],
+              "children": {
+                "Agent Routing": {
+                  "count": 1,
+                  "issues": [
+                    "microsoft/autogen#663"
+                  ]
+                }
+              }
+            },
+            "Tool Invocation": {
+              "count": 5,
+              "issues": [
+                "microsoft/autogen#1238",
+                "microsoft/autogen#1440",
+                "microsoft/autogen#1553",
+                "microsoft/autogen#3247",
+                "microsoft/autogen#5736"
+              ],
+              "children": {
+                "Argument Construction": {
+                  "count": 3,
+                  "issues": [
+                    "microsoft/autogen#1440",
+                    "microsoft/autogen#3247",
+                    "microsoft/autogen#5736"
+                  ]
+                },
+                "Result Parsing": {
+                  "count": 2,
+                  "issues": [
+                    "microsoft/autogen#1238",
+                    "microsoft/autogen#1553"
+                  ]
+                }
+              }
+            },
+            "Execution": {
+              "count": 1,
+              "issues": [
+                "microsoft/autogen#984"
+              ],
+              "children": {
+                "Response Postprocessing": {
+                  "count": 1,
+                  "issues": [
+                    "microsoft/autogen#984"
+                  ]
+                }
+              }
+            },
+            "Multi-Agent Coordination": {
+              "count": 1,
+              "issues": [
+                "microsoft/autogen#2643"
+              ],
+              "children": {
+                "Agent Graph Assembly": {
+                  "count": 1,
+                  "issues": [
+                    "microsoft/autogen#2643"
+                  ]
+                }
+              }
+            },
+            "Termination": {
+              "count": 1,
+              "issues": [
+                "microsoft/autogen#802"
+              ],
+              "children": {
+                "Handoff on Exit": {
+                  "count": 1,
+                  "issues": [
+                    "microsoft/autogen#802"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      "microsoft/semantic-kernel": {
+        "count": 43,
+        "issues": [
+          "microsoft/semantic-kernel#5449",
+          "microsoft/semantic-kernel#5485",
+          "microsoft/semantic-kernel#5513",
+          "microsoft/semantic-kernel#6036",
+          "microsoft/semantic-kernel#6040",
+          "microsoft/semantic-kernel#6922",
+          "microsoft/semantic-kernel#7075",
+          "microsoft/semantic-kernel#7183",
+          "microsoft/semantic-kernel#7321",
+          "microsoft/semantic-kernel#7414",
+          "microsoft/semantic-kernel#8677",
+          "microsoft/semantic-kernel#9233",
+          "microsoft/semantic-kernel#9245",
+          "microsoft/semantic-kernel#9340",
+          "microsoft/semantic-kernel#9352",
+          "microsoft/semantic-kernel#9364",
+          "microsoft/semantic-kernel#9579",
+          "microsoft/semantic-kernel#9638",
+          "microsoft/semantic-kernel#9672",
+          "microsoft/semantic-kernel#9673",
+          "microsoft/semantic-kernel#9723",
+          "microsoft/semantic-kernel#10141",
+          "microsoft/semantic-kernel#10162",
+          "microsoft/semantic-kernel#10317",
+          "microsoft/semantic-kernel#10375",
+          "microsoft/semantic-kernel#11393",
+          "microsoft/semantic-kernel#11588",
+          "microsoft/semantic-kernel#11847",
+          "microsoft/semantic-kernel#11998",
+          "microsoft/semantic-kernel#11999",
+          "microsoft/semantic-kernel#12007",
+          "microsoft/semantic-kernel#12296",
+          "microsoft/semantic-kernel#12411",
+          "microsoft/semantic-kernel#12422",
+          "microsoft/semantic-kernel#12435",
+          "microsoft/semantic-kernel#12449",
+          "microsoft/semantic-kernel#12746",
+          "microsoft/semantic-kernel#12770",
+          "microsoft/semantic-kernel#12775",
+          "microsoft/semantic-kernel#12802",
+          "microsoft/semantic-kernel#12848",
+          "microsoft/semantic-kernel#13053",
+          "microsoft/semantic-kernel#13149"
+        ],
+        "Root Causes": {
+          "count": 43,
+          "issues": [
+            "microsoft/semantic-kernel#5449",
+            "microsoft/semantic-kernel#5485",
+            "microsoft/semantic-kernel#5513",
+            "microsoft/semantic-kernel#6036",
+            "microsoft/semantic-kernel#6040",
+            "microsoft/semantic-kernel#6922",
+            "microsoft/semantic-kernel#7075",
+            "microsoft/semantic-kernel#7183",
+            "microsoft/semantic-kernel#7321",
+            "microsoft/semantic-kernel#7414",
+            "microsoft/semantic-kernel#8677",
+            "microsoft/semantic-kernel#9233",
+            "microsoft/semantic-kernel#9245",
+            "microsoft/semantic-kernel#9340",
+            "microsoft/semantic-kernel#9352",
+            "microsoft/semantic-kernel#9364",
+            "microsoft/semantic-kernel#9579",
+            "microsoft/semantic-kernel#9638",
+            "microsoft/semantic-kernel#9672",
+            "microsoft/semantic-kernel#9673",
+            "microsoft/semantic-kernel#9723",
+            "microsoft/semantic-kernel#10141",
+            "microsoft/semantic-kernel#10162",
+            "microsoft/semantic-kernel#10317",
+            "microsoft/semantic-kernel#10375",
+            "microsoft/semantic-kernel#11393",
+            "microsoft/semantic-kernel#11588",
+            "microsoft/semantic-kernel#11847",
+            "microsoft/semantic-kernel#11998",
+            "microsoft/semantic-kernel#11999",
+            "microsoft/semantic-kernel#12007",
+            "microsoft/semantic-kernel#12296",
+            "microsoft/semantic-kernel#12411",
+            "microsoft/semantic-kernel#12422",
+            "microsoft/semantic-kernel#12435",
+            "microsoft/semantic-kernel#12449",
+            "microsoft/semantic-kernel#12746",
+            "microsoft/semantic-kernel#12770",
+            "microsoft/semantic-kernel#12775",
+            "microsoft/semantic-kernel#12802",
+            "microsoft/semantic-kernel#12848",
+            "microsoft/semantic-kernel#13053",
+            "microsoft/semantic-kernel#13149"
+          ],
+          "children": {
+            "Output Constraints": {
+              "count": 1,
+              "issues": [
+                "microsoft/semantic-kernel#6040"
+              ],
+              "children": {}
+            },
+            "Tool Schema": {
+              "count": 6,
+              "issues": [
+                "microsoft/semantic-kernel#5485",
+                "microsoft/semantic-kernel#7414",
+                "microsoft/semantic-kernel#9245",
+                "microsoft/semantic-kernel#10317",
+                "microsoft/semantic-kernel#10375",
+                "microsoft/semantic-kernel#11588"
+              ],
+              "children": {}
+            },
+            "Agent Termination": {
+              "count": 1,
+              "issues": [
+                "microsoft/semantic-kernel#9364"
+              ],
+              "children": {}
+            },
+            "Output Pipeline": {
+              "count": 5,
+              "issues": [
+                "microsoft/semantic-kernel#6036",
+                "microsoft/semantic-kernel#7183",
+                "microsoft/semantic-kernel#8677",
+                "microsoft/semantic-kernel#9233",
+                "microsoft/semantic-kernel#9352"
+              ],
+              "children": {}
+            },
+            "Agent Handoff": {
+              "count": 6,
+              "issues": [
+                "microsoft/semantic-kernel#5513",
+                "microsoft/semantic-kernel#9673",
+                "microsoft/semantic-kernel#10162",
+                "microsoft/semantic-kernel#12770",
+                "microsoft/semantic-kernel#12775",
+                "microsoft/semantic-kernel#13053"
+              ],
+              "children": {}
+            },
+            "State Management": {
+              "count": 4,
+              "issues": [
+                "microsoft/semantic-kernel#7321",
+                "microsoft/semantic-kernel#9638",
+                "microsoft/semantic-kernel#12435",
+                "microsoft/semantic-kernel#12848"
+              ],
+              "children": {}
+            },
+            "Branch Logic": {
+              "count": 9,
+              "issues": [
+                "microsoft/semantic-kernel#5449",
+                "microsoft/semantic-kernel#7075",
+                "microsoft/semantic-kernel#9672",
+                "microsoft/semantic-kernel#9723",
+                "microsoft/semantic-kernel#11847",
+                "microsoft/semantic-kernel#12296",
+                "microsoft/semantic-kernel#12411",
+                "microsoft/semantic-kernel#12449",
+                "microsoft/semantic-kernel#12802"
+              ],
+              "children": {}
+            },
+            "Execution Order": {
+              "count": 4,
+              "issues": [
+                "microsoft/semantic-kernel#10141",
+                "microsoft/semantic-kernel#11998",
+                "microsoft/semantic-kernel#11999",
+                "microsoft/semantic-kernel#12007"
+              ],
+              "children": {}
+            },
+            "Data Access": {
+              "count": 1,
+              "issues": [
+                "microsoft/semantic-kernel#12746"
+              ],
+              "children": {}
+            },
+            "API Call": {
+              "count": 2,
+              "issues": [
+                "microsoft/semantic-kernel#6922",
+                "microsoft/semantic-kernel#11393"
+              ],
+              "children": {}
+            },
+            "Validation": {
+              "count": 1,
+              "issues": [
+                "microsoft/semantic-kernel#9340"
+              ],
+              "children": {}
+            },
+            "Error Handling": {
+              "count": 2,
+              "issues": [
+                "microsoft/semantic-kernel#9579",
+                "microsoft/semantic-kernel#13149"
+              ],
+              "children": {}
+            },
+            "Configuration": {
+              "count": 1,
+              "issues": [
+                "microsoft/semantic-kernel#12422"
+              ],
+              "children": {}
+            }
+          }
+        },
+        "Manifestations": {
+          "count": 43,
+          "issues": [
+            "microsoft/semantic-kernel#5449",
+            "microsoft/semantic-kernel#5485",
+            "microsoft/semantic-kernel#5513",
+            "microsoft/semantic-kernel#6036",
+            "microsoft/semantic-kernel#6040",
+            "microsoft/semantic-kernel#6922",
+            "microsoft/semantic-kernel#7075",
+            "microsoft/semantic-kernel#7183",
+            "microsoft/semantic-kernel#7321",
+            "microsoft/semantic-kernel#7414",
+            "microsoft/semantic-kernel#8677",
+            "microsoft/semantic-kernel#9233",
+            "microsoft/semantic-kernel#9245",
+            "microsoft/semantic-kernel#9340",
+            "microsoft/semantic-kernel#9352",
+            "microsoft/semantic-kernel#9364",
+            "microsoft/semantic-kernel#9579",
+            "microsoft/semantic-kernel#9638",
+            "microsoft/semantic-kernel#9672",
+            "microsoft/semantic-kernel#9673",
+            "microsoft/semantic-kernel#9723",
+            "microsoft/semantic-kernel#10141",
+            "microsoft/semantic-kernel#10162",
+            "microsoft/semantic-kernel#10317",
+            "microsoft/semantic-kernel#10375",
+            "microsoft/semantic-kernel#11393",
+            "microsoft/semantic-kernel#11588",
+            "microsoft/semantic-kernel#11847",
+            "microsoft/semantic-kernel#11998",
+            "microsoft/semantic-kernel#11999",
+            "microsoft/semantic-kernel#12007",
+            "microsoft/semantic-kernel#12296",
+            "microsoft/semantic-kernel#12411",
+            "microsoft/semantic-kernel#12422",
+            "microsoft/semantic-kernel#12435",
+            "microsoft/semantic-kernel#12449",
+            "microsoft/semantic-kernel#12746",
+            "microsoft/semantic-kernel#12770",
+            "microsoft/semantic-kernel#12775",
+            "microsoft/semantic-kernel#12802",
+            "microsoft/semantic-kernel#12848",
+            "microsoft/semantic-kernel#13053",
+            "microsoft/semantic-kernel#13149"
+          ],
+          "children": {
+            "Unhandled Errors": {
+              "count": 15,
+              "issues": [
+                "microsoft/semantic-kernel#5485",
+                "microsoft/semantic-kernel#5513",
+                "microsoft/semantic-kernel#6040",
+                "microsoft/semantic-kernel#7414",
+                "microsoft/semantic-kernel#9245",
+                "microsoft/semantic-kernel#9340",
+                "microsoft/semantic-kernel#9638",
+                "microsoft/semantic-kernel#9723",
+                "microsoft/semantic-kernel#10317",
+                "microsoft/semantic-kernel#10375",
+                "microsoft/semantic-kernel#12296",
+                "microsoft/semantic-kernel#12422",
+                "microsoft/semantic-kernel#12435",
+                "microsoft/semantic-kernel#12746",
+                "microsoft/semantic-kernel#12802"
+              ],
+              "children": {}
+            },
+            "Tool Call Errors": {
+              "count": 1,
+              "issues": [
+                "microsoft/semantic-kernel#10141"
+              ],
+              "children": {}
+            },
+            "Incorrect Output": {
+              "count": 8,
+              "issues": [
+                "microsoft/semantic-kernel#7075",
+                "microsoft/semantic-kernel#7321",
+                "microsoft/semantic-kernel#10162",
+                "microsoft/semantic-kernel#11588",
+                "microsoft/semantic-kernel#11998",
+                "microsoft/semantic-kernel#11999",
+                "microsoft/semantic-kernel#12007",
+                "microsoft/semantic-kernel#12775"
+              ],
+              "children": {}
+            },
+            "Output Completeness": {
+              "count": 3,
+              "issues": [
+                "microsoft/semantic-kernel#7183",
+                "microsoft/semantic-kernel#9233",
+                "microsoft/semantic-kernel#12848"
+              ],
+              "children": {}
+            },
+            "Silent Failures": {
+              "count": 10,
+              "issues": [
+                "microsoft/semantic-kernel#6036",
+                "microsoft/semantic-kernel#6922",
+                "microsoft/semantic-kernel#8677",
+                "microsoft/semantic-kernel#9352",
+                "microsoft/semantic-kernel#9673",
+                "microsoft/semantic-kernel#11393",
+                "microsoft/semantic-kernel#11847",
+                "microsoft/semantic-kernel#12411",
+                "microsoft/semantic-kernel#12770",
+                "microsoft/semantic-kernel#13053"
+              ],
+              "children": {}
+            },
+            "Execution Loops": {
+              "count": 3,
+              "issues": [
+                "microsoft/semantic-kernel#9364",
+                "microsoft/semantic-kernel#9579",
+                "microsoft/semantic-kernel#9672"
+              ],
+              "children": {}
+            },
+            "System Unresponsiveness": {
+              "count": 3,
+              "issues": [
+                "microsoft/semantic-kernel#5449",
+                "microsoft/semantic-kernel#12449",
+                "microsoft/semantic-kernel#13149"
+              ],
+              "children": {}
+            }
+          }
+        },
+        "Lifecycle Stages": {
+          "count": 43,
+          "issues": [
+            "microsoft/semantic-kernel#5449",
+            "microsoft/semantic-kernel#5485",
+            "microsoft/semantic-kernel#5513",
+            "microsoft/semantic-kernel#6036",
+            "microsoft/semantic-kernel#6040",
+            "microsoft/semantic-kernel#6922",
+            "microsoft/semantic-kernel#7075",
+            "microsoft/semantic-kernel#7183",
+            "microsoft/semantic-kernel#7321",
+            "microsoft/semantic-kernel#7414",
+            "microsoft/semantic-kernel#8677",
+            "microsoft/semantic-kernel#9233",
+            "microsoft/semantic-kernel#9245",
+            "microsoft/semantic-kernel#9340",
+            "microsoft/semantic-kernel#9352",
+            "microsoft/semantic-kernel#9364",
+            "microsoft/semantic-kernel#9579",
+            "microsoft/semantic-kernel#9638",
+            "microsoft/semantic-kernel#9672",
+            "microsoft/semantic-kernel#9673",
+            "microsoft/semantic-kernel#9723",
+            "microsoft/semantic-kernel#10141",
+            "microsoft/semantic-kernel#10162",
+            "microsoft/semantic-kernel#10317",
+            "microsoft/semantic-kernel#10375",
+            "microsoft/semantic-kernel#11393",
+            "microsoft/semantic-kernel#11588",
+            "microsoft/semantic-kernel#11847",
+            "microsoft/semantic-kernel#11998",
+            "microsoft/semantic-kernel#11999",
+            "microsoft/semantic-kernel#12007",
+            "microsoft/semantic-kernel#12296",
+            "microsoft/semantic-kernel#12411",
+            "microsoft/semantic-kernel#12422",
+            "microsoft/semantic-kernel#12435",
+            "microsoft/semantic-kernel#12449",
+            "microsoft/semantic-kernel#12746",
+            "microsoft/semantic-kernel#12770",
+            "microsoft/semantic-kernel#12775",
+            "microsoft/semantic-kernel#12802",
+            "microsoft/semantic-kernel#12848",
+            "microsoft/semantic-kernel#13053",
+            "microsoft/semantic-kernel#13149"
+          ],
+          "children": {
+            "Initialization": {
+              "count": 6,
+              "issues": [
+                "microsoft/semantic-kernel#5513",
+                "microsoft/semantic-kernel#9340",
+                "microsoft/semantic-kernel#10162",
+                "microsoft/semantic-kernel#11588",
+                "microsoft/semantic-kernel#12770",
+                "microsoft/semantic-kernel#12802"
+              ],
+              "children": {
+                "Config or Params": {
+                  "count": 4,
+                  "issues": [
+                    "microsoft/semantic-kernel#5513",
+                    "microsoft/semantic-kernel#9340",
+                    "microsoft/semantic-kernel#10162",
+                    "microsoft/semantic-kernel#12770"
+                  ]
+                },
+                "Resource Loading": {
+                  "count": 1,
+                  "issues": [
+                    "microsoft/semantic-kernel#11588"
+                  ]
+                },
+                "State Restoration": {
+                  "count": 1,
+                  "issues": [
+                    "microsoft/semantic-kernel#12802"
+                  ]
+                }
+              }
+            },
+            "Planning": {
+              "count": 1,
+              "issues": [
+                "microsoft/semantic-kernel#6040"
+              ],
+              "children": {
+                "Agent Routing": {
+                  "count": 1,
+                  "issues": [
+                    "microsoft/semantic-kernel#6040"
+                  ]
+                }
+              }
+            },
+            "Tool Invocation": {
+              "count": 11,
+              "issues": [
+                "microsoft/semantic-kernel#5485",
+                "microsoft/semantic-kernel#6922",
+                "microsoft/semantic-kernel#9245",
+                "microsoft/semantic-kernel#9673",
+                "microsoft/semantic-kernel#10375",
+                "microsoft/semantic-kernel#12296",
+                "microsoft/semantic-kernel#12422",
+                "microsoft/semantic-kernel#12746",
+                "microsoft/semantic-kernel#12775",
+                "microsoft/semantic-kernel#12848",
+                "microsoft/semantic-kernel#13053"
+              ],
+              "children": {
+                "Tool Discovery": {
+                  "count": 1,
+                  "issues": [
+                    "microsoft/semantic-kernel#12775"
+                  ]
+                },
+                "Argument Construction": {
+                  "count": 4,
+                  "issues": [
+                    "microsoft/semantic-kernel#5485",
+                    "microsoft/semantic-kernel#10375",
+                    "microsoft/semantic-kernel#12848",
+                    "microsoft/semantic-kernel#13053"
+                  ]
+                },
+                "Result Parsing": {
+                  "count": 6,
+                  "issues": [
+                    "microsoft/semantic-kernel#6922",
+                    "microsoft/semantic-kernel#9245",
+                    "microsoft/semantic-kernel#9673",
+                    "microsoft/semantic-kernel#12296",
+                    "microsoft/semantic-kernel#12422",
+                    "microsoft/semantic-kernel#12746"
+                  ]
+                }
+              }
+            },
+            "Execution": {
+              "count": 21,
+              "issues": [
+                "microsoft/semantic-kernel#5449",
+                "microsoft/semantic-kernel#6036",
+                "microsoft/semantic-kernel#7075",
+                "microsoft/semantic-kernel#7321",
+                "microsoft/semantic-kernel#8677",
+                "microsoft/semantic-kernel#9233",
+                "microsoft/semantic-kernel#9352",
+                "microsoft/semantic-kernel#9364",
+                "microsoft/semantic-kernel#9638",
+                "microsoft/semantic-kernel#9672",
+                "microsoft/semantic-kernel#9723",
+                "microsoft/semantic-kernel#10141",
+                "microsoft/semantic-kernel#11393",
+                "microsoft/semantic-kernel#11847",
+                "microsoft/semantic-kernel#11998",
+                "microsoft/semantic-kernel#11999",
+                "microsoft/semantic-kernel#12007",
+                "microsoft/semantic-kernel#12411",
+                "microsoft/semantic-kernel#12435",
+                "microsoft/semantic-kernel#12449",
+                "microsoft/semantic-kernel#13149"
+              ],
+              "children": {
+                "Orchestration Error": {
+                  "count": 10,
+                  "issues": [
+                    "microsoft/semantic-kernel#5449",
+                    "microsoft/semantic-kernel#7075",
+                    "microsoft/semantic-kernel#7321",
+                    "microsoft/semantic-kernel#9364",
+                    "microsoft/semantic-kernel#9638",
+                    "microsoft/semantic-kernel#9672",
+                    "microsoft/semantic-kernel#10141",
+                    "microsoft/semantic-kernel#11393",
+                    "microsoft/semantic-kernel#11998",
+                    "microsoft/semantic-kernel#13149"
+                  ]
+                },
+                "Streaming Failure": {
+                  "count": 9,
+                  "issues": [
+                    "microsoft/semantic-kernel#8677",
+                    "microsoft/semantic-kernel#9233",
+                    "microsoft/semantic-kernel#9352",
+                    "microsoft/semantic-kernel#9723",
+                    "microsoft/semantic-kernel#11847",
+                    "microsoft/semantic-kernel#11999",
+                    "microsoft/semantic-kernel#12007",
+                    "microsoft/semantic-kernel#12411",
+                    "microsoft/semantic-kernel#12449"
+                  ]
+                },
+                "Output Integrity": {
+                  "count": 2,
+                  "issues": [
+                    "microsoft/semantic-kernel#6036",
+                    "microsoft/semantic-kernel#12435"
+                  ]
+                }
+              }
+            },
+            "Multi-Agent Coordination": {
+              "count": 3,
+              "issues": [
+                "microsoft/semantic-kernel#7183",
+                "microsoft/semantic-kernel#7414",
+                "microsoft/semantic-kernel#10317"
+              ],
+              "children": {
+                "Handoff Policy": {
+                  "count": 3,
+                  "issues": [
+                    "microsoft/semantic-kernel#7183",
+                    "microsoft/semantic-kernel#7414",
+                    "microsoft/semantic-kernel#10317"
+                  ]
+                }
+              }
+            },
+            "Feedback & Recovery": {
+              "count": 1,
+              "issues": [
+                "microsoft/semantic-kernel#9579"
+              ],
+              "children": {
+                "Retry Failure": {
+                  "count": 1,
+                  "issues": [
+                    "microsoft/semantic-kernel#9579"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

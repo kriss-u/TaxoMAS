@@ -60,9 +60,10 @@ def _plot_profile(pivot: pd.DataFrame, col: str, output_dir: Path) -> None:
         cmap=cfg["cmap"],
         linewidths=0.5, linecolor="#dddddd",
         annot=True, fmt=".1f",
-        annot_kws={"size": FONT["annot"]},
+        annot_kws={"size": FONT["annot"] + 3},
         cbar_kws={"label": "% of repo issues", "shrink": 0.6},
         vmin=0,
+        square=True,
     )
     ax.set_title(
         f"Framework Vulnerability Profile — {col}  (% of each repo's issues)",

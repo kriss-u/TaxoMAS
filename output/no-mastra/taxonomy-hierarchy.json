@@ -1,0 +1,4617 @@
+{
+  "Root Causes": {
+    "count": 192,
+    "issues": [
+      "microsoft/autogen#663",
+      "microsoft/autogen#802",
+      "microsoft/autogen#984",
+      "microsoft/autogen#1238",
+      "microsoft/autogen#1440",
+      "microsoft/autogen#1553",
+      "microsoft/autogen#2643",
+      "microsoft/autogen#3247",
+      "microsoft/autogen#3408",
+      "microsoft/autogen#5736",
+      "microsoft/agent-framework#465",
+      "microsoft/agent-framework#1024",
+      "microsoft/agent-framework#1176",
+      "microsoft/agent-framework#1222",
+      "microsoft/agent-framework#1232",
+      "microsoft/agent-framework#1241",
+      "microsoft/agent-framework#1295",
+      "microsoft/agent-framework#1318",
+      "microsoft/agent-framework#1331",
+      "microsoft/agent-framework#1336",
+      "microsoft/agent-framework#1453",
+      "microsoft/agent-framework#1563",
+      "microsoft/agent-framework#1564",
+      "microsoft/agent-framework#1576",
+      "microsoft/agent-framework#1725",
+      "microsoft/agent-framework#1760",
+      "microsoft/agent-framework#1876",
+      "microsoft/agent-framework#2213",
+      "microsoft/agent-framework#2261",
+      "microsoft/agent-framework#2386",
+      "microsoft/agent-framework#2545",
+      "microsoft/agent-framework#2562",
+      "microsoft/agent-framework#2570",
+      "microsoft/agent-framework#2655",
+      "microsoft/agent-framework#2716",
+      "microsoft/agent-framework#2718",
+      "microsoft/agent-framework#2891",
+      "microsoft/agent-framework#3286",
+      "microsoft/agent-framework#3460",
+      "microsoft/agent-framework#3502",
+      "microsoft/agent-framework#3507",
+      "microsoft/agent-framework#3766",
+      "microsoft/agent-framework#3849",
+      "microsoft/agent-framework#3855",
+      "microsoft/agent-framework#3950",
+      "microsoft/agent-framework#4095",
+      "microsoft/agent-framework#4278",
+      "microsoft/agent-framework#4299",
+      "microsoft/agent-framework#4303",
+      "microsoft/agent-framework#4304",
+      "microsoft/agent-framework#4305",
+      "microsoft/agent-framework#4499",
+      "microsoft/agent-framework#5173",
+      "langgenius/dify#4051",
+      "langgenius/dify#4473",
+      "langgenius/dify#4686",
+      "langgenius/dify#5237",
+      "langgenius/dify#5343",
+      "langgenius/dify#5496",
+      "langgenius/dify#6191",
+      "langgenius/dify#6948",
+      "langgenius/dify#9033",
+      "langgenius/dify#11656",
+      "langgenius/dify#11877",
+      "langgenius/dify#12168",
+      "langgenius/dify#12518",
+      "langgenius/dify#12645",
+      "langgenius/dify#12762",
+      "langgenius/dify#14494",
+      "langgenius/dify#14607",
+      "langgenius/dify#15442",
+      "langgenius/dify#15825",
+      "langgenius/dify#17080",
+      "langgenius/dify#17731",
+      "langgenius/dify#17917",
+      "langgenius/dify#18375",
+      "langgenius/dify#19188",
+      "langgenius/dify#19887",
+      "langgenius/dify#21093",
+      "langgenius/dify#26264",
+      "langgenius/dify#27468",
+      "langgenius/dify#30729",
+      "google-gemini/gemini-cli#2237",
+      "google-gemini/gemini-cli#2390",
+      "google-gemini/gemini-cli#2869",
+      "google-gemini/gemini-cli#3988",
+      "google-gemini/gemini-cli#4594",
+      "google-gemini/gemini-cli#5011",
+      "google-gemini/gemini-cli#5030",
+      "google-gemini/gemini-cli#5176",
+      "google-gemini/gemini-cli#5294",
+      "google-gemini/gemini-cli#5383",
+      "google-gemini/gemini-cli#5961",
+      "google-gemini/gemini-cli#7767",
+      "google-gemini/gemini-cli#7799",
+      "google-gemini/gemini-cli#8283",
+      "google-gemini/gemini-cli#8537",
+      "google-gemini/gemini-cli#10994",
+      "google-gemini/gemini-cli#11399",
+      "google-gemini/gemini-cli#13058",
+      "google-gemini/gemini-cli#13113",
+      "google-gemini/gemini-cli#13142",
+      "google-gemini/gemini-cli#13475",
+      "google-gemini/gemini-cli#13567",
+      "google-gemini/gemini-cli#14436",
+      "google-gemini/gemini-cli#14477",
+      "google-gemini/gemini-cli#15468",
+      "google-gemini/gemini-cli#15528",
+      "google-gemini/gemini-cli#16090",
+      "google-gemini/gemini-cli#16213",
+      "google-gemini/gemini-cli#16323",
+      "google-gemini/gemini-cli#16397",
+      "google-gemini/gemini-cli#16430",
+      "google-gemini/gemini-cli#17005",
+      "google-gemini/gemini-cli#17118",
+      "google-gemini/gemini-cli#17137",
+      "google-gemini/gemini-cli#17164",
+      "google-gemini/gemini-cli#17420",
+      "google-gemini/gemini-cli#17733",
+      "google-gemini/gemini-cli#17796",
+      "google-gemini/gemini-cli#18371",
+      "google-gemini/gemini-cli#18467",
+      "google-gemini/gemini-cli#18482",
+      "google-gemini/gemini-cli#18621",
+      "google-gemini/gemini-cli#18700",
+      "google-gemini/gemini-cli#18917",
+      "google-gemini/gemini-cli#18922",
+      "google-gemini/gemini-cli#19233",
+      "google-gemini/gemini-cli#19660",
+      "google-gemini/gemini-cli#19858",
+      "google-gemini/gemini-cli#20022",
+      "google-gemini/gemini-cli#20560",
+      "google-gemini/gemini-cli#21158",
+      "google-gemini/gemini-cli#21357",
+      "google-gemini/gemini-cli#21667",
+      "google-gemini/gemini-cli#21765",
+      "google-gemini/gemini-cli#21847",
+      "google-gemini/gemini-cli#21868",
+      "google-gemini/gemini-cli#22198",
+      "google-gemini/gemini-cli#22266",
+      "google-gemini/gemini-cli#22307",
+      "google-gemini/gemini-cli#22342",
+      "google-gemini/gemini-cli#22374",
+      "google-gemini/gemini-cli#22933",
+      "google-gemini/gemini-cli#22960",
+      "google-gemini/gemini-cli#22995",
+      "google-gemini/gemini-cli#23230",
+      "google-gemini/gemini-cli#23575",
+      "google-gemini/gemini-cli#23696",
+      "microsoft/semantic-kernel#5449",
+      "microsoft/semantic-kernel#5485",
+      "microsoft/semantic-kernel#5513",
+      "microsoft/semantic-kernel#6036",
+      "microsoft/semantic-kernel#6040",
+      "microsoft/semantic-kernel#6922",
+      "microsoft/semantic-kernel#7075",
+      "microsoft/semantic-kernel#7183",
+      "microsoft/semantic-kernel#7321",
+      "microsoft/semantic-kernel#7414",
+      "microsoft/semantic-kernel#8677",
+      "microsoft/semantic-kernel#9233",
+      "microsoft/semantic-kernel#9245",
+      "microsoft/semantic-kernel#9340",
+      "microsoft/semantic-kernel#9352",
+      "microsoft/semantic-kernel#9364",
+      "microsoft/semantic-kernel#9579",
+      "microsoft/semantic-kernel#9638",
+      "microsoft/semantic-kernel#9672",
+      "microsoft/semantic-kernel#9673",
+      "microsoft/semantic-kernel#9723",
+      "microsoft/semantic-kernel#10141",
+      "microsoft/semantic-kernel#10162",
+      "microsoft/semantic-kernel#10317",
+      "microsoft/semantic-kernel#10375",
+      "microsoft/semantic-kernel#11393",
+      "microsoft/semantic-kernel#11588",
+      "microsoft/semantic-kernel#11847",
+      "microsoft/semantic-kernel#11998",
+      "microsoft/semantic-kernel#11999",
+      "microsoft/semantic-kernel#12007",
+      "microsoft/semantic-kernel#12296",
+      "microsoft/semantic-kernel#12411",
+      "microsoft/semantic-kernel#12422",
+      "microsoft/semantic-kernel#12435",
+      "microsoft/semantic-kernel#12449",
+      "microsoft/semantic-kernel#12746",
+      "microsoft/semantic-kernel#12770",
+      "microsoft/semantic-kernel#12775",
+      "microsoft/semantic-kernel#12802",
+      "microsoft/semantic-kernel#12848",
+      "microsoft/semantic-kernel#13053",
+      "microsoft/semantic-kernel#13149"
+    ],
+    "children": {
+      "Prompt Instruction": {
+        "count": 4,
+        "issues": [
+          "google-gemini/gemini-cli#17137",
+          "google-gemini/gemini-cli#22307",
+          "google-gemini/gemini-cli#22933",
+          "google-gemini/gemini-cli#22995"
+        ],
+        "children": {}
+      },
+      "Output Constraints": {
+        "count": 5,
+        "issues": [
+          "microsoft/autogen#663",
+          "google-gemini/gemini-cli#2390",
+          "google-gemini/gemini-cli#18922",
+          "google-gemini/gemini-cli#19858",
+          "microsoft/semantic-kernel#6040"
+        ],
+        "children": {}
+      },
+      "Tool Schema": {
+        "count": 17,
+        "issues": [
+          "microsoft/autogen#3247",
+          "microsoft/autogen#5736",
+          "microsoft/agent-framework#1453",
+          "microsoft/agent-framework#3460",
+          "langgenius/dify#4051",
+          "google-gemini/gemini-cli#2237",
+          "google-gemini/gemini-cli#4594",
+          "google-gemini/gemini-cli#7767",
+          "google-gemini/gemini-cli#8537",
+          "google-gemini/gemini-cli#18371",
+          "google-gemini/gemini-cli#18917",
+          "microsoft/semantic-kernel#5485",
+          "microsoft/semantic-kernel#7414",
+          "microsoft/semantic-kernel#9245",
+          "microsoft/semantic-kernel#10317",
+          "microsoft/semantic-kernel#10375",
+          "microsoft/semantic-kernel#11588"
+        ],
+        "children": {}
+      },
+      "Agent Termination": {
+        "count": 3,
+        "issues": [
+          "microsoft/autogen#802",
+          "microsoft/agent-framework#2716",
+          "microsoft/semantic-kernel#9364"
+        ],
+        "children": {}
+      },
+      "Output Pipeline": {
+        "count": 14,
+        "issues": [
+          "microsoft/agent-framework#1295",
+          "microsoft/agent-framework#1336",
+          "microsoft/agent-framework#1760",
+          "microsoft/agent-framework#2213",
+          "microsoft/agent-framework#4095",
+          "microsoft/agent-framework#4499",
+          "langgenius/dify#19188",
+          "google-gemini/gemini-cli#21667",
+          "google-gemini/gemini-cli#21847",
+          "microsoft/semantic-kernel#6036",
+          "microsoft/semantic-kernel#7183",
+          "microsoft/semantic-kernel#8677",
+          "microsoft/semantic-kernel#9233",
+          "microsoft/semantic-kernel#9352"
+        ],
+        "children": {}
+      },
+      "Agent Handoff": {
+        "count": 29,
+        "issues": [
+          "microsoft/autogen#1238",
+          "microsoft/autogen#1440",
+          "microsoft/autogen#1553",
+          "microsoft/autogen#2643",
+          "microsoft/autogen#3408",
+          "microsoft/agent-framework#1241",
+          "microsoft/agent-framework#1725",
+          "microsoft/agent-framework#2261",
+          "microsoft/agent-framework#2570",
+          "microsoft/agent-framework#3502",
+          "microsoft/agent-framework#3507",
+          "microsoft/agent-framework#3766",
+          "microsoft/agent-framework#3849",
+          "microsoft/agent-framework#5173",
+          "langgenius/dify#5343",
+          "langgenius/dify#27468",
+          "google-gemini/gemini-cli#15528",
+          "google-gemini/gemini-cli#17420",
+          "google-gemini/gemini-cli#17796",
+          "google-gemini/gemini-cli#21765",
+          "google-gemini/gemini-cli#22266",
+          "google-gemini/gemini-cli#22342",
+          "google-gemini/gemini-cli#22374",
+          "microsoft/semantic-kernel#5513",
+          "microsoft/semantic-kernel#9673",
+          "microsoft/semantic-kernel#10162",
+          "microsoft/semantic-kernel#12770",
+          "microsoft/semantic-kernel#12775",
+          "microsoft/semantic-kernel#13053"
+        ],
+        "children": {}
+      },
+      "State Management": {
+        "count": 13,
+        "issues": [
+          "microsoft/agent-framework#1876",
+          "langgenius/dify#4473",
+          "google-gemini/gemini-cli#2869",
+          "google-gemini/gemini-cli#5294",
+          "google-gemini/gemini-cli#8283",
+          "google-gemini/gemini-cli#16430",
+          "google-gemini/gemini-cli#20022",
+          "google-gemini/gemini-cli#22198",
+          "google-gemini/gemini-cli#23230",
+          "microsoft/semantic-kernel#7321",
+          "microsoft/semantic-kernel#9638",
+          "microsoft/semantic-kernel#12435",
+          "microsoft/semantic-kernel#12848"
+        ],
+        "children": {}
+      },
+      "Branch Logic": {
+        "count": 32,
+        "issues": [
+          "microsoft/agent-framework#1331",
+          "microsoft/agent-framework#2718",
+          "microsoft/agent-framework#3286",
+          "microsoft/agent-framework#3855",
+          "microsoft/agent-framework#3950",
+          "microsoft/agent-framework#4278",
+          "microsoft/agent-framework#4299",
+          "langgenius/dify#5496",
+          "langgenius/dify#11656",
+          "langgenius/dify#14494",
+          "langgenius/dify#15825",
+          "langgenius/dify#18375",
+          "google-gemini/gemini-cli#5030",
+          "google-gemini/gemini-cli#13058",
+          "google-gemini/gemini-cli#13475",
+          "google-gemini/gemini-cli#13567",
+          "google-gemini/gemini-cli#14477",
+          "google-gemini/gemini-cli#15468",
+          "google-gemini/gemini-cli#16397",
+          "google-gemini/gemini-cli#17118",
+          "google-gemini/gemini-cli#21357",
+          "google-gemini/gemini-cli#21868",
+          "google-gemini/gemini-cli#23575",
+          "microsoft/semantic-kernel#5449",
+          "microsoft/semantic-kernel#7075",
+          "microsoft/semantic-kernel#9672",
+          "microsoft/semantic-kernel#9723",
+          "microsoft/semantic-kernel#11847",
+          "microsoft/semantic-kernel#12296",
+          "microsoft/semantic-kernel#12411",
+          "microsoft/semantic-kernel#12449",
+          "microsoft/semantic-kernel#12802"
+        ],
+        "children": {}
+      },
+      "Execution Order": {
+        "count": 9,
+        "issues": [
+          "microsoft/agent-framework#1318",
+          "microsoft/agent-framework#2655",
+          "langgenius/dify#5237",
+          "google-gemini/gemini-cli#16213",
+          "google-gemini/gemini-cli#19660",
+          "microsoft/semantic-kernel#10141",
+          "microsoft/semantic-kernel#11998",
+          "microsoft/semantic-kernel#11999",
+          "microsoft/semantic-kernel#12007"
+        ],
+        "children": {}
+      },
+      "Concurrency": {
+        "count": 1,
+        "issues": [
+          "microsoft/agent-framework#1222"
+        ],
+        "children": {}
+      },
+      "Data Access": {
+        "count": 15,
+        "issues": [
+          "microsoft/autogen#984",
+          "microsoft/agent-framework#465",
+          "microsoft/agent-framework#1024",
+          "microsoft/agent-framework#1563",
+          "microsoft/agent-framework#4305",
+          "langgenius/dify#6191",
+          "langgenius/dify#12518",
+          "langgenius/dify#12762",
+          "langgenius/dify#21093",
+          "google-gemini/gemini-cli#5011",
+          "google-gemini/gemini-cli#14436",
+          "google-gemini/gemini-cli#17005",
+          "google-gemini/gemini-cli#18621",
+          "google-gemini/gemini-cli#22960",
+          "microsoft/semantic-kernel#12746"
+        ],
+        "children": {}
+      },
+      "Data Transformation": {
+        "count": 18,
+        "issues": [
+          "microsoft/agent-framework#1232",
+          "microsoft/agent-framework#2562",
+          "microsoft/agent-framework#2891",
+          "microsoft/agent-framework#4303",
+          "microsoft/agent-framework#4304",
+          "langgenius/dify#6948",
+          "langgenius/dify#12645",
+          "langgenius/dify#15442",
+          "langgenius/dify#17080",
+          "langgenius/dify#17731",
+          "langgenius/dify#19887",
+          "langgenius/dify#26264",
+          "langgenius/dify#30729",
+          "google-gemini/gemini-cli#5961",
+          "google-gemini/gemini-cli#10994",
+          "google-gemini/gemini-cli#13113",
+          "google-gemini/gemini-cli#13142",
+          "google-gemini/gemini-cli#16323"
+        ],
+        "children": {}
+      },
+      "API Call": {
+        "count": 11,
+        "issues": [
+          "microsoft/agent-framework#1576",
+          "langgenius/dify#4686",
+          "langgenius/dify#9033",
+          "langgenius/dify#12168",
+          "langgenius/dify#14607",
+          "google-gemini/gemini-cli#5176",
+          "google-gemini/gemini-cli#5383",
+          "google-gemini/gemini-cli#16090",
+          "google-gemini/gemini-cli#18700",
+          "microsoft/semantic-kernel#6922",
+          "microsoft/semantic-kernel#11393"
+        ],
+        "children": {}
+      },
+      "Validation": {
+        "count": 6,
+        "issues": [
+          "microsoft/agent-framework#2545",
+          "langgenius/dify#11877",
+          "google-gemini/gemini-cli#7799",
+          "google-gemini/gemini-cli#17164",
+          "google-gemini/gemini-cli#19233",
+          "microsoft/semantic-kernel#9340"
+        ],
+        "children": {}
+      },
+      "Error Handling": {
+        "count": 4,
+        "issues": [
+          "microsoft/agent-framework#1176",
+          "microsoft/agent-framework#1564",
+          "microsoft/semantic-kernel#9579",
+          "microsoft/semantic-kernel#13149"
+        ],
+        "children": {}
+      },
+      "Configuration": {
+        "count": 11,
+        "issues": [
+          "microsoft/agent-framework#2386",
+          "langgenius/dify#17917",
+          "google-gemini/gemini-cli#3988",
+          "google-gemini/gemini-cli#11399",
+          "google-gemini/gemini-cli#17733",
+          "google-gemini/gemini-cli#18467",
+          "google-gemini/gemini-cli#18482",
+          "google-gemini/gemini-cli#20560",
+          "google-gemini/gemini-cli#21158",
+          "google-gemini/gemini-cli#23696",
+          "microsoft/semantic-kernel#12422"
+        ],
+        "children": {}
+      }
+    }
+  },
+  "Manifestations": {
+    "count": 192,
+    "issues": [
+      "microsoft/autogen#663",
+      "microsoft/autogen#802",
+      "microsoft/autogen#984",
+      "microsoft/autogen#1238",
+      "microsoft/autogen#1440",
+      "microsoft/autogen#1553",
+      "microsoft/autogen#2643",
+      "microsoft/autogen#3247",
+      "microsoft/autogen#3408",
+      "microsoft/autogen#5736",
+      "microsoft/agent-framework#465",
+      "microsoft/agent-framework#1024",
+      "microsoft/agent-framework#1176",
+      "microsoft/agent-framework#1222",
+      "microsoft/agent-framework#1232",
+      "microsoft/agent-framework#1241",
+      "microsoft/agent-framework#1295",
+      "microsoft/agent-framework#1318",
+      "microsoft/agent-framework#1331",
+      "microsoft/agent-framework#1336",
+      "microsoft/agent-framework#1453",
+      "microsoft/agent-framework#1563",
+      "microsoft/agent-framework#1564",
+      "microsoft/agent-framework#1576",
+      "microsoft/agent-framework#1725",
+      "microsoft/agent-framework#1760",
+      "microsoft/agent-framework#1876",
+      "microsoft/agent-framework#2213",
+      "microsoft/agent-framework#2261",
+      "microsoft/agent-framework#2386",
+      "microsoft/agent-framework#2545",
+      "microsoft/agent-framework#2562",
+      "microsoft/agent-framework#2570",
+      "microsoft/agent-framework#2655",
+      "microsoft/agent-framework#2716",
+      "microsoft/agent-framework#2718",
+      "microsoft/agent-framework#2891",
+      "microsoft/agent-framework#3286",
+      "microsoft/agent-framework#3460",
+      "microsoft/agent-framework#3502",
+      "microsoft/agent-framework#3507",
+      "microsoft/agent-framework#3766",
+      "microsoft/agent-framework#3849",
+      "microsoft/agent-framework#3855",
+      "microsoft/agent-framework#3950",
+      "microsoft/agent-framework#4095",
+      "microsoft/agent-framework#4278",
+      "microsoft/agent-framework#4299",
+      "microsoft/agent-framework#4303",
+      "microsoft/agent-framework#4304",
+      "microsoft/agent-framework#4305",
+      "microsoft/agent-framework#4499",
+      "microsoft/agent-framework#5173",
+      "langgenius/dify#4051",
+      "langgenius/dify#4473",
+      "langgenius/dify#4686",
+      "langgenius/dify#5237",
+      "langgenius/dify#5343",
+      "langgenius/dify#5496",
+      "langgenius/dify#6191",
+      "langgenius/dify#6948",
+      "langgenius/dify#9033",
+      "langgenius/dify#11656",
+      "langgenius/dify#11877",
+      "langgenius/dify#12168",
+      "langgenius/dify#12518",
+      "langgenius/dify#12645",
+      "langgenius/dify#12762",
+      "langgenius/dify#14494",
+      "langgenius/dify#14607",
+      "langgenius/dify#15442",
+      "langgenius/dify#15825",
+      "langgenius/dify#17080",
+      "langgenius/dify#17731",
+      "langgenius/dify#17917",
+      "langgenius/dify#18375",
+      "langgenius/dify#19188",
+      "langgenius/dify#19887",
+      "langgenius/dify#21093",
+      "langgenius/dify#26264",
+      "langgenius/dify#27468",
+      "langgenius/dify#30729",
+      "google-gemini/gemini-cli#2237",
+      "google-gemini/gemini-cli#2390",
+      "google-gemini/gemini-cli#2869",
+      "google-gemini/gemini-cli#3988",
+      "google-gemini/gemini-cli#4594",
+      "google-gemini/gemini-cli#5011",
+      "google-gemini/gemini-cli#5030",
+      "google-gemini/gemini-cli#5176",
+      "google-gemini/gemini-cli#5294",
+      "google-gemini/gemini-cli#5383",
+      "google-gemini/gemini-cli#5961",
+      "google-gemini/gemini-cli#7767",
+      "google-gemini/gemini-cli#7799",
+      "google-gemini/gemini-cli#8283",
+      "google-gemini/gemini-cli#8537",
+      "google-gemini/gemini-cli#10994",
+      "google-gemini/gemini-cli#11399",
+      "google-gemini/gemini-cli#13058",
+      "google-gemini/gemini-cli#13113",
+      "google-gemini/gemini-cli#13142",
+      "google-gemini/gemini-cli#13475",
+      "google-gemini/gemini-cli#13567",
+      "google-gemini/gemini-cli#14436",
+      "google-gemini/gemini-cli#14477",
+      "google-gemini/gemini-cli#15468",
+      "google-gemini/gemini-cli#15528",
+      "google-gemini/gemini-cli#16090",
+      "google-gemini/gemini-cli#16213",
+      "google-gemini/gemini-cli#16323",
+      "google-gemini/gemini-cli#16397",
+      "google-gemini/gemini-cli#16430",
+      "google-gemini/gemini-cli#17005",
+      "google-gemini/gemini-cli#17118",
+      "google-gemini/gemini-cli#17137",
+      "google-gemini/gemini-cli#17164",
+      "google-gemini/gemini-cli#17420",
+      "google-gemini/gemini-cli#17733",
+      "google-gemini/gemini-cli#17796",
+      "google-gemini/gemini-cli#18371",
+      "google-gemini/gemini-cli#18467",
+      "google-gemini/gemini-cli#18482",
+      "google-gemini/gemini-cli#18621",
+      "google-gemini/gemini-cli#18700",
+      "google-gemini/gemini-cli#18917",
+      "google-gemini/gemini-cli#18922",
+      "google-gemini/gemini-cli#19233",
+      "google-gemini/gemini-cli#19660",
+      "google-gemini/gemini-cli#19858",
+      "google-gemini/gemini-cli#20022",
+      "google-gemini/gemini-cli#20560",
+      "google-gemini/gemini-cli#21158",
+      "google-gemini/gemini-cli#21357",
+      "google-gemini/gemini-cli#21667",
+      "google-gemini/gemini-cli#21765",
+      "google-gemini/gemini-cli#21847",
+      "google-gemini/gemini-cli#21868",
+      "google-gemini/gemini-cli#22198",
+      "google-gemini/gemini-cli#22266",
+      "google-gemini/gemini-cli#22307",
+      "google-gemini/gemini-cli#22342",
+      "google-gemini/gemini-cli#22374",
+      "google-gemini/gemini-cli#22933",
+      "google-gemini/gemini-cli#22960",
+      "google-gemini/gemini-cli#22995",
+      "google-gemini/gemini-cli#23230",
+      "google-gemini/gemini-cli#23575",
+      "google-gemini/gemini-cli#23696",
+      "microsoft/semantic-kernel#5449",
+      "microsoft/semantic-kernel#5485",
+      "microsoft/semantic-kernel#5513",
+      "microsoft/semantic-kernel#6036",
+      "microsoft/semantic-kernel#6040",
+      "microsoft/semantic-kernel#6922",
+      "microsoft/semantic-kernel#7075",
+      "microsoft/semantic-kernel#7183",
+      "microsoft/semantic-kernel#7321",
+      "microsoft/semantic-kernel#7414",
+      "microsoft/semantic-kernel#8677",
+      "microsoft/semantic-kernel#9233",
+      "microsoft/semantic-kernel#9245",
+      "microsoft/semantic-kernel#9340",
+      "microsoft/semantic-kernel#9352",
+      "microsoft/semantic-kernel#9364",
+      "microsoft/semantic-kernel#9579",
+      "microsoft/semantic-kernel#9638",
+      "microsoft/semantic-kernel#9672",
+      "microsoft/semantic-kernel#9673",
+      "microsoft/semantic-kernel#9723",
+      "microsoft/semantic-kernel#10141",
+      "microsoft/semantic-kernel#10162",
+      "microsoft/semantic-kernel#10317",
+      "microsoft/semantic-kernel#10375",
+      "microsoft/semantic-kernel#11393",
+      "microsoft/semantic-kernel#11588",
+      "microsoft/semantic-kernel#11847",
+      "microsoft/semantic-kernel#11998",
+      "microsoft/semantic-kernel#11999",
+      "microsoft/semantic-kernel#12007",
+      "microsoft/semantic-kernel#12296",
+      "microsoft/semantic-kernel#12411",
+      "microsoft/semantic-kernel#12422",
+      "microsoft/semantic-kernel#12435",
+      "microsoft/semantic-kernel#12449",
+      "microsoft/semantic-kernel#12746",
+      "microsoft/semantic-kernel#12770",
+      "microsoft/semantic-kernel#12775",
+      "microsoft/semantic-kernel#12802",
+      "microsoft/semantic-kernel#12848",
+      "microsoft/semantic-kernel#13053",
+      "microsoft/semantic-kernel#13149"
+    ],
+    "children": {
+      "Unhandled Errors": {
+        "count": 45,
+        "issues": [
+          "microsoft/autogen#984",
+          "microsoft/autogen#1440",
+          "microsoft/autogen#2643",
+          "microsoft/autogen#3247",
+          "microsoft/autogen#3408",
+          "microsoft/agent-framework#1024",
+          "microsoft/agent-framework#1176",
+          "microsoft/agent-framework#1318",
+          "microsoft/agent-framework#1563",
+          "microsoft/agent-framework#1576",
+          "microsoft/agent-framework#2545",
+          "microsoft/agent-framework#2891",
+          "microsoft/agent-framework#3502",
+          "microsoft/agent-framework#4304",
+          "microsoft/agent-framework#4305",
+          "langgenius/dify#4051",
+          "langgenius/dify#4686",
+          "langgenius/dify#5496",
+          "langgenius/dify#11656",
+          "langgenius/dify#11877",
+          "langgenius/dify#12168",
+          "langgenius/dify#12518",
+          "langgenius/dify#14607",
+          "langgenius/dify#15825",
+          "langgenius/dify#26264",
+          "google-gemini/gemini-cli#2390",
+          "google-gemini/gemini-cli#13142",
+          "google-gemini/gemini-cli#13567",
+          "google-gemini/gemini-cli#14436",
+          "google-gemini/gemini-cli#18621",
+          "microsoft/semantic-kernel#5485",
+          "microsoft/semantic-kernel#5513",
+          "microsoft/semantic-kernel#6040",
+          "microsoft/semantic-kernel#7414",
+          "microsoft/semantic-kernel#9245",
+          "microsoft/semantic-kernel#9340",
+          "microsoft/semantic-kernel#9638",
+          "microsoft/semantic-kernel#9723",
+          "microsoft/semantic-kernel#10317",
+          "microsoft/semantic-kernel#10375",
+          "microsoft/semantic-kernel#12296",
+          "microsoft/semantic-kernel#12422",
+          "microsoft/semantic-kernel#12435",
+          "microsoft/semantic-kernel#12746",
+          "microsoft/semantic-kernel#12802"
+        ],
+        "children": {}
+      },
+      "Tool Call Errors": {
+        "count": 16,
+        "issues": [
+          "microsoft/autogen#1238",
+          "microsoft/autogen#1553",
+          "microsoft/autogen#5736",
+          "microsoft/agent-framework#3286",
+          "microsoft/agent-framework#3855",
+          "langgenius/dify#17080",
+          "langgenius/dify#19887",
+          "langgenius/dify#30729",
+          "google-gemini/gemini-cli#2237",
+          "google-gemini/gemini-cli#4594",
+          "google-gemini/gemini-cli#5176",
+          "google-gemini/gemini-cli#7767",
+          "google-gemini/gemini-cli#8537",
+          "google-gemini/gemini-cli#10994",
+          "google-gemini/gemini-cli#21765",
+          "microsoft/semantic-kernel#10141"
+        ],
+        "children": {}
+      },
+      "Incorrect Output": {
+        "count": 47,
+        "issues": [
+          "microsoft/agent-framework#1241",
+          "microsoft/agent-framework#1564",
+          "microsoft/agent-framework#1725",
+          "microsoft/agent-framework#2386",
+          "microsoft/agent-framework#2562",
+          "microsoft/agent-framework#2570",
+          "microsoft/agent-framework#2655",
+          "microsoft/agent-framework#2716",
+          "microsoft/agent-framework#3507",
+          "microsoft/agent-framework#4299",
+          "langgenius/dify#5237",
+          "langgenius/dify#5343",
+          "langgenius/dify#6948",
+          "langgenius/dify#17731",
+          "langgenius/dify#17917",
+          "google-gemini/gemini-cli#2869",
+          "google-gemini/gemini-cli#3988",
+          "google-gemini/gemini-cli#5030",
+          "google-gemini/gemini-cli#5383",
+          "google-gemini/gemini-cli#11399",
+          "google-gemini/gemini-cli#13475",
+          "google-gemini/gemini-cli#15468",
+          "google-gemini/gemini-cli#16090",
+          "google-gemini/gemini-cli#16397",
+          "google-gemini/gemini-cli#16430",
+          "google-gemini/gemini-cli#17118",
+          "google-gemini/gemini-cli#17137",
+          "google-gemini/gemini-cli#17164",
+          "google-gemini/gemini-cli#18371",
+          "google-gemini/gemini-cli#18482",
+          "google-gemini/gemini-cli#18700",
+          "google-gemini/gemini-cli#18922",
+          "google-gemini/gemini-cli#19858",
+          "google-gemini/gemini-cli#20022",
+          "google-gemini/gemini-cli#20560",
+          "google-gemini/gemini-cli#21158",
+          "google-gemini/gemini-cli#21357",
+          "google-gemini/gemini-cli#21868",
+          "google-gemini/gemini-cli#22995",
+          "microsoft/semantic-kernel#7075",
+          "microsoft/semantic-kernel#7321",
+          "microsoft/semantic-kernel#10162",
+          "microsoft/semantic-kernel#11588",
+          "microsoft/semantic-kernel#11998",
+          "microsoft/semantic-kernel#11999",
+          "microsoft/semantic-kernel#12007",
+          "microsoft/semantic-kernel#12775"
+        ],
+        "children": {}
+      },
+      "Output Completeness": {
+        "count": 8,
+        "issues": [
+          "microsoft/agent-framework#1876",
+          "microsoft/agent-framework#3766",
+          "google-gemini/gemini-cli#5294",
+          "google-gemini/gemini-cli#22266",
+          "google-gemini/gemini-cli#22374",
+          "microsoft/semantic-kernel#7183",
+          "microsoft/semantic-kernel#9233",
+          "microsoft/semantic-kernel#12848"
+        ],
+        "children": {}
+      },
+      "Silent Failures": {
+        "count": 51,
+        "issues": [
+          "microsoft/agent-framework#1232",
+          "microsoft/agent-framework#1331",
+          "microsoft/agent-framework#1336",
+          "microsoft/agent-framework#1453",
+          "microsoft/agent-framework#2213",
+          "microsoft/agent-framework#2261",
+          "microsoft/agent-framework#2718",
+          "microsoft/agent-framework#3460",
+          "microsoft/agent-framework#3950",
+          "microsoft/agent-framework#4095",
+          "microsoft/agent-framework#4278",
+          "microsoft/agent-framework#4303",
+          "microsoft/agent-framework#4499",
+          "microsoft/agent-framework#5173",
+          "langgenius/dify#4473",
+          "langgenius/dify#6191",
+          "langgenius/dify#12645",
+          "langgenius/dify#12762",
+          "langgenius/dify#14494",
+          "langgenius/dify#15442",
+          "langgenius/dify#18375",
+          "langgenius/dify#19188",
+          "langgenius/dify#21093",
+          "langgenius/dify#27468",
+          "google-gemini/gemini-cli#5011",
+          "google-gemini/gemini-cli#5961",
+          "google-gemini/gemini-cli#8283",
+          "google-gemini/gemini-cli#15528",
+          "google-gemini/gemini-cli#16323",
+          "google-gemini/gemini-cli#17005",
+          "google-gemini/gemini-cli#17420",
+          "google-gemini/gemini-cli#17733",
+          "google-gemini/gemini-cli#18467",
+          "google-gemini/gemini-cli#18917",
+          "google-gemini/gemini-cli#21667",
+          "google-gemini/gemini-cli#21847",
+          "google-gemini/gemini-cli#22307",
+          "google-gemini/gemini-cli#22933",
+          "google-gemini/gemini-cli#22960",
+          "google-gemini/gemini-cli#23230",
+          "google-gemini/gemini-cli#23696",
+          "microsoft/semantic-kernel#6036",
+          "microsoft/semantic-kernel#6922",
+          "microsoft/semantic-kernel#8677",
+          "microsoft/semantic-kernel#9352",
+          "microsoft/semantic-kernel#9673",
+          "microsoft/semantic-kernel#11393",
+          "microsoft/semantic-kernel#11847",
+          "microsoft/semantic-kernel#12411",
+          "microsoft/semantic-kernel#12770",
+          "microsoft/semantic-kernel#13053"
+        ],
+        "children": {}
+      },
+      "Context Loss": {
+        "count": 2,
+        "issues": [
+          "microsoft/agent-framework#465",
+          "google-gemini/gemini-cli#17796"
+        ],
+        "children": {}
+      },
+      "Wrong Agent": {
+        "count": 2,
+        "issues": [
+          "microsoft/autogen#663",
+          "microsoft/autogen#802"
+        ],
+        "children": {}
+      },
+      "Premature Termination": {
+        "count": 1,
+        "issues": [
+          "google-gemini/gemini-cli#13113"
+        ],
+        "children": {}
+      },
+      "State Corruption": {
+        "count": 6,
+        "issues": [
+          "microsoft/agent-framework#1295",
+          "microsoft/agent-framework#1760",
+          "langgenius/dify#9033",
+          "google-gemini/gemini-cli#7799",
+          "google-gemini/gemini-cli#19660",
+          "google-gemini/gemini-cli#22198"
+        ],
+        "children": {}
+      },
+      "Execution Loops": {
+        "count": 10,
+        "issues": [
+          "microsoft/agent-framework#3849",
+          "google-gemini/gemini-cli#13058",
+          "google-gemini/gemini-cli#14477",
+          "google-gemini/gemini-cli#16213",
+          "google-gemini/gemini-cli#19233",
+          "google-gemini/gemini-cli#22342",
+          "google-gemini/gemini-cli#23575",
+          "microsoft/semantic-kernel#9364",
+          "microsoft/semantic-kernel#9579",
+          "microsoft/semantic-kernel#9672"
+        ],
+        "children": {}
+      },
+      "System Unresponsiveness": {
+        "count": 4,
+        "issues": [
+          "microsoft/agent-framework#1222",
+          "microsoft/semantic-kernel#5449",
+          "microsoft/semantic-kernel#12449",
+          "microsoft/semantic-kernel#13149"
+        ],
+        "children": {}
+      }
+    }
+  },
+  "Lifecycle Stages": {
+    "count": 192,
+    "issues": [
+      "microsoft/autogen#663",
+      "microsoft/autogen#802",
+      "microsoft/autogen#984",
+      "microsoft/autogen#1238",
+      "microsoft/autogen#1440",
+      "microsoft/autogen#1553",
+      "microsoft/autogen#2643",
+      "microsoft/autogen#3247",
+      "microsoft/autogen#3408",
+      "microsoft/autogen#5736",
+      "microsoft/agent-framework#465",
+      "microsoft/agent-framework#1024",
+      "microsoft/agent-framework#1176",
+      "microsoft/agent-framework#1222",
+      "microsoft/agent-framework#1232",
+      "microsoft/agent-framework#1241",
+      "microsoft/agent-framework#1295",
+      "microsoft/agent-framework#1318",
+      "microsoft/agent-framework#1331",
+      "microsoft/agent-framework#1336",
+      "microsoft/agent-framework#1453",
+      "microsoft/agent-framework#1563",
+      "microsoft/agent-framework#1564",
+      "microsoft/agent-framework#1576",
+      "microsoft/agent-framework#1725",
+      "microsoft/agent-framework#1760",
+      "microsoft/agent-framework#1876",
+      "microsoft/agent-framework#2213",
+      "microsoft/agent-framework#2261",
+      "microsoft/agent-framework#2386",
+      "microsoft/agent-framework#2545",
+      "microsoft/agent-framework#2562",
+      "microsoft/agent-framework#2570",
+      "microsoft/agent-framework#2655",
+      "microsoft/agent-framework#2716",
+      "microsoft/agent-framework#2718",
+      "microsoft/agent-framework#2891",
+      "microsoft/agent-framework#3286",
+      "microsoft/agent-framework#3460",
+      "microsoft/agent-framework#3502",
+      "microsoft/agent-framework#3507",
+      "microsoft/agent-framework#3766",
+      "microsoft/agent-framework#3849",
+      "microsoft/agent-framework#3855",
+      "microsoft/agent-framework#3950",
+      "microsoft/agent-framework#4095",
+      "microsoft/agent-framework#4278",
+      "microsoft/agent-framework#4299",
+      "microsoft/agent-framework#4303",
+      "microsoft/agent-framework#4304",
+      "microsoft/agent-framework#4305",
+      "microsoft/agent-framework#4499",
+      "microsoft/agent-framework#5173",
+      "langgenius/dify#4051",
+      "langgenius/dify#4473",
+      "langgenius/dify#4686",
+      "langgenius/dify#5237",
+      "langgenius/dify#5343",
+      "langgenius/dify#5496",
+      "langgenius/dify#6191",
+      "langgenius/dify#6948",
+      "langgenius/dify#9033",
+      "langgenius/dify#11656",
+      "langgenius/dify#11877",
+      "langgenius/dify#12168",
+      "langgenius/dify#12518",
+      "langgenius/dify#12645",
+      "langgenius/dify#12762",
+      "langgenius/dify#14494",
+      "langgenius/dify#14607",
+      "langgenius/dify#15442",
+      "langgenius/dify#15825",
+      "langgenius/dify#17080",
+      "langgenius/dify#17731",
+      "langgenius/dify#17917",
+      "langgenius/dify#18375",
+      "langgenius/dify#19188",
+      "langgenius/dify#19887",
+      "langgenius/dify#21093",
+      "langgenius/dify#26264",
+      "langgenius/dify#27468",
+      "langgenius/dify#30729",
+      "google-gemini/gemini-cli#2237",
+      "google-gemini/gemini-cli#2390",
+      "google-gemini/gemini-cli#2869",
+      "google-gemini/gemini-cli#3988",
+      "google-gemini/gemini-cli#4594",
+      "google-gemini/gemini-cli#5011",
+      "google-gemini/gemini-cli#5030",
+      "google-gemini/gemini-cli#5176",
+      "google-gemini/gemini-cli#5294",
+      "google-gemini/gemini-cli#5383",
+      "google-gemini/gemini-cli#5961",
+      "google-gemini/gemini-cli#7767",
+      "google-gemini/gemini-cli#7799",
+      "google-gemini/gemini-cli#8283",
+      "google-gemini/gemini-cli#8537",
+      "google-gemini/gemini-cli#10994",
+      "google-gemini/gemini-cli#11399",
+      "google-gemini/gemini-cli#13058",
+      "google-gemini/gemini-cli#13113",
+      "google-gemini/gemini-cli#13142",
+      "google-gemini/gemini-cli#13475",
+      "google-gemini/gemini-cli#13567",
+      "google-gemini/gemini-cli#14436",
+      "google-gemini/gemini-cli#14477",
+      "google-gemini/gemini-cli#15468",
+      "google-gemini/gemini-cli#15528",
+      "google-gemini/gemini-cli#16090",
+      "google-gemini/gemini-cli#16213",
+      "google-gemini/gemini-cli#16323",
+      "google-gemini/gemini-cli#16397",
+      "google-gemini/gemini-cli#16430",
+      "google-gemini/gemini-cli#17005",
+      "google-gemini/gemini-cli#17118",
+      "google-gemini/gemini-cli#17137",
+      "google-gemini/gemini-cli#17164",
+      "google-gemini/gemini-cli#17420",
+      "google-gemini/gemini-cli#17733",
+      "google-gemini/gemini-cli#17796",
+      "google-gemini/gemini-cli#18371",
+      "google-gemini/gemini-cli#18467",
+      "google-gemini/gemini-cli#18482",
+      "google-gemini/gemini-cli#18621",
+      "google-gemini/gemini-cli#18700",
+      "google-gemini/gemini-cli#18917",
+      "google-gemini/gemini-cli#18922",
+      "google-gemini/gemini-cli#19233",
+      "google-gemini/gemini-cli#19660",
+      "google-gemini/gemini-cli#19858",
+      "google-gemini/gemini-cli#20022",
+      "google-gemini/gemini-cli#20560",
+      "google-gemini/gemini-cli#21158",
+      "google-gemini/gemini-cli#21357",
+      "google-gemini/gemini-cli#21667",
+      "google-gemini/gemini-cli#21765",
+      "google-gemini/gemini-cli#21847",
+      "google-gemini/gemini-cli#21868",
+      "google-gemini/gemini-cli#22198",
+      "google-gemini/gemini-cli#22266",
+      "google-gemini/gemini-cli#22307",
+      "google-gemini/gemini-cli#22342",
+      "google-gemini/gemini-cli#22374",
+      "google-gemini/gemini-cli#22933",
+      "google-gemini/gemini-cli#22960",
+      "google-gemini/gemini-cli#22995",
+      "google-gemini/gemini-cli#23230",
+      "google-gemini/gemini-cli#23575",
+      "google-gemini/gemini-cli#23696",
+      "microsoft/semantic-kernel#5449",
+      "microsoft/semantic-kernel#5485",
+      "microsoft/semantic-kernel#5513",
+      "microsoft/semantic-kernel#6036",
+      "microsoft/semantic-kernel#6040",
+      "microsoft/semantic-kernel#6922",
+      "microsoft/semantic-kernel#7075",
+      "microsoft/semantic-kernel#7183",
+      "microsoft/semantic-kernel#7321",
+      "microsoft/semantic-kernel#7414",
+      "microsoft/semantic-kernel#8677",
+      "microsoft/semantic-kernel#9233",
+      "microsoft/semantic-kernel#9245",
+      "microsoft/semantic-kernel#9340",
+      "microsoft/semantic-kernel#9352",
+      "microsoft/semantic-kernel#9364",
+      "microsoft/semantic-kernel#9579",
+      "microsoft/semantic-kernel#9638",
+      "microsoft/semantic-kernel#9672",
+      "microsoft/semantic-kernel#9673",
+      "microsoft/semantic-kernel#9723",
+      "microsoft/semantic-kernel#10141",
+      "microsoft/semantic-kernel#10162",
+      "microsoft/semantic-kernel#10317",
+      "microsoft/semantic-kernel#10375",
+      "microsoft/semantic-kernel#11393",
+      "microsoft/semantic-kernel#11588",
+      "microsoft/semantic-kernel#11847",
+      "microsoft/semantic-kernel#11998",
+      "microsoft/semantic-kernel#11999",
+      "microsoft/semantic-kernel#12007",
+      "microsoft/semantic-kernel#12296",
+      "microsoft/semantic-kernel#12411",
+      "microsoft/semantic-kernel#12422",
+      "microsoft/semantic-kernel#12435",
+      "microsoft/semantic-kernel#12449",
+      "microsoft/semantic-kernel#12746",
+      "microsoft/semantic-kernel#12770",
+      "microsoft/semantic-kernel#12775",
+      "microsoft/semantic-kernel#12802",
+      "microsoft/semantic-kernel#12848",
+      "microsoft/semantic-kernel#13053",
+      "microsoft/semantic-kernel#13149"
+    ],
+    "children": {
+      "Initialization": {
+        "count": 38,
+        "issues": [
+          "microsoft/autogen#3408",
+          "microsoft/agent-framework#465",
+          "microsoft/agent-framework#1024",
+          "microsoft/agent-framework#1318",
+          "microsoft/agent-framework#1453",
+          "microsoft/agent-framework#1725",
+          "microsoft/agent-framework#1876",
+          "microsoft/agent-framework#2386",
+          "microsoft/agent-framework#2570",
+          "microsoft/agent-framework#4278",
+          "microsoft/agent-framework#4299",
+          "microsoft/agent-framework#4303",
+          "langgenius/dify#12518",
+          "langgenius/dify#15825",
+          "langgenius/dify#17917",
+          "langgenius/dify#19887",
+          "google-gemini/gemini-cli#3988",
+          "google-gemini/gemini-cli#5383",
+          "google-gemini/gemini-cli#8283",
+          "google-gemini/gemini-cli#11399",
+          "google-gemini/gemini-cli#15528",
+          "google-gemini/gemini-cli#16323",
+          "google-gemini/gemini-cli#16397",
+          "google-gemini/gemini-cli#16430",
+          "google-gemini/gemini-cli#17005",
+          "google-gemini/gemini-cli#17137",
+          "google-gemini/gemini-cli#17420",
+          "google-gemini/gemini-cli#17733",
+          "google-gemini/gemini-cli#21158",
+          "google-gemini/gemini-cli#22198",
+          "google-gemini/gemini-cli#22374",
+          "google-gemini/gemini-cli#22995",
+          "microsoft/semantic-kernel#5513",
+          "microsoft/semantic-kernel#9340",
+          "microsoft/semantic-kernel#10162",
+          "microsoft/semantic-kernel#11588",
+          "microsoft/semantic-kernel#12770",
+          "microsoft/semantic-kernel#12802"
+        ],
+        "children": {
+          "Config or Params": {
+            "count": 18,
+            "issues": [
+              "microsoft/agent-framework#1024",
+              "microsoft/agent-framework#1318",
+              "microsoft/agent-framework#1725",
+              "microsoft/agent-framework#2386",
+              "microsoft/agent-framework#2570",
+              "microsoft/agent-framework#4278",
+              "microsoft/agent-framework#4299",
+              "langgenius/dify#15825",
+              "langgenius/dify#17917",
+              "google-gemini/gemini-cli#3988",
+              "google-gemini/gemini-cli#11399",
+              "google-gemini/gemini-cli#21158",
+              "google-gemini/gemini-cli#22198",
+              "google-gemini/gemini-cli#22995",
+              "microsoft/semantic-kernel#5513",
+              "microsoft/semantic-kernel#9340",
+              "microsoft/semantic-kernel#10162",
+              "microsoft/semantic-kernel#12770"
+            ]
+          },
+          "Resource Loading": {
+            "count": 16,
+            "issues": [
+              "microsoft/agent-framework#1453",
+              "microsoft/agent-framework#1876",
+              "microsoft/agent-framework#4303",
+              "langgenius/dify#12518",
+              "langgenius/dify#19887",
+              "google-gemini/gemini-cli#5383",
+              "google-gemini/gemini-cli#8283",
+              "google-gemini/gemini-cli#15528",
+              "google-gemini/gemini-cli#16323",
+              "google-gemini/gemini-cli#16397",
+              "google-gemini/gemini-cli#17005",
+              "google-gemini/gemini-cli#17137",
+              "google-gemini/gemini-cli#17420",
+              "google-gemini/gemini-cli#17733",
+              "google-gemini/gemini-cli#22374",
+              "microsoft/semantic-kernel#11588"
+            ]
+          },
+          "State Restoration": {
+            "count": 4,
+            "issues": [
+              "microsoft/autogen#3408",
+              "microsoft/agent-framework#465",
+              "google-gemini/gemini-cli#16430",
+              "microsoft/semantic-kernel#12802"
+            ]
+          }
+        }
+      },
+      "Planning": {
+        "count": 8,
+        "issues": [
+          "microsoft/autogen#663",
+          "langgenius/dify#11877",
+          "google-gemini/gemini-cli#7799",
+          "google-gemini/gemini-cli#13475",
+          "google-gemini/gemini-cli#17118",
+          "google-gemini/gemini-cli#21357",
+          "google-gemini/gemini-cli#21868",
+          "microsoft/semantic-kernel#6040"
+        ],
+        "children": {
+          "Goal Interpretation": {
+            "count": 1,
+            "issues": [
+              "google-gemini/gemini-cli#21357"
+            ]
+          },
+          "Input Validation": {
+            "count": 2,
+            "issues": [
+              "langgenius/dify#11877",
+              "google-gemini/gemini-cli#7799"
+            ]
+          },
+          "Model Selection": {
+            "count": 1,
+            "issues": [
+              "google-gemini/gemini-cli#17118"
+            ]
+          },
+          "Agent Routing": {
+            "count": 4,
+            "issues": [
+              "microsoft/autogen#663",
+              "google-gemini/gemini-cli#13475",
+              "google-gemini/gemini-cli#21868",
+              "microsoft/semantic-kernel#6040"
+            ]
+          }
+        }
+      },
+      "Tool Invocation": {
+        "count": 65,
+        "issues": [
+          "microsoft/autogen#1238",
+          "microsoft/autogen#1440",
+          "microsoft/autogen#1553",
+          "microsoft/autogen#3247",
+          "microsoft/autogen#5736",
+          "microsoft/agent-framework#1176",
+          "microsoft/agent-framework#1564",
+          "microsoft/agent-framework#2891",
+          "microsoft/agent-framework#3286",
+          "microsoft/agent-framework#3502",
+          "microsoft/agent-framework#3507",
+          "microsoft/agent-framework#3855",
+          "microsoft/agent-framework#4304",
+          "microsoft/agent-framework#4305",
+          "langgenius/dify#4686",
+          "langgenius/dify#5343",
+          "langgenius/dify#5496",
+          "langgenius/dify#6948",
+          "langgenius/dify#9033",
+          "langgenius/dify#11656",
+          "langgenius/dify#12168",
+          "langgenius/dify#12645",
+          "langgenius/dify#12762",
+          "langgenius/dify#14494",
+          "langgenius/dify#14607",
+          "langgenius/dify#15442",
+          "langgenius/dify#17080",
+          "langgenius/dify#17731",
+          "langgenius/dify#18375",
+          "langgenius/dify#21093",
+          "langgenius/dify#30729",
+          "google-gemini/gemini-cli#2237",
+          "google-gemini/gemini-cli#2390",
+          "google-gemini/gemini-cli#4594",
+          "google-gemini/gemini-cli#5011",
+          "google-gemini/gemini-cli#5176",
+          "google-gemini/gemini-cli#5961",
+          "google-gemini/gemini-cli#7767",
+          "google-gemini/gemini-cli#8537",
+          "google-gemini/gemini-cli#10994",
+          "google-gemini/gemini-cli#13142",
+          "google-gemini/gemini-cli#14436",
+          "google-gemini/gemini-cli#16090",
+          "google-gemini/gemini-cli#17164",
+          "google-gemini/gemini-cli#18371",
+          "google-gemini/gemini-cli#18467",
+          "google-gemini/gemini-cli#18621",
+          "google-gemini/gemini-cli#18917",
+          "google-gemini/gemini-cli#19233",
+          "google-gemini/gemini-cli#19858",
+          "google-gemini/gemini-cli#21847",
+          "google-gemini/gemini-cli#22307",
+          "google-gemini/gemini-cli#22933",
+          "google-gemini/gemini-cli#23696",
+          "microsoft/semantic-kernel#5485",
+          "microsoft/semantic-kernel#6922",
+          "microsoft/semantic-kernel#9245",
+          "microsoft/semantic-kernel#9673",
+          "microsoft/semantic-kernel#10375",
+          "microsoft/semantic-kernel#12296",
+          "microsoft/semantic-kernel#12422",
+          "microsoft/semantic-kernel#12746",
+          "microsoft/semantic-kernel#12775",
+          "microsoft/semantic-kernel#12848",
+          "microsoft/semantic-kernel#13053"
+        ],
+        "children": {
+          "Tool Discovery": {
+            "count": 7,
+            "issues": [
+              "microsoft/agent-framework#1176",
+              "microsoft/agent-framework#3855",
+              "langgenius/dify#12762",
+              "google-gemini/gemini-cli#4594",
+              "google-gemini/gemini-cli#7767",
+              "google-gemini/gemini-cli#13142",
+              "microsoft/semantic-kernel#12775"
+            ]
+          },
+          "Argument Construction": {
+            "count": 35,
+            "issues": [
+              "microsoft/autogen#1440",
+              "microsoft/autogen#3247",
+              "microsoft/autogen#5736",
+              "microsoft/agent-framework#2891",
+              "microsoft/agent-framework#3286",
+              "microsoft/agent-framework#3502",
+              "microsoft/agent-framework#3507",
+              "microsoft/agent-framework#4304",
+              "langgenius/dify#4686",
+              "langgenius/dify#5343",
+              "langgenius/dify#6948",
+              "langgenius/dify#9033",
+              "langgenius/dify#11656",
+              "langgenius/dify#12168",
+              "langgenius/dify#14494",
+              "langgenius/dify#14607",
+              "langgenius/dify#15442",
+              "langgenius/dify#17080",
+              "langgenius/dify#21093",
+              "langgenius/dify#30729",
+              "google-gemini/gemini-cli#2237",
+              "google-gemini/gemini-cli#5176",
+              "google-gemini/gemini-cli#8537",
+              "google-gemini/gemini-cli#10994",
+              "google-gemini/gemini-cli#17164",
+              "google-gemini/gemini-cli#18467",
+              "google-gemini/gemini-cli#18917",
+              "google-gemini/gemini-cli#19233",
+              "google-gemini/gemini-cli#19858",
+              "google-gemini/gemini-cli#22307",
+              "google-gemini/gemini-cli#22933",
+              "microsoft/semantic-kernel#5485",
+              "microsoft/semantic-kernel#10375",
+              "microsoft/semantic-kernel#12848",
+              "microsoft/semantic-kernel#13053"
+            ]
+          },
+          "Authorization": {
+            "count": 2,
+            "issues": [
+              "google-gemini/gemini-cli#5011",
+              "google-gemini/gemini-cli#23696"
+            ]
+          },
+          "Result Parsing": {
+            "count": 21,
+            "issues": [
+              "microsoft/autogen#1238",
+              "microsoft/autogen#1553",
+              "microsoft/agent-framework#1564",
+              "microsoft/agent-framework#4305",
+              "langgenius/dify#5496",
+              "langgenius/dify#12645",
+              "langgenius/dify#17731",
+              "langgenius/dify#18375",
+              "google-gemini/gemini-cli#2390",
+              "google-gemini/gemini-cli#5961",
+              "google-gemini/gemini-cli#14436",
+              "google-gemini/gemini-cli#16090",
+              "google-gemini/gemini-cli#18371",
+              "google-gemini/gemini-cli#18621",
+              "google-gemini/gemini-cli#21847",
+              "microsoft/semantic-kernel#6922",
+              "microsoft/semantic-kernel#9245",
+              "microsoft/semantic-kernel#9673",
+              "microsoft/semantic-kernel#12296",
+              "microsoft/semantic-kernel#12422",
+              "microsoft/semantic-kernel#12746"
+            ]
+          }
+        }
+      },
+      "Execution": {
+        "count": 60,
+        "issues": [
+          "microsoft/autogen#984",
+          "microsoft/agent-framework#1222",
+          "microsoft/agent-framework#1295",
+          "microsoft/agent-framework#1331",
+          "microsoft/agent-framework#1336",
+          "microsoft/agent-framework#1563",
+          "microsoft/agent-framework#1576",
+          "microsoft/agent-framework#1760",
+          "microsoft/agent-framework#2213",
+          "microsoft/agent-framework#2261",
+          "microsoft/agent-framework#2545",
+          "microsoft/agent-framework#2562",
+          "microsoft/agent-framework#2655",
+          "microsoft/agent-framework#2716",
+          "microsoft/agent-framework#2718",
+          "microsoft/agent-framework#3460",
+          "microsoft/agent-framework#3849",
+          "microsoft/agent-framework#3950",
+          "microsoft/agent-framework#4095",
+          "langgenius/dify#4051",
+          "langgenius/dify#4473",
+          "langgenius/dify#5237",
+          "langgenius/dify#6191",
+          "langgenius/dify#19188",
+          "langgenius/dify#26264",
+          "google-gemini/gemini-cli#2869",
+          "google-gemini/gemini-cli#5030",
+          "google-gemini/gemini-cli#5294",
+          "google-gemini/gemini-cli#13113",
+          "google-gemini/gemini-cli#16213",
+          "google-gemini/gemini-cli#18482",
+          "google-gemini/gemini-cli#18700",
+          "google-gemini/gemini-cli#18922",
+          "google-gemini/gemini-cli#20022",
+          "google-gemini/gemini-cli#20560",
+          "google-gemini/gemini-cli#21667",
+          "google-gemini/gemini-cli#22960",
+          "google-gemini/gemini-cli#23230",
+          "google-gemini/gemini-cli#23575",
+          "microsoft/semantic-kernel#5449",
+          "microsoft/semantic-kernel#6036",
+          "microsoft/semantic-kernel#7075",
+          "microsoft/semantic-kernel#7321",
+          "microsoft/semantic-kernel#8677",
+          "microsoft/semantic-kernel#9233",
+          "microsoft/semantic-kernel#9352",
+          "microsoft/semantic-kernel#9364",
+          "microsoft/semantic-kernel#9638",
+          "microsoft/semantic-kernel#9672",
+          "microsoft/semantic-kernel#9723",
+          "microsoft/semantic-kernel#10141",
+          "microsoft/semantic-kernel#11393",
+          "microsoft/semantic-kernel#11847",
+          "microsoft/semantic-kernel#11998",
+          "microsoft/semantic-kernel#11999",
+          "microsoft/semantic-kernel#12007",
+          "microsoft/semantic-kernel#12411",
+          "microsoft/semantic-kernel#12435",
+          "microsoft/semantic-kernel#12449",
+          "microsoft/semantic-kernel#13149"
+        ],
+        "children": {
+          "Orchestration Error": {
+            "count": 26,
+            "issues": [
+              "microsoft/agent-framework#1222",
+              "microsoft/agent-framework#1576",
+              "microsoft/agent-framework#2261",
+              "microsoft/agent-framework#2545",
+              "microsoft/agent-framework#2655",
+              "microsoft/agent-framework#2716",
+              "langgenius/dify#5237",
+              "google-gemini/gemini-cli#2869",
+              "google-gemini/gemini-cli#5294",
+              "google-gemini/gemini-cli#13113",
+              "google-gemini/gemini-cli#16213",
+              "google-gemini/gemini-cli#18482",
+              "google-gemini/gemini-cli#20022",
+              "google-gemini/gemini-cli#22960",
+              "google-gemini/gemini-cli#23230",
+              "google-gemini/gemini-cli#23575",
+              "microsoft/semantic-kernel#5449",
+              "microsoft/semantic-kernel#7075",
+              "microsoft/semantic-kernel#7321",
+              "microsoft/semantic-kernel#9364",
+              "microsoft/semantic-kernel#9638",
+              "microsoft/semantic-kernel#9672",
+              "microsoft/semantic-kernel#10141",
+              "microsoft/semantic-kernel#11393",
+              "microsoft/semantic-kernel#11998",
+              "microsoft/semantic-kernel#13149"
+            ]
+          },
+          "Streaming Failure": {
+            "count": 18,
+            "issues": [
+              "microsoft/agent-framework#1295",
+              "microsoft/agent-framework#1336",
+              "microsoft/agent-framework#1563",
+              "microsoft/agent-framework#1760",
+              "microsoft/agent-framework#2213",
+              "microsoft/agent-framework#2718",
+              "microsoft/agent-framework#3849",
+              "microsoft/agent-framework#3950",
+              "google-gemini/gemini-cli#20560",
+              "microsoft/semantic-kernel#8677",
+              "microsoft/semantic-kernel#9233",
+              "microsoft/semantic-kernel#9352",
+              "microsoft/semantic-kernel#9723",
+              "microsoft/semantic-kernel#11847",
+              "microsoft/semantic-kernel#11999",
+              "microsoft/semantic-kernel#12007",
+              "microsoft/semantic-kernel#12411",
+              "microsoft/semantic-kernel#12449"
+            ]
+          },
+          "Output Integrity": {
+            "count": 9,
+            "issues": [
+              "microsoft/agent-framework#1331",
+              "microsoft/agent-framework#2562",
+              "microsoft/agent-framework#3460",
+              "microsoft/agent-framework#4095",
+              "langgenius/dify#6191",
+              "langgenius/dify#19188",
+              "google-gemini/gemini-cli#18700",
+              "microsoft/semantic-kernel#6036",
+              "microsoft/semantic-kernel#12435"
+            ]
+          },
+          "Response Postprocessing": {
+            "count": 7,
+            "issues": [
+              "microsoft/autogen#984",
+              "langgenius/dify#4051",
+              "langgenius/dify#4473",
+              "langgenius/dify#26264",
+              "google-gemini/gemini-cli#5030",
+              "google-gemini/gemini-cli#18922",
+              "google-gemini/gemini-cli#21667"
+            ]
+          }
+        }
+      },
+      "Multi-Agent Coordination": {
+        "count": 14,
+        "issues": [
+          "microsoft/autogen#2643",
+          "microsoft/agent-framework#1241",
+          "microsoft/agent-framework#3766",
+          "microsoft/agent-framework#4499",
+          "microsoft/agent-framework#5173",
+          "langgenius/dify#27468",
+          "google-gemini/gemini-cli#17796",
+          "google-gemini/gemini-cli#19660",
+          "google-gemini/gemini-cli#21765",
+          "google-gemini/gemini-cli#22266",
+          "google-gemini/gemini-cli#22342",
+          "microsoft/semantic-kernel#7183",
+          "microsoft/semantic-kernel#7414",
+          "microsoft/semantic-kernel#10317"
+        ],
+        "children": {
+          "Agent Graph Assembly": {
+            "count": 4,
+            "issues": [
+              "microsoft/autogen#2643",
+              "microsoft/agent-framework#5173",
+              "google-gemini/gemini-cli#19660",
+              "google-gemini/gemini-cli#21765"
+            ]
+          },
+          "Shared Context": {
+            "count": 5,
+            "issues": [
+              "microsoft/agent-framework#1241",
+              "microsoft/agent-framework#3766",
+              "langgenius/dify#27468",
+              "google-gemini/gemini-cli#17796",
+              "google-gemini/gemini-cli#22342"
+            ]
+          },
+          "Handoff Policy": {
+            "count": 5,
+            "issues": [
+              "microsoft/agent-framework#4499",
+              "google-gemini/gemini-cli#22266",
+              "microsoft/semantic-kernel#7183",
+              "microsoft/semantic-kernel#7414",
+              "microsoft/semantic-kernel#10317"
+            ]
+          }
+        }
+      },
+      "Output Validation": {
+        "count": 1,
+        "issues": [
+          "microsoft/agent-framework#1232"
+        ],
+        "children": {
+          "Data Fidelity": {
+            "count": 1,
+            "issues": [
+              "microsoft/agent-framework#1232"
+            ]
+          }
+        }
+      },
+      "Feedback & Recovery": {
+        "count": 4,
+        "issues": [
+          "google-gemini/gemini-cli#13058",
+          "google-gemini/gemini-cli#13567",
+          "google-gemini/gemini-cli#14477",
+          "microsoft/semantic-kernel#9579"
+        ],
+        "children": {
+          "Retry Failure": {
+            "count": 3,
+            "issues": [
+              "google-gemini/gemini-cli#13058",
+              "google-gemini/gemini-cli#14477",
+              "microsoft/semantic-kernel#9579"
+            ]
+          },
+          "Failure Recovery": {
+            "count": 1,
+            "issues": [
+              "google-gemini/gemini-cli#13567"
+            ]
+          }
+        }
+      },
+      "Termination": {
+        "count": 2,
+        "issues": [
+          "microsoft/autogen#802",
+          "google-gemini/gemini-cli#15468"
+        ],
+        "children": {
+          "Stop Condition": {
+            "count": 1,
+            "issues": [
+              "google-gemini/gemini-cli#15468"
+            ]
+          },
+          "Handoff on Exit": {
+            "count": 1,
+            "issues": [
+              "microsoft/autogen#802"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "Repositories": {
+    "count": 192,
+    "issues": [
+      "microsoft/autogen#663",
+      "microsoft/autogen#802",
+      "microsoft/autogen#984",
+      "microsoft/autogen#1238",
+      "microsoft/autogen#1440",
+      "microsoft/autogen#1553",
+      "microsoft/autogen#2643",
+      "microsoft/autogen#3247",
+      "microsoft/autogen#3408",
+      "microsoft/autogen#5736",
+      "microsoft/agent-framework#465",
+      "microsoft/agent-framework#1024",
+      "microsoft/agent-framework#1176",
+      "microsoft/agent-framework#1222",
+      "microsoft/agent-framework#1232",
+      "microsoft/agent-framework#1241",
+      "microsoft/agent-framework#1295",
+      "microsoft/agent-framework#1318",
+      "microsoft/agent-framework#1331",
+      "microsoft/agent-framework#1336",
+      "microsoft/agent-framework#1453",
+      "microsoft/agent-framework#1563",
+      "microsoft/agent-framework#1564",
+      "microsoft/agent-framework#1576",
+      "microsoft/agent-framework#1725",
+      "microsoft/agent-framework#1760",
+      "microsoft/agent-framework#1876",
+      "microsoft/agent-framework#2213",
+      "microsoft/agent-framework#2261",
+      "microsoft/agent-framework#2386",
+      "microsoft/agent-framework#2545",
+      "microsoft/agent-framework#2562",
+      "microsoft/agent-framework#2570",
+      "microsoft/agent-framework#2655",
+      "microsoft/agent-framework#2716",
+      "microsoft/agent-framework#2718",
+      "microsoft/agent-framework#2891",
+      "microsoft/agent-framework#3286",
+      "microsoft/agent-framework#3460",
+      "microsoft/agent-framework#3502",
+      "microsoft/agent-framework#3507",
+      "microsoft/agent-framework#3766",
+      "microsoft/agent-framework#3849",
+      "microsoft/agent-framework#3855",
+      "microsoft/agent-framework#3950",
+      "microsoft/agent-framework#4095",
+      "microsoft/agent-framework#4278",
+      "microsoft/agent-framework#4299",
+      "microsoft/agent-framework#4303",
+      "microsoft/agent-framework#4304",
+      "microsoft/agent-framework#4305",
+      "microsoft/agent-framework#4499",
+      "microsoft/agent-framework#5173",
+      "langgenius/dify#4051",
+      "langgenius/dify#4473",
+      "langgenius/dify#4686",
+      "langgenius/dify#5237",
+      "langgenius/dify#5343",
+      "langgenius/dify#5496",
+      "langgenius/dify#6191",
+      "langgenius/dify#6948",
+      "langgenius/dify#9033",
+      "langgenius/dify#11656",
+      "langgenius/dify#11877",
+      "langgenius/dify#12168",
+      "langgenius/dify#12518",
+      "langgenius/dify#12645",
+      "langgenius/dify#12762",
+      "langgenius/dify#14494",
+      "langgenius/dify#14607",
+      "langgenius/dify#15442",
+      "langgenius/dify#15825",
+      "langgenius/dify#17080",
+      "langgenius/dify#17731",
+      "langgenius/dify#17917",
+      "langgenius/dify#18375",
+      "langgenius/dify#19188",
+      "langgenius/dify#19887",
+      "langgenius/dify#21093",
+      "langgenius/dify#26264",
+      "langgenius/dify#27468",
+      "langgenius/dify#30729",
+      "google-gemini/gemini-cli#2237",
+      "google-gemini/gemini-cli#2390",
+      "google-gemini/gemini-cli#2869",
+      "google-gemini/gemini-cli#3988",
+      "google-gemini/gemini-cli#4594",
+      "google-gemini/gemini-cli#5011",
+      "google-gemini/gemini-cli#5030",
+      "google-gemini/gemini-cli#5176",
+      "google-gemini/gemini-cli#5294",
+      "google-gemini/gemini-cli#5383",
+      "google-gemini/gemini-cli#5961",
+      "google-gemini/gemini-cli#7767",
+      "google-gemini/gemini-cli#7799",
+      "google-gemini/gemini-cli#8283",
+      "google-gemini/gemini-cli#8537",
+      "google-gemini/gemini-cli#10994",
+      "google-gemini/gemini-cli#11399",
+      "google-gemini/gemini-cli#13058",
+      "google-gemini/gemini-cli#13113",
+      "google-gemini/gemini-cli#13142",
+      "google-gemini/gemini-cli#13475",
+      "google-gemini/gemini-cli#13567",
+      "google-gemini/gemini-cli#14436",
+      "google-gemini/gemini-cli#14477",
+      "google-gemini/gemini-cli#15468",
+      "google-gemini/gemini-cli#15528",
+      "google-gemini/gemini-cli#16090",
+      "google-gemini/gemini-cli#16213",
+      "google-gemini/gemini-cli#16323",
+      "google-gemini/gemini-cli#16397",
+      "google-gemini/gemini-cli#16430",
+      "google-gemini/gemini-cli#17005",
+      "google-gemini/gemini-cli#17118",
+      "google-gemini/gemini-cli#17137",
+      "google-gemini/gemini-cli#17164",
+      "google-gemini/gemini-cli#17420",
+      "google-gemini/gemini-cli#17733",
+      "google-gemini/gemini-cli#17796",
+      "google-gemini/gemini-cli#18371",
+      "google-gemini/gemini-cli#18467",
+      "google-gemini/gemini-cli#18482",
+      "google-gemini/gemini-cli#18621",
+      "google-gemini/gemini-cli#18700",
+      "google-gemini/gemini-cli#18917",
+      "google-gemini/gemini-cli#18922",
+      "google-gemini/gemini-cli#19233",
+      "google-gemini/gemini-cli#19660",
+      "google-gemini/gemini-cli#19858",
+      "google-gemini/gemini-cli#20022",
+      "google-gemini/gemini-cli#20560",
+      "google-gemini/gemini-cli#21158",
+      "google-gemini/gemini-cli#21357",
+      "google-gemini/gemini-cli#21667",
+      "google-gemini/gemini-cli#21765",
+      "google-gemini/gemini-cli#21847",
+      "google-gemini/gemini-cli#21868",
+      "google-gemini/gemini-cli#22198",
+      "google-gemini/gemini-cli#22266",
+      "google-gemini/gemini-cli#22307",
+      "google-gemini/gemini-cli#22342",
+      "google-gemini/gemini-cli#22374",
+      "google-gemini/gemini-cli#22933",
+      "google-gemini/gemini-cli#22960",
+      "google-gemini/gemini-cli#22995",
+      "google-gemini/gemini-cli#23230",
+      "google-gemini/gemini-cli#23575",
+      "google-gemini/gemini-cli#23696",
+      "microsoft/semantic-kernel#5449",
+      "microsoft/semantic-kernel#5485",
+      "microsoft/semantic-kernel#5513",
+      "microsoft/semantic-kernel#6036",
+      "microsoft/semantic-kernel#6040",
+      "microsoft/semantic-kernel#6922",
+      "microsoft/semantic-kernel#7075",
+      "microsoft/semantic-kernel#7183",
+      "microsoft/semantic-kernel#7321",
+      "microsoft/semantic-kernel#7414",
+      "microsoft/semantic-kernel#8677",
+      "microsoft/semantic-kernel#9233",
+      "microsoft/semantic-kernel#9245",
+      "microsoft/semantic-kernel#9340",
+      "microsoft/semantic-kernel#9352",
+      "microsoft/semantic-kernel#9364",
+      "microsoft/semantic-kernel#9579",
+      "microsoft/semantic-kernel#9638",
+      "microsoft/semantic-kernel#9672",
+      "microsoft/semantic-kernel#9673",
+      "microsoft/semantic-kernel#9723",
+      "microsoft/semantic-kernel#10141",
+      "microsoft/semantic-kernel#10162",
+      "microsoft/semantic-kernel#10317",
+      "microsoft/semantic-kernel#10375",
+      "microsoft/semantic-kernel#11393",
+      "microsoft/semantic-kernel#11588",
+      "microsoft/semantic-kernel#11847",
+      "microsoft/semantic-kernel#11998",
+      "microsoft/semantic-kernel#11999",
+      "microsoft/semantic-kernel#12007",
+      "microsoft/semantic-kernel#12296",
+      "microsoft/semantic-kernel#12411",
+      "microsoft/semantic-kernel#12422",
+      "microsoft/semantic-kernel#12435",
+      "microsoft/semantic-kernel#12449",
+      "microsoft/semantic-kernel#12746",
+      "microsoft/semantic-kernel#12770",
+      "microsoft/semantic-kernel#12775",
+      "microsoft/semantic-kernel#12802",
+      "microsoft/semantic-kernel#12848",
+      "microsoft/semantic-kernel#13053",
+      "microsoft/semantic-kernel#13149"
+    ],
+    "children": {
+      "google-gemini/gemini-cli": {
+        "count": 67,
+        "issues": [
+          "google-gemini/gemini-cli#2237",
+          "google-gemini/gemini-cli#2390",
+          "google-gemini/gemini-cli#2869",
+          "google-gemini/gemini-cli#3988",
+          "google-gemini/gemini-cli#4594",
+          "google-gemini/gemini-cli#5011",
+          "google-gemini/gemini-cli#5030",
+          "google-gemini/gemini-cli#5176",
+          "google-gemini/gemini-cli#5294",
+          "google-gemini/gemini-cli#5383",
+          "google-gemini/gemini-cli#5961",
+          "google-gemini/gemini-cli#7767",
+          "google-gemini/gemini-cli#7799",
+          "google-gemini/gemini-cli#8283",
+          "google-gemini/gemini-cli#8537",
+          "google-gemini/gemini-cli#10994",
+          "google-gemini/gemini-cli#11399",
+          "google-gemini/gemini-cli#13058",
+          "google-gemini/gemini-cli#13113",
+          "google-gemini/gemini-cli#13142",
+          "google-gemini/gemini-cli#13475",
+          "google-gemini/gemini-cli#13567",
+          "google-gemini/gemini-cli#14436",
+          "google-gemini/gemini-cli#14477",
+          "google-gemini/gemini-cli#15468",
+          "google-gemini/gemini-cli#15528",
+          "google-gemini/gemini-cli#16090",
+          "google-gemini/gemini-cli#16213",
+          "google-gemini/gemini-cli#16323",
+          "google-gemini/gemini-cli#16397",
+          "google-gemini/gemini-cli#16430",
+          "google-gemini/gemini-cli#17005",
+          "google-gemini/gemini-cli#17118",
+          "google-gemini/gemini-cli#17137",
+          "google-gemini/gemini-cli#17164",
+          "google-gemini/gemini-cli#17420",
+          "google-gemini/gemini-cli#17733",
+          "google-gemini/gemini-cli#17796",
+          "google-gemini/gemini-cli#18371",
+          "google-gemini/gemini-cli#18467",
+          "google-gemini/gemini-cli#18482",
+          "google-gemini/gemini-cli#18621",
+          "google-gemini/gemini-cli#18700",
+          "google-gemini/gemini-cli#18917",
+          "google-gemini/gemini-cli#18922",
+          "google-gemini/gemini-cli#19233",
+          "google-gemini/gemini-cli#19660",
+          "google-gemini/gemini-cli#19858",
+          "google-gemini/gemini-cli#20022",
+          "google-gemini/gemini-cli#20560",
+          "google-gemini/gemini-cli#21158",
+          "google-gemini/gemini-cli#21357",
+          "google-gemini/gemini-cli#21667",
+          "google-gemini/gemini-cli#21765",
+          "google-gemini/gemini-cli#21847",
+          "google-gemini/gemini-cli#21868",
+          "google-gemini/gemini-cli#22198",
+          "google-gemini/gemini-cli#22266",
+          "google-gemini/gemini-cli#22307",
+          "google-gemini/gemini-cli#22342",
+          "google-gemini/gemini-cli#22374",
+          "google-gemini/gemini-cli#22933",
+          "google-gemini/gemini-cli#22960",
+          "google-gemini/gemini-cli#22995",
+          "google-gemini/gemini-cli#23230",
+          "google-gemini/gemini-cli#23575",
+          "google-gemini/gemini-cli#23696"
+        ],
+        "Root Causes": {
+          "count": 67,
+          "issues": [
+            "google-gemini/gemini-cli#2237",
+            "google-gemini/gemini-cli#2390",
+            "google-gemini/gemini-cli#2869",
+            "google-gemini/gemini-cli#3988",
+            "google-gemini/gemini-cli#4594",
+            "google-gemini/gemini-cli#5011",
+            "google-gemini/gemini-cli#5030",
+            "google-gemini/gemini-cli#5176",
+            "google-gemini/gemini-cli#5294",
+            "google-gemini/gemini-cli#5383",
+            "google-gemini/gemini-cli#5961",
+            "google-gemini/gemini-cli#7767",
+            "google-gemini/gemini-cli#7799",
+            "google-gemini/gemini-cli#8283",
+            "google-gemini/gemini-cli#8537",
+            "google-gemini/gemini-cli#10994",
+            "google-gemini/gemini-cli#11399",
+            "google-gemini/gemini-cli#13058",
+            "google-gemini/gemini-cli#13113",
+            "google-gemini/gemini-cli#13142",
+            "google-gemini/gemini-cli#13475",
+            "google-gemini/gemini-cli#13567",
+            "google-gemini/gemini-cli#14436",
+            "google-gemini/gemini-cli#14477",
+            "google-gemini/gemini-cli#15468",
+            "google-gemini/gemini-cli#15528",
+            "google-gemini/gemini-cli#16090",
+            "google-gemini/gemini-cli#16213",
+            "google-gemini/gemini-cli#16323",
+            "google-gemini/gemini-cli#16397",
+            "google-gemini/gemini-cli#16430",
+            "google-gemini/gemini-cli#17005",
+            "google-gemini/gemini-cli#17118",
+            "google-gemini/gemini-cli#17137",
+            "google-gemini/gemini-cli#17164",
+            "google-gemini/gemini-cli#17420",
+            "google-gemini/gemini-cli#17733",
+            "google-gemini/gemini-cli#17796",
+            "google-gemini/gemini-cli#18371",
+            "google-gemini/gemini-cli#18467",
+            "google-gemini/gemini-cli#18482",
+            "google-gemini/gemini-cli#18621",
+            "google-gemini/gemini-cli#18700",
+            "google-gemini/gemini-cli#18917",
+            "google-gemini/gemini-cli#18922",
+            "google-gemini/gemini-cli#19233",
+            "google-gemini/gemini-cli#19660",
+            "google-gemini/gemini-cli#19858",
+            "google-gemini/gemini-cli#20022",
+            "google-gemini/gemini-cli#20560",
+            "google-gemini/gemini-cli#21158",
+            "google-gemini/gemini-cli#21357",
+            "google-gemini/gemini-cli#21667",
+            "google-gemini/gemini-cli#21765",
+            "google-gemini/gemini-cli#21847",
+            "google-gemini/gemini-cli#21868",
+            "google-gemini/gemini-cli#22198",
+            "google-gemini/gemini-cli#22266",
+            "google-gemini/gemini-cli#22307",
+            "google-gemini/gemini-cli#22342",
+            "google-gemini/gemini-cli#22374",
+            "google-gemini/gemini-cli#22933",
+            "google-gemini/gemini-cli#22960",
+            "google-gemini/gemini-cli#22995",
+            "google-gemini/gemini-cli#23230",
+            "google-gemini/gemini-cli#23575",
+            "google-gemini/gemini-cli#23696"
+          ],
+          "children": {
+            "Prompt Instruction": {
+              "count": 4,
+              "issues": [
+                "google-gemini/gemini-cli#17137",
+                "google-gemini/gemini-cli#22307",
+                "google-gemini/gemini-cli#22933",
+                "google-gemini/gemini-cli#22995"
+              ],
+              "children": {}
+            },
+            "Output Constraints": {
+              "count": 3,
+              "issues": [
+                "google-gemini/gemini-cli#2390",
+                "google-gemini/gemini-cli#18922",
+                "google-gemini/gemini-cli#19858"
+              ],
+              "children": {}
+            },
+            "Tool Schema": {
+              "count": 6,
+              "issues": [
+                "google-gemini/gemini-cli#2237",
+                "google-gemini/gemini-cli#4594",
+                "google-gemini/gemini-cli#7767",
+                "google-gemini/gemini-cli#8537",
+                "google-gemini/gemini-cli#18371",
+                "google-gemini/gemini-cli#18917"
+              ],
+              "children": {}
+            },
+            "Output Pipeline": {
+              "count": 2,
+              "issues": [
+                "google-gemini/gemini-cli#21667",
+                "google-gemini/gemini-cli#21847"
+              ],
+              "children": {}
+            },
+            "Agent Handoff": {
+              "count": 7,
+              "issues": [
+                "google-gemini/gemini-cli#15528",
+                "google-gemini/gemini-cli#17420",
+                "google-gemini/gemini-cli#17796",
+                "google-gemini/gemini-cli#21765",
+                "google-gemini/gemini-cli#22266",
+                "google-gemini/gemini-cli#22342",
+                "google-gemini/gemini-cli#22374"
+              ],
+              "children": {}
+            },
+            "State Management": {
+              "count": 7,
+              "issues": [
+                "google-gemini/gemini-cli#2869",
+                "google-gemini/gemini-cli#5294",
+                "google-gemini/gemini-cli#8283",
+                "google-gemini/gemini-cli#16430",
+                "google-gemini/gemini-cli#20022",
+                "google-gemini/gemini-cli#22198",
+                "google-gemini/gemini-cli#23230"
+              ],
+              "children": {}
+            },
+            "Branch Logic": {
+              "count": 11,
+              "issues": [
+                "google-gemini/gemini-cli#5030",
+                "google-gemini/gemini-cli#13058",
+                "google-gemini/gemini-cli#13475",
+                "google-gemini/gemini-cli#13567",
+                "google-gemini/gemini-cli#14477",
+                "google-gemini/gemini-cli#15468",
+                "google-gemini/gemini-cli#16397",
+                "google-gemini/gemini-cli#17118",
+                "google-gemini/gemini-cli#21357",
+                "google-gemini/gemini-cli#21868",
+                "google-gemini/gemini-cli#23575"
+              ],
+              "children": {}
+            },
+            "Execution Order": {
+              "count": 2,
+              "issues": [
+                "google-gemini/gemini-cli#16213",
+                "google-gemini/gemini-cli#19660"
+              ],
+              "children": {}
+            },
+            "Data Access": {
+              "count": 5,
+              "issues": [
+                "google-gemini/gemini-cli#5011",
+                "google-gemini/gemini-cli#14436",
+                "google-gemini/gemini-cli#17005",
+                "google-gemini/gemini-cli#18621",
+                "google-gemini/gemini-cli#22960"
+              ],
+              "children": {}
+            },
+            "Data Transformation": {
+              "count": 5,
+              "issues": [
+                "google-gemini/gemini-cli#5961",
+                "google-gemini/gemini-cli#10994",
+                "google-gemini/gemini-cli#13113",
+                "google-gemini/gemini-cli#13142",
+                "google-gemini/gemini-cli#16323"
+              ],
+              "children": {}
+            },
+            "API Call": {
+              "count": 4,
+              "issues": [
+                "google-gemini/gemini-cli#5176",
+                "google-gemini/gemini-cli#5383",
+                "google-gemini/gemini-cli#16090",
+                "google-gemini/gemini-cli#18700"
+              ],
+              "children": {}
+            },
+            "Validation": {
+              "count": 3,
+              "issues": [
+                "google-gemini/gemini-cli#7799",
+                "google-gemini/gemini-cli#17164",
+                "google-gemini/gemini-cli#19233"
+              ],
+              "children": {}
+            },
+            "Configuration": {
+              "count": 8,
+              "issues": [
+                "google-gemini/gemini-cli#3988",
+                "google-gemini/gemini-cli#11399",
+                "google-gemini/gemini-cli#17733",
+                "google-gemini/gemini-cli#18467",
+                "google-gemini/gemini-cli#18482",
+                "google-gemini/gemini-cli#20560",
+                "google-gemini/gemini-cli#21158",
+                "google-gemini/gemini-cli#23696"
+              ],
+              "children": {}
+            }
+          }
+        },
+        "Manifestations": {
+          "count": 67,
+          "issues": [
+            "google-gemini/gemini-cli#2237",
+            "google-gemini/gemini-cli#2390",
+            "google-gemini/gemini-cli#2869",
+            "google-gemini/gemini-cli#3988",
+            "google-gemini/gemini-cli#4594",
+            "google-gemini/gemini-cli#5011",
+            "google-gemini/gemini-cli#5030",
+            "google-gemini/gemini-cli#5176",
+            "google-gemini/gemini-cli#5294",
+            "google-gemini/gemini-cli#5383",
+            "google-gemini/gemini-cli#5961",
+            "google-gemini/gemini-cli#7767",
+            "google-gemini/gemini-cli#7799",
+            "google-gemini/gemini-cli#8283",
+            "google-gemini/gemini-cli#8537",
+            "google-gemini/gemini-cli#10994",
+            "google-gemini/gemini-cli#11399",
+            "google-gemini/gemini-cli#13058",
+            "google-gemini/gemini-cli#13113",
+            "google-gemini/gemini-cli#13142",
+            "google-gemini/gemini-cli#13475",
+            "google-gemini/gemini-cli#13567",
+            "google-gemini/gemini-cli#14436",
+            "google-gemini/gemini-cli#14477",
+            "google-gemini/gemini-cli#15468",
+            "google-gemini/gemini-cli#15528",
+            "google-gemini/gemini-cli#16090",
+            "google-gemini/gemini-cli#16213",
+            "google-gemini/gemini-cli#16323",
+            "google-gemini/gemini-cli#16397",
+            "google-gemini/gemini-cli#16430",
+            "google-gemini/gemini-cli#17005",
+            "google-gemini/gemini-cli#17118",
+            "google-gemini/gemini-cli#17137",
+            "google-gemini/gemini-cli#17164",
+            "google-gemini/gemini-cli#17420",
+            "google-gemini/gemini-cli#17733",
+            "google-gemini/gemini-cli#17796",
+            "google-gemini/gemini-cli#18371",
+            "google-gemini/gemini-cli#18467",
+            "google-gemini/gemini-cli#18482",
+            "google-gemini/gemini-cli#18621",
+            "google-gemini/gemini-cli#18700",
+            "google-gemini/gemini-cli#18917",
+            "google-gemini/gemini-cli#18922",
+            "google-gemini/gemini-cli#19233",
+            "google-gemini/gemini-cli#19660",
+            "google-gemini/gemini-cli#19858",
+            "google-gemini/gemini-cli#20022",
+            "google-gemini/gemini-cli#20560",
+            "google-gemini/gemini-cli#21158",
+            "google-gemini/gemini-cli#21357",
+            "google-gemini/gemini-cli#21667",
+            "google-gemini/gemini-cli#21765",
+            "google-gemini/gemini-cli#21847",
+            "google-gemini/gemini-cli#21868",
+            "google-gemini/gemini-cli#22198",
+            "google-gemini/gemini-cli#22266",
+            "google-gemini/gemini-cli#22307",
+            "google-gemini/gemini-cli#22342",
+            "google-gemini/gemini-cli#22374",
+            "google-gemini/gemini-cli#22933",
+            "google-gemini/gemini-cli#22960",
+            "google-gemini/gemini-cli#22995",
+            "google-gemini/gemini-cli#23230",
+            "google-gemini/gemini-cli#23575",
+            "google-gemini/gemini-cli#23696"
+          ],
+          "children": {
+            "Unhandled Errors": {
+              "count": 5,
+              "issues": [
+                "google-gemini/gemini-cli#2390",
+                "google-gemini/gemini-cli#13142",
+                "google-gemini/gemini-cli#13567",
+                "google-gemini/gemini-cli#14436",
+                "google-gemini/gemini-cli#18621"
+              ],
+              "children": {}
+            },
+            "Tool Call Errors": {
+              "count": 7,
+              "issues": [
+                "google-gemini/gemini-cli#2237",
+                "google-gemini/gemini-cli#4594",
+                "google-gemini/gemini-cli#5176",
+                "google-gemini/gemini-cli#7767",
+                "google-gemini/gemini-cli#8537",
+                "google-gemini/gemini-cli#10994",
+                "google-gemini/gemini-cli#21765"
+              ],
+              "children": {}
+            },
+            "Incorrect Output": {
+              "count": 24,
+              "issues": [
+                "google-gemini/gemini-cli#2869",
+                "google-gemini/gemini-cli#3988",
+                "google-gemini/gemini-cli#5030",
+                "google-gemini/gemini-cli#5383",
+                "google-gemini/gemini-cli#11399",
+                "google-gemini/gemini-cli#13475",
+                "google-gemini/gemini-cli#15468",
+                "google-gemini/gemini-cli#16090",
+                "google-gemini/gemini-cli#16397",
+                "google-gemini/gemini-cli#16430",
+                "google-gemini/gemini-cli#17118",
+                "google-gemini/gemini-cli#17137",
+                "google-gemini/gemini-cli#17164",
+                "google-gemini/gemini-cli#18371",
+                "google-gemini/gemini-cli#18482",
+                "google-gemini/gemini-cli#18700",
+                "google-gemini/gemini-cli#18922",
+                "google-gemini/gemini-cli#19858",
+                "google-gemini/gemini-cli#20022",
+                "google-gemini/gemini-cli#20560",
+                "google-gemini/gemini-cli#21158",
+                "google-gemini/gemini-cli#21357",
+                "google-gemini/gemini-cli#21868",
+                "google-gemini/gemini-cli#22995"
+              ],
+              "children": {}
+            },
+            "Output Completeness": {
+              "count": 3,
+              "issues": [
+                "google-gemini/gemini-cli#5294",
+                "google-gemini/gemini-cli#22266",
+                "google-gemini/gemini-cli#22374"
+              ],
+              "children": {}
+            },
+            "Silent Failures": {
+              "count": 17,
+              "issues": [
+                "google-gemini/gemini-cli#5011",
+                "google-gemini/gemini-cli#5961",
+                "google-gemini/gemini-cli#8283",
+                "google-gemini/gemini-cli#15528",
+                "google-gemini/gemini-cli#16323",
+                "google-gemini/gemini-cli#17005",
+                "google-gemini/gemini-cli#17420",
+                "google-gemini/gemini-cli#17733",
+                "google-gemini/gemini-cli#18467",
+                "google-gemini/gemini-cli#18917",
+                "google-gemini/gemini-cli#21667",
+                "google-gemini/gemini-cli#21847",
+                "google-gemini/gemini-cli#22307",
+                "google-gemini/gemini-cli#22933",
+                "google-gemini/gemini-cli#22960",
+                "google-gemini/gemini-cli#23230",
+                "google-gemini/gemini-cli#23696"
+              ],
+              "children": {}
+            },
+            "Context Loss": {
+              "count": 1,
+              "issues": [
+                "google-gemini/gemini-cli#17796"
+              ],
+              "children": {}
+            },
+            "Premature Termination": {
+              "count": 1,
+              "issues": [
+                "google-gemini/gemini-cli#13113"
+              ],
+              "children": {}
+            },
+            "State Corruption": {
+              "count": 3,
+              "issues": [
+                "google-gemini/gemini-cli#7799",
+                "google-gemini/gemini-cli#19660",
+                "google-gemini/gemini-cli#22198"
+              ],
+              "children": {}
+            },
+            "Execution Loops": {
+              "count": 6,
+              "issues": [
+                "google-gemini/gemini-cli#13058",
+                "google-gemini/gemini-cli#14477",
+                "google-gemini/gemini-cli#16213",
+                "google-gemini/gemini-cli#19233",
+                "google-gemini/gemini-cli#22342",
+                "google-gemini/gemini-cli#23575"
+              ],
+              "children": {}
+            }
+          }
+        },
+        "Lifecycle Stages": {
+          "count": 67,
+          "issues": [
+            "google-gemini/gemini-cli#2237",
+            "google-gemini/gemini-cli#2390",
+            "google-gemini/gemini-cli#2869",
+            "google-gemini/gemini-cli#3988",
+            "google-gemini/gemini-cli#4594",
+            "google-gemini/gemini-cli#5011",
+            "google-gemini/gemini-cli#5030",
+            "google-gemini/gemini-cli#5176",
+            "google-gemini/gemini-cli#5294",
+            "google-gemini/gemini-cli#5383",
+            "google-gemini/gemini-cli#5961",
+            "google-gemini/gemini-cli#7767",
+            "google-gemini/gemini-cli#7799",
+            "google-gemini/gemini-cli#8283",
+            "google-gemini/gemini-cli#8537",
+            "google-gemini/gemini-cli#10994",
+            "google-gemini/gemini-cli#11399",
+            "google-gemini/gemini-cli#13058",
+            "google-gemini/gemini-cli#13113",
+            "google-gemini/gemini-cli#13142",
+            "google-gemini/gemini-cli#13475",
+            "google-gemini/gemini-cli#13567",
+            "google-gemini/gemini-cli#14436",
+            "google-gemini/gemini-cli#14477",
+            "google-gemini/gemini-cli#15468",
+            "google-gemini/gemini-cli#15528",
+            "google-gemini/gemini-cli#16090",
+            "google-gemini/gemini-cli#16213",
+            "google-gemini/gemini-cli#16323",
+            "google-gemini/gemini-cli#16397",
+            "google-gemini/gemini-cli#16430",
+            "google-gemini/gemini-cli#17005",
+            "google-gemini/gemini-cli#17118",
+            "google-gemini/gemini-cli#17137",
+            "google-gemini/gemini-cli#17164",
+            "google-gemini/gemini-cli#17420",
+            "google-gemini/gemini-cli#17733",
+            "google-gemini/gemini-cli#17796",
+            "google-gemini/gemini-cli#18371",
+            "google-gemini/gemini-cli#18467",
+            "google-gemini/gemini-cli#18482",
+            "google-gemini/gemini-cli#18621",
+            "google-gemini/gemini-cli#18700",
+            "google-gemini/gemini-cli#18917",
+            "google-gemini/gemini-cli#18922",
+            "google-gemini/gemini-cli#19233",
+            "google-gemini/gemini-cli#19660",
+            "google-gemini/gemini-cli#19858",
+            "google-gemini/gemini-cli#20022",
+            "google-gemini/gemini-cli#20560",
+            "google-gemini/gemini-cli#21158",
+            "google-gemini/gemini-cli#21357",
+            "google-gemini/gemini-cli#21667",
+            "google-gemini/gemini-cli#21765",
+            "google-gemini/gemini-cli#21847",
+            "google-gemini/gemini-cli#21868",
+            "google-gemini/gemini-cli#22198",
+            "google-gemini/gemini-cli#22266",
+            "google-gemini/gemini-cli#22307",
+            "google-gemini/gemini-cli#22342",
+            "google-gemini/gemini-cli#22374",
+            "google-gemini/gemini-cli#22933",
+            "google-gemini/gemini-cli#22960",
+            "google-gemini/gemini-cli#22995",
+            "google-gemini/gemini-cli#23230",
+            "google-gemini/gemini-cli#23575",
+            "google-gemini/gemini-cli#23696"
+          ],
+          "children": {
+            "Initialization": {
+              "count": 16,
+              "issues": [
+                "google-gemini/gemini-cli#3988",
+                "google-gemini/gemini-cli#5383",
+                "google-gemini/gemini-cli#8283",
+                "google-gemini/gemini-cli#11399",
+                "google-gemini/gemini-cli#15528",
+                "google-gemini/gemini-cli#16323",
+                "google-gemini/gemini-cli#16397",
+                "google-gemini/gemini-cli#16430",
+                "google-gemini/gemini-cli#17005",
+                "google-gemini/gemini-cli#17137",
+                "google-gemini/gemini-cli#17420",
+                "google-gemini/gemini-cli#17733",
+                "google-gemini/gemini-cli#21158",
+                "google-gemini/gemini-cli#22198",
+                "google-gemini/gemini-cli#22374",
+                "google-gemini/gemini-cli#22995"
+              ],
+              "children": {
+                "Config or Params": {
+                  "count": 5,
+                  "issues": [
+                    "google-gemini/gemini-cli#3988",
+                    "google-gemini/gemini-cli#11399",
+                    "google-gemini/gemini-cli#21158",
+                    "google-gemini/gemini-cli#22198",
+                    "google-gemini/gemini-cli#22995"
+                  ]
+                },
+                "Resource Loading": {
+                  "count": 10,
+                  "issues": [
+                    "google-gemini/gemini-cli#5383",
+                    "google-gemini/gemini-cli#8283",
+                    "google-gemini/gemini-cli#15528",
+                    "google-gemini/gemini-cli#16323",
+                    "google-gemini/gemini-cli#16397",
+                    "google-gemini/gemini-cli#17005",
+                    "google-gemini/gemini-cli#17137",
+                    "google-gemini/gemini-cli#17420",
+                    "google-gemini/gemini-cli#17733",
+                    "google-gemini/gemini-cli#22374"
+                  ]
+                },
+                "State Restoration": {
+                  "count": 1,
+                  "issues": [
+                    "google-gemini/gemini-cli#16430"
+                  ]
+                }
+              }
+            },
+            "Planning": {
+              "count": 5,
+              "issues": [
+                "google-gemini/gemini-cli#7799",
+                "google-gemini/gemini-cli#13475",
+                "google-gemini/gemini-cli#17118",
+                "google-gemini/gemini-cli#21357",
+                "google-gemini/gemini-cli#21868"
+              ],
+              "children": {
+                "Goal Interpretation": {
+                  "count": 1,
+                  "issues": [
+                    "google-gemini/gemini-cli#21357"
+                  ]
+                },
+                "Input Validation": {
+                  "count": 1,
+                  "issues": [
+                    "google-gemini/gemini-cli#7799"
+                  ]
+                },
+                "Model Selection": {
+                  "count": 1,
+                  "issues": [
+                    "google-gemini/gemini-cli#17118"
+                  ]
+                },
+                "Agent Routing": {
+                  "count": 2,
+                  "issues": [
+                    "google-gemini/gemini-cli#13475",
+                    "google-gemini/gemini-cli#21868"
+                  ]
+                }
+              }
+            },
+            "Tool Invocation": {
+              "count": 23,
+              "issues": [
+                "google-gemini/gemini-cli#2237",
+                "google-gemini/gemini-cli#2390",
+                "google-gemini/gemini-cli#4594",
+                "google-gemini/gemini-cli#5011",
+                "google-gemini/gemini-cli#5176",
+                "google-gemini/gemini-cli#5961",
+                "google-gemini/gemini-cli#7767",
+                "google-gemini/gemini-cli#8537",
+                "google-gemini/gemini-cli#10994",
+                "google-gemini/gemini-cli#13142",
+                "google-gemini/gemini-cli#14436",
+                "google-gemini/gemini-cli#16090",
+                "google-gemini/gemini-cli#17164",
+                "google-gemini/gemini-cli#18371",
+                "google-gemini/gemini-cli#18467",
+                "google-gemini/gemini-cli#18621",
+                "google-gemini/gemini-cli#18917",
+                "google-gemini/gemini-cli#19233",
+                "google-gemini/gemini-cli#19858",
+                "google-gemini/gemini-cli#21847",
+                "google-gemini/gemini-cli#22307",
+                "google-gemini/gemini-cli#22933",
+                "google-gemini/gemini-cli#23696"
+              ],
+              "children": {
+                "Tool Discovery": {
+                  "count": 3,
+                  "issues": [
+                    "google-gemini/gemini-cli#4594",
+                    "google-gemini/gemini-cli#7767",
+                    "google-gemini/gemini-cli#13142"
+                  ]
+                },
+                "Argument Construction": {
+                  "count": 11,
+                  "issues": [
+                    "google-gemini/gemini-cli#2237",
+                    "google-gemini/gemini-cli#5176",
+                    "google-gemini/gemini-cli#8537",
+                    "google-gemini/gemini-cli#10994",
+                    "google-gemini/gemini-cli#17164",
+                    "google-gemini/gemini-cli#18467",
+                    "google-gemini/gemini-cli#18917",
+                    "google-gemini/gemini-cli#19233",
+                    "google-gemini/gemini-cli#19858",
+                    "google-gemini/gemini-cli#22307",
+                    "google-gemini/gemini-cli#22933"
+                  ]
+                },
+                "Authorization": {
+                  "count": 2,
+                  "issues": [
+                    "google-gemini/gemini-cli#5011",
+                    "google-gemini/gemini-cli#23696"
+                  ]
+                },
+                "Result Parsing": {
+                  "count": 7,
+                  "issues": [
+                    "google-gemini/gemini-cli#2390",
+                    "google-gemini/gemini-cli#5961",
+                    "google-gemini/gemini-cli#14436",
+                    "google-gemini/gemini-cli#16090",
+                    "google-gemini/gemini-cli#18371",
+                    "google-gemini/gemini-cli#18621",
+                    "google-gemini/gemini-cli#21847"
+                  ]
+                }
+              }
+            },
+            "Execution": {
+              "count": 14,
+              "issues": [
+                "google-gemini/gemini-cli#2869",
+                "google-gemini/gemini-cli#5030",
+                "google-gemini/gemini-cli#5294",
+                "google-gemini/gemini-cli#13113",
+                "google-gemini/gemini-cli#16213",
+                "google-gemini/gemini-cli#18482",
+                "google-gemini/gemini-cli#18700",
+                "google-gemini/gemini-cli#18922",
+                "google-gemini/gemini-cli#20022",
+                "google-gemini/gemini-cli#20560",
+                "google-gemini/gemini-cli#21667",
+                "google-gemini/gemini-cli#22960",
+                "google-gemini/gemini-cli#23230",
+                "google-gemini/gemini-cli#23575"
+              ],
+              "children": {
+                "Orchestration Error": {
+                  "count": 9,
+                  "issues": [
+                    "google-gemini/gemini-cli#2869",
+                    "google-gemini/gemini-cli#5294",
+                    "google-gemini/gemini-cli#13113",
+                    "google-gemini/gemini-cli#16213",
+                    "google-gemini/gemini-cli#18482",
+                    "google-gemini/gemini-cli#20022",
+                    "google-gemini/gemini-cli#22960",
+                    "google-gemini/gemini-cli#23230",
+                    "google-gemini/gemini-cli#23575"
+                  ]
+                },
+                "Streaming Failure": {
+                  "count": 1,
+                  "issues": [
+                    "google-gemini/gemini-cli#20560"
+                  ]
+                },
+                "Output Integrity": {
+                  "count": 1,
+                  "issues": [
+                    "google-gemini/gemini-cli#18700"
+                  ]
+                },
+                "Response Postprocessing": {
+                  "count": 3,
+                  "issues": [
+                    "google-gemini/gemini-cli#5030",
+                    "google-gemini/gemini-cli#18922",
+                    "google-gemini/gemini-cli#21667"
+                  ]
+                }
+              }
+            },
+            "Multi-Agent Coordination": {
+              "count": 5,
+              "issues": [
+                "google-gemini/gemini-cli#17796",
+                "google-gemini/gemini-cli#19660",
+                "google-gemini/gemini-cli#21765",
+                "google-gemini/gemini-cli#22266",
+                "google-gemini/gemini-cli#22342"
+              ],
+              "children": {
+                "Agent Graph Assembly": {
+                  "count": 2,
+                  "issues": [
+                    "google-gemini/gemini-cli#19660",
+                    "google-gemini/gemini-cli#21765"
+                  ]
+                },
+                "Shared Context": {
+                  "count": 2,
+                  "issues": [
+                    "google-gemini/gemini-cli#17796",
+                    "google-gemini/gemini-cli#22342"
+                  ]
+                },
+                "Handoff Policy": {
+                  "count": 1,
+                  "issues": [
+                    "google-gemini/gemini-cli#22266"
+                  ]
+                }
+              }
+            },
+            "Feedback & Recovery": {
+              "count": 3,
+              "issues": [
+                "google-gemini/gemini-cli#13058",
+                "google-gemini/gemini-cli#13567",
+                "google-gemini/gemini-cli#14477"
+              ],
+              "children": {
+                "Retry Failure": {
+                  "count": 2,
+                  "issues": [
+                    "google-gemini/gemini-cli#13058",
+                    "google-gemini/gemini-cli#14477"
+                  ]
+                },
+                "Failure Recovery": {
+                  "count": 1,
+                  "issues": [
+                    "google-gemini/gemini-cli#13567"
+                  ]
+                }
+              }
+            },
+            "Termination": {
+              "count": 1,
+              "issues": [
+                "google-gemini/gemini-cli#15468"
+              ],
+              "children": {
+                "Stop Condition": {
+                  "count": 1,
+                  "issues": [
+                    "google-gemini/gemini-cli#15468"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      "langgenius/dify": {
+        "count": 29,
+        "issues": [
+          "langgenius/dify#4051",
+          "langgenius/dify#4473",
+          "langgenius/dify#4686",
+          "langgenius/dify#5237",
+          "langgenius/dify#5343",
+          "langgenius/dify#5496",
+          "langgenius/dify#6191",
+          "langgenius/dify#6948",
+          "langgenius/dify#9033",
+          "langgenius/dify#11656",
+          "langgenius/dify#11877",
+          "langgenius/dify#12168",
+          "langgenius/dify#12518",
+          "langgenius/dify#12645",
+          "langgenius/dify#12762",
+          "langgenius/dify#14494",
+          "langgenius/dify#14607",
+          "langgenius/dify#15442",
+          "langgenius/dify#15825",
+          "langgenius/dify#17080",
+          "langgenius/dify#17731",
+          "langgenius/dify#17917",
+          "langgenius/dify#18375",
+          "langgenius/dify#19188",
+          "langgenius/dify#19887",
+          "langgenius/dify#21093",
+          "langgenius/dify#26264",
+          "langgenius/dify#27468",
+          "langgenius/dify#30729"
+        ],
+        "Root Causes": {
+          "count": 29,
+          "issues": [
+            "langgenius/dify#4051",
+            "langgenius/dify#4473",
+            "langgenius/dify#4686",
+            "langgenius/dify#5237",
+            "langgenius/dify#5343",
+            "langgenius/dify#5496",
+            "langgenius/dify#6191",
+            "langgenius/dify#6948",
+            "langgenius/dify#9033",
+            "langgenius/dify#11656",
+            "langgenius/dify#11877",
+            "langgenius/dify#12168",
+            "langgenius/dify#12518",
+            "langgenius/dify#12645",
+            "langgenius/dify#12762",
+            "langgenius/dify#14494",
+            "langgenius/dify#14607",
+            "langgenius/dify#15442",
+            "langgenius/dify#15825",
+            "langgenius/dify#17080",
+            "langgenius/dify#17731",
+            "langgenius/dify#17917",
+            "langgenius/dify#18375",
+            "langgenius/dify#19188",
+            "langgenius/dify#19887",
+            "langgenius/dify#21093",
+            "langgenius/dify#26264",
+            "langgenius/dify#27468",
+            "langgenius/dify#30729"
+          ],
+          "children": {
+            "Tool Schema": {
+              "count": 1,
+              "issues": [
+                "langgenius/dify#4051"
+              ],
+              "children": {}
+            },
+            "Output Pipeline": {
+              "count": 1,
+              "issues": [
+                "langgenius/dify#19188"
+              ],
+              "children": {}
+            },
+            "Agent Handoff": {
+              "count": 2,
+              "issues": [
+                "langgenius/dify#5343",
+                "langgenius/dify#27468"
+              ],
+              "children": {}
+            },
+            "State Management": {
+              "count": 1,
+              "issues": [
+                "langgenius/dify#4473"
+              ],
+              "children": {}
+            },
+            "Branch Logic": {
+              "count": 5,
+              "issues": [
+                "langgenius/dify#5496",
+                "langgenius/dify#11656",
+                "langgenius/dify#14494",
+                "langgenius/dify#15825",
+                "langgenius/dify#18375"
+              ],
+              "children": {}
+            },
+            "Execution Order": {
+              "count": 1,
+              "issues": [
+                "langgenius/dify#5237"
+              ],
+              "children": {}
+            },
+            "Data Access": {
+              "count": 4,
+              "issues": [
+                "langgenius/dify#6191",
+                "langgenius/dify#12518",
+                "langgenius/dify#12762",
+                "langgenius/dify#21093"
+              ],
+              "children": {}
+            },
+            "Data Transformation": {
+              "count": 8,
+              "issues": [
+                "langgenius/dify#6948",
+                "langgenius/dify#12645",
+                "langgenius/dify#15442",
+                "langgenius/dify#17080",
+                "langgenius/dify#17731",
+                "langgenius/dify#19887",
+                "langgenius/dify#26264",
+                "langgenius/dify#30729"
+              ],
+              "children": {}
+            },
+            "API Call": {
+              "count": 4,
+              "issues": [
+                "langgenius/dify#4686",
+                "langgenius/dify#9033",
+                "langgenius/dify#12168",
+                "langgenius/dify#14607"
+              ],
+              "children": {}
+            },
+            "Validation": {
+              "count": 1,
+              "issues": [
+                "langgenius/dify#11877"
+              ],
+              "children": {}
+            },
+            "Configuration": {
+              "count": 1,
+              "issues": [
+                "langgenius/dify#17917"
+              ],
+              "children": {}
+            }
+          }
+        },
+        "Manifestations": {
+          "count": 29,
+          "issues": [
+            "langgenius/dify#4051",
+            "langgenius/dify#4473",
+            "langgenius/dify#4686",
+            "langgenius/dify#5237",
+            "langgenius/dify#5343",
+            "langgenius/dify#5496",
+            "langgenius/dify#6191",
+            "langgenius/dify#6948",
+            "langgenius/dify#9033",
+            "langgenius/dify#11656",
+            "langgenius/dify#11877",
+            "langgenius/dify#12168",
+            "langgenius/dify#12518",
+            "langgenius/dify#12645",
+            "langgenius/dify#12762",
+            "langgenius/dify#14494",
+            "langgenius/dify#14607",
+            "langgenius/dify#15442",
+            "langgenius/dify#15825",
+            "langgenius/dify#17080",
+            "langgenius/dify#17731",
+            "langgenius/dify#17917",
+            "langgenius/dify#18375",
+            "langgenius/dify#19188",
+            "langgenius/dify#19887",
+            "langgenius/dify#21093",
+            "langgenius/dify#26264",
+            "langgenius/dify#27468",
+            "langgenius/dify#30729"
+          ],
+          "children": {
+            "Unhandled Errors": {
+              "count": 10,
+              "issues": [
+                "langgenius/dify#4051",
+                "langgenius/dify#4686",
+                "langgenius/dify#5496",
+                "langgenius/dify#11656",
+                "langgenius/dify#11877",
+                "langgenius/dify#12168",
+                "langgenius/dify#12518",
+                "langgenius/dify#14607",
+                "langgenius/dify#15825",
+                "langgenius/dify#26264"
+              ],
+              "children": {}
+            },
+            "Tool Call Errors": {
+              "count": 3,
+              "issues": [
+                "langgenius/dify#17080",
+                "langgenius/dify#19887",
+                "langgenius/dify#30729"
+              ],
+              "children": {}
+            },
+            "Incorrect Output": {
+              "count": 5,
+              "issues": [
+                "langgenius/dify#5237",
+                "langgenius/dify#5343",
+                "langgenius/dify#6948",
+                "langgenius/dify#17731",
+                "langgenius/dify#17917"
+              ],
+              "children": {}
+            },
+            "Silent Failures": {
+              "count": 10,
+              "issues": [
+                "langgenius/dify#4473",
+                "langgenius/dify#6191",
+                "langgenius/dify#12645",
+                "langgenius/dify#12762",
+                "langgenius/dify#14494",
+                "langgenius/dify#15442",
+                "langgenius/dify#18375",
+                "langgenius/dify#19188",
+                "langgenius/dify#21093",
+                "langgenius/dify#27468"
+              ],
+              "children": {}
+            },
+            "State Corruption": {
+              "count": 1,
+              "issues": [
+                "langgenius/dify#9033"
+              ],
+              "children": {}
+            }
+          }
+        },
+        "Lifecycle Stages": {
+          "count": 29,
+          "issues": [
+            "langgenius/dify#4051",
+            "langgenius/dify#4473",
+            "langgenius/dify#4686",
+            "langgenius/dify#5237",
+            "langgenius/dify#5343",
+            "langgenius/dify#5496",
+            "langgenius/dify#6191",
+            "langgenius/dify#6948",
+            "langgenius/dify#9033",
+            "langgenius/dify#11656",
+            "langgenius/dify#11877",
+            "langgenius/dify#12168",
+            "langgenius/dify#12518",
+            "langgenius/dify#12645",
+            "langgenius/dify#12762",
+            "langgenius/dify#14494",
+            "langgenius/dify#14607",
+            "langgenius/dify#15442",
+            "langgenius/dify#15825",
+            "langgenius/dify#17080",
+            "langgenius/dify#17731",
+            "langgenius/dify#17917",
+            "langgenius/dify#18375",
+            "langgenius/dify#19188",
+            "langgenius/dify#19887",
+            "langgenius/dify#21093",
+            "langgenius/dify#26264",
+            "langgenius/dify#27468",
+            "langgenius/dify#30729"
+          ],
+          "children": {
+            "Initialization": {
+              "count": 4,
+              "issues": [
+                "langgenius/dify#12518",
+                "langgenius/dify#15825",
+                "langgenius/dify#17917",
+                "langgenius/dify#19887"
+              ],
+              "children": {
+                "Config or Params": {
+                  "count": 2,
+                  "issues": [
+                    "langgenius/dify#15825",
+                    "langgenius/dify#17917"
+                  ]
+                },
+                "Resource Loading": {
+                  "count": 2,
+                  "issues": [
+                    "langgenius/dify#12518",
+                    "langgenius/dify#19887"
+                  ]
+                }
+              }
+            },
+            "Planning": {
+              "count": 1,
+              "issues": [
+                "langgenius/dify#11877"
+              ],
+              "children": {
+                "Input Validation": {
+                  "count": 1,
+                  "issues": [
+                    "langgenius/dify#11877"
+                  ]
+                }
+              }
+            },
+            "Tool Invocation": {
+              "count": 17,
+              "issues": [
+                "langgenius/dify#4686",
+                "langgenius/dify#5343",
+                "langgenius/dify#5496",
+                "langgenius/dify#6948",
+                "langgenius/dify#9033",
+                "langgenius/dify#11656",
+                "langgenius/dify#12168",
+                "langgenius/dify#12645",
+                "langgenius/dify#12762",
+                "langgenius/dify#14494",
+                "langgenius/dify#14607",
+                "langgenius/dify#15442",
+                "langgenius/dify#17080",
+                "langgenius/dify#17731",
+                "langgenius/dify#18375",
+                "langgenius/dify#21093",
+                "langgenius/dify#30729"
+              ],
+              "children": {
+                "Tool Discovery": {
+                  "count": 1,
+                  "issues": [
+                    "langgenius/dify#12762"
+                  ]
+                },
+                "Argument Construction": {
+                  "count": 12,
+                  "issues": [
+                    "langgenius/dify#4686",
+                    "langgenius/dify#5343",
+                    "langgenius/dify#6948",
+                    "langgenius/dify#9033",
+                    "langgenius/dify#11656",
+                    "langgenius/dify#12168",
+                    "langgenius/dify#14494",
+                    "langgenius/dify#14607",
+                    "langgenius/dify#15442",
+                    "langgenius/dify#17080",
+                    "langgenius/dify#21093",
+                    "langgenius/dify#30729"
+                  ]
+                },
+                "Result Parsing": {
+                  "count": 4,
+                  "issues": [
+                    "langgenius/dify#5496",
+                    "langgenius/dify#12645",
+                    "langgenius/dify#17731",
+                    "langgenius/dify#18375"
+                  ]
+                }
+              }
+            },
+            "Execution": {
+              "count": 6,
+              "issues": [
+                "langgenius/dify#4051",
+                "langgenius/dify#4473",
+                "langgenius/dify#5237",
+                "langgenius/dify#6191",
+                "langgenius/dify#19188",
+                "langgenius/dify#26264"
+              ],
+              "children": {
+                "Orchestration Error": {
+                  "count": 1,
+                  "issues": [
+                    "langgenius/dify#5237"
+                  ]
+                },
+                "Output Integrity": {
+                  "count": 2,
+                  "issues": [
+                    "langgenius/dify#6191",
+                    "langgenius/dify#19188"
+                  ]
+                },
+                "Response Postprocessing": {
+                  "count": 3,
+                  "issues": [
+                    "langgenius/dify#4051",
+                    "langgenius/dify#4473",
+                    "langgenius/dify#26264"
+                  ]
+                }
+              }
+            },
+            "Multi-Agent Coordination": {
+              "count": 1,
+              "issues": [
+                "langgenius/dify#27468"
+              ],
+              "children": {
+                "Shared Context": {
+                  "count": 1,
+                  "issues": [
+                    "langgenius/dify#27468"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      "microsoft/agent-framework": {
+        "count": 43,
+        "issues": [
+          "microsoft/agent-framework#465",
+          "microsoft/agent-framework#1024",
+          "microsoft/agent-framework#1176",
+          "microsoft/agent-framework#1222",
+          "microsoft/agent-framework#1232",
+          "microsoft/agent-framework#1241",
+          "microsoft/agent-framework#1295",
+          "microsoft/agent-framework#1318",
+          "microsoft/agent-framework#1331",
+          "microsoft/agent-framework#1336",
+          "microsoft/agent-framework#1453",
+          "microsoft/agent-framework#1563",
+          "microsoft/agent-framework#1564",
+          "microsoft/agent-framework#1576",
+          "microsoft/agent-framework#1725",
+          "microsoft/agent-framework#1760",
+          "microsoft/agent-framework#1876",
+          "microsoft/agent-framework#2213",
+          "microsoft/agent-framework#2261",
+          "microsoft/agent-framework#2386",
+          "microsoft/agent-framework#2545",
+          "microsoft/agent-framework#2562",
+          "microsoft/agent-framework#2570",
+          "microsoft/agent-framework#2655",
+          "microsoft/agent-framework#2716",
+          "microsoft/agent-framework#2718",
+          "microsoft/agent-framework#2891",
+          "microsoft/agent-framework#3286",
+          "microsoft/agent-framework#3460",
+          "microsoft/agent-framework#3502",
+          "microsoft/agent-framework#3507",
+          "microsoft/agent-framework#3766",
+          "microsoft/agent-framework#3849",
+          "microsoft/agent-framework#3855",
+          "microsoft/agent-framework#3950",
+          "microsoft/agent-framework#4095",
+          "microsoft/agent-framework#4278",
+          "microsoft/agent-framework#4299",
+          "microsoft/agent-framework#4303",
+          "microsoft/agent-framework#4304",
+          "microsoft/agent-framework#4305",
+          "microsoft/agent-framework#4499",
+          "microsoft/agent-framework#5173"
+        ],
+        "Root Causes": {
+          "count": 43,
+          "issues": [
+            "microsoft/agent-framework#465",
+            "microsoft/agent-framework#1024",
+            "microsoft/agent-framework#1176",
+            "microsoft/agent-framework#1222",
+            "microsoft/agent-framework#1232",
+            "microsoft/agent-framework#1241",
+            "microsoft/agent-framework#1295",
+            "microsoft/agent-framework#1318",
+            "microsoft/agent-framework#1331",
+            "microsoft/agent-framework#1336",
+            "microsoft/agent-framework#1453",
+            "microsoft/agent-framework#1563",
+            "microsoft/agent-framework#1564",
+            "microsoft/agent-framework#1576",
+            "microsoft/agent-framework#1725",
+            "microsoft/agent-framework#1760",
+            "microsoft/agent-framework#1876",
+            "microsoft/agent-framework#2213",
+            "microsoft/agent-framework#2261",
+            "microsoft/agent-framework#2386",
+            "microsoft/agent-framework#2545",
+            "microsoft/agent-framework#2562",
+            "microsoft/agent-framework#2570",
+            "microsoft/agent-framework#2655",
+            "microsoft/agent-framework#2716",
+            "microsoft/agent-framework#2718",
+            "microsoft/agent-framework#2891",
+            "microsoft/agent-framework#3286",
+            "microsoft/agent-framework#3460",
+            "microsoft/agent-framework#3502",
+            "microsoft/agent-framework#3507",
+            "microsoft/agent-framework#3766",
+            "microsoft/agent-framework#3849",
+            "microsoft/agent-framework#3855",
+            "microsoft/agent-framework#3950",
+            "microsoft/agent-framework#4095",
+            "microsoft/agent-framework#4278",
+            "microsoft/agent-framework#4299",
+            "microsoft/agent-framework#4303",
+            "microsoft/agent-framework#4304",
+            "microsoft/agent-framework#4305",
+            "microsoft/agent-framework#4499",
+            "microsoft/agent-framework#5173"
+          ],
+          "children": {
+            "Tool Schema": {
+              "count": 2,
+              "issues": [
+                "microsoft/agent-framework#1453",
+                "microsoft/agent-framework#3460"
+              ],
+              "children": {}
+            },
+            "Agent Termination": {
+              "count": 1,
+              "issues": [
+                "microsoft/agent-framework#2716"
+              ],
+              "children": {}
+            },
+            "Output Pipeline": {
+              "count": 6,
+              "issues": [
+                "microsoft/agent-framework#1295",
+                "microsoft/agent-framework#1336",
+                "microsoft/agent-framework#1760",
+                "microsoft/agent-framework#2213",
+                "microsoft/agent-framework#4095",
+                "microsoft/agent-framework#4499"
+              ],
+              "children": {}
+            },
+            "Agent Handoff": {
+              "count": 9,
+              "issues": [
+                "microsoft/agent-framework#1241",
+                "microsoft/agent-framework#1725",
+                "microsoft/agent-framework#2261",
+                "microsoft/agent-framework#2570",
+                "microsoft/agent-framework#3502",
+                "microsoft/agent-framework#3507",
+                "microsoft/agent-framework#3766",
+                "microsoft/agent-framework#3849",
+                "microsoft/agent-framework#5173"
+              ],
+              "children": {}
+            },
+            "State Management": {
+              "count": 1,
+              "issues": [
+                "microsoft/agent-framework#1876"
+              ],
+              "children": {}
+            },
+            "Branch Logic": {
+              "count": 7,
+              "issues": [
+                "microsoft/agent-framework#1331",
+                "microsoft/agent-framework#2718",
+                "microsoft/agent-framework#3286",
+                "microsoft/agent-framework#3855",
+                "microsoft/agent-framework#3950",
+                "microsoft/agent-framework#4278",
+                "microsoft/agent-framework#4299"
+              ],
+              "children": {}
+            },
+            "Execution Order": {
+              "count": 2,
+              "issues": [
+                "microsoft/agent-framework#1318",
+                "microsoft/agent-framework#2655"
+              ],
+              "children": {}
+            },
+            "Concurrency": {
+              "count": 1,
+              "issues": [
+                "microsoft/agent-framework#1222"
+              ],
+              "children": {}
+            },
+            "Data Access": {
+              "count": 4,
+              "issues": [
+                "microsoft/agent-framework#465",
+                "microsoft/agent-framework#1024",
+                "microsoft/agent-framework#1563",
+                "microsoft/agent-framework#4305"
+              ],
+              "children": {}
+            },
+            "Data Transformation": {
+              "count": 5,
+              "issues": [
+                "microsoft/agent-framework#1232",
+                "microsoft/agent-framework#2562",
+                "microsoft/agent-framework#2891",
+                "microsoft/agent-framework#4303",
+                "microsoft/agent-framework#4304"
+              ],
+              "children": {}
+            },
+            "API Call": {
+              "count": 1,
+              "issues": [
+                "microsoft/agent-framework#1576"
+              ],
+              "children": {}
+            },
+            "Validation": {
+              "count": 1,
+              "issues": [
+                "microsoft/agent-framework#2545"
+              ],
+              "children": {}
+            },
+            "Error Handling": {
+              "count": 2,
+              "issues": [
+                "microsoft/agent-framework#1176",
+                "microsoft/agent-framework#1564"
+              ],
+              "children": {}
+            },
+            "Configuration": {
+              "count": 1,
+              "issues": [
+                "microsoft/agent-framework#2386"
+              ],
+              "children": {}
+            }
+          }
+        },
+        "Manifestations": {
+          "count": 43,
+          "issues": [
+            "microsoft/agent-framework#465",
+            "microsoft/agent-framework#1024",
+            "microsoft/agent-framework#1176",
+            "microsoft/agent-framework#1222",
+            "microsoft/agent-framework#1232",
+            "microsoft/agent-framework#1241",
+            "microsoft/agent-framework#1295",
+            "microsoft/agent-framework#1318",
+            "microsoft/agent-framework#1331",
+            "microsoft/agent-framework#1336",
+            "microsoft/agent-framework#1453",
+            "microsoft/agent-framework#1563",
+            "microsoft/agent-framework#1564",
+            "microsoft/agent-framework#1576",
+            "microsoft/agent-framework#1725",
+            "microsoft/agent-framework#1760",
+            "microsoft/agent-framework#1876",
+            "microsoft/agent-framework#2213",
+            "microsoft/agent-framework#2261",
+            "microsoft/agent-framework#2386",
+            "microsoft/agent-framework#2545",
+            "microsoft/agent-framework#2562",
+            "microsoft/agent-framework#2570",
+            "microsoft/agent-framework#2655",
+            "microsoft/agent-framework#2716",
+            "microsoft/agent-framework#2718",
+            "microsoft/agent-framework#2891",
+            "microsoft/agent-framework#3286",
+            "microsoft/agent-framework#3460",
+            "microsoft/agent-framework#3502",
+            "microsoft/agent-framework#3507",
+            "microsoft/agent-framework#3766",
+            "microsoft/agent-framework#3849",
+            "microsoft/agent-framework#3855",
+            "microsoft/agent-framework#3950",
+            "microsoft/agent-framework#4095",
+            "microsoft/agent-framework#4278",
+            "microsoft/agent-framework#4299",
+            "microsoft/agent-framework#4303",
+            "microsoft/agent-framework#4304",
+            "microsoft/agent-framework#4305",
+            "microsoft/agent-framework#4499",
+            "microsoft/agent-framework#5173"
+          ],
+          "children": {
+            "Unhandled Errors": {
+              "count": 10,
+              "issues": [
+                "microsoft/agent-framework#1024",
+                "microsoft/agent-framework#1176",
+                "microsoft/agent-framework#1318",
+                "microsoft/agent-framework#1563",
+                "microsoft/agent-framework#1576",
+                "microsoft/agent-framework#2545",
+                "microsoft/agent-framework#2891",
+                "microsoft/agent-framework#3502",
+                "microsoft/agent-framework#4304",
+                "microsoft/agent-framework#4305"
+              ],
+              "children": {}
+            },
+            "Tool Call Errors": {
+              "count": 2,
+              "issues": [
+                "microsoft/agent-framework#3286",
+                "microsoft/agent-framework#3855"
+              ],
+              "children": {}
+            },
+            "Incorrect Output": {
+              "count": 10,
+              "issues": [
+                "microsoft/agent-framework#1241",
+                "microsoft/agent-framework#1564",
+                "microsoft/agent-framework#1725",
+                "microsoft/agent-framework#2386",
+                "microsoft/agent-framework#2562",
+                "microsoft/agent-framework#2570",
+                "microsoft/agent-framework#2655",
+                "microsoft/agent-framework#2716",
+                "microsoft/agent-framework#3507",
+                "microsoft/agent-framework#4299"
+              ],
+              "children": {}
+            },
+            "Output Completeness": {
+              "count": 2,
+              "issues": [
+                "microsoft/agent-framework#1876",
+                "microsoft/agent-framework#3766"
+              ],
+              "children": {}
+            },
+            "Silent Failures": {
+              "count": 14,
+              "issues": [
+                "microsoft/agent-framework#1232",
+                "microsoft/agent-framework#1331",
+                "microsoft/agent-framework#1336",
+                "microsoft/agent-framework#1453",
+                "microsoft/agent-framework#2213",
+                "microsoft/agent-framework#2261",
+                "microsoft/agent-framework#2718",
+                "microsoft/agent-framework#3460",
+                "microsoft/agent-framework#3950",
+                "microsoft/agent-framework#4095",
+                "microsoft/agent-framework#4278",
+                "microsoft/agent-framework#4303",
+                "microsoft/agent-framework#4499",
+                "microsoft/agent-framework#5173"
+              ],
+              "children": {}
+            },
+            "Context Loss": {
+              "count": 1,
+              "issues": [
+                "microsoft/agent-framework#465"
+              ],
+              "children": {}
+            },
+            "State Corruption": {
+              "count": 2,
+              "issues": [
+                "microsoft/agent-framework#1295",
+                "microsoft/agent-framework#1760"
+              ],
+              "children": {}
+            },
+            "Execution Loops": {
+              "count": 1,
+              "issues": [
+                "microsoft/agent-framework#3849"
+              ],
+              "children": {}
+            },
+            "System Unresponsiveness": {
+              "count": 1,
+              "issues": [
+                "microsoft/agent-framework#1222"
+              ],
+              "children": {}
+            }
+          }
+        },
+        "Lifecycle Stages": {
+          "count": 43,
+          "issues": [
+            "microsoft/agent-framework#465",
+            "microsoft/agent-framework#1024",
+            "microsoft/agent-framework#1176",
+            "microsoft/agent-framework#1222",
+            "microsoft/agent-framework#1232",
+            "microsoft/agent-framework#1241",
+            "microsoft/agent-framework#1295",
+            "microsoft/agent-framework#1318",
+            "microsoft/agent-framework#1331",
+            "microsoft/agent-framework#1336",
+            "microsoft/agent-framework#1453",
+            "microsoft/agent-framework#1563",
+            "microsoft/agent-framework#1564",
+            "microsoft/agent-framework#1576",
+            "microsoft/agent-framework#1725",
+            "microsoft/agent-framework#1760",
+            "microsoft/agent-framework#1876",
+            "microsoft/agent-framework#2213",
+            "microsoft/agent-framework#2261",
+            "microsoft/agent-framework#2386",
+            "microsoft/agent-framework#2545",
+            "microsoft/agent-framework#2562",
+            "microsoft/agent-framework#2570",
+            "microsoft/agent-framework#2655",
+            "microsoft/agent-framework#2716",
+            "microsoft/agent-framework#2718",
+            "microsoft/agent-framework#2891",
+            "microsoft/agent-framework#3286",
+            "microsoft/agent-framework#3460",
+            "microsoft/agent-framework#3502",
+            "microsoft/agent-framework#3507",
+            "microsoft/agent-framework#3766",
+            "microsoft/agent-framework#3849",
+            "microsoft/agent-framework#3855",
+            "microsoft/agent-framework#3950",
+            "microsoft/agent-framework#4095",
+            "microsoft/agent-framework#4278",
+            "microsoft/agent-framework#4299",
+            "microsoft/agent-framework#4303",
+            "microsoft/agent-framework#4304",
+            "microsoft/agent-framework#4305",
+            "microsoft/agent-framework#4499",
+            "microsoft/agent-framework#5173"
+          ],
+          "children": {
+            "Initialization": {
+              "count": 11,
+              "issues": [
+                "microsoft/agent-framework#465",
+                "microsoft/agent-framework#1024",
+                "microsoft/agent-framework#1318",
+                "microsoft/agent-framework#1453",
+                "microsoft/agent-framework#1725",
+                "microsoft/agent-framework#1876",
+                "microsoft/agent-framework#2386",
+                "microsoft/agent-framework#2570",
+                "microsoft/agent-framework#4278",
+                "microsoft/agent-framework#4299",
+                "microsoft/agent-framework#4303"
+              ],
+              "children": {
+                "Config or Params": {
+                  "count": 7,
+                  "issues": [
+                    "microsoft/agent-framework#1024",
+                    "microsoft/agent-framework#1318",
+                    "microsoft/agent-framework#1725",
+                    "microsoft/agent-framework#2386",
+                    "microsoft/agent-framework#2570",
+                    "microsoft/agent-framework#4278",
+                    "microsoft/agent-framework#4299"
+                  ]
+                },
+                "Resource Loading": {
+                  "count": 3,
+                  "issues": [
+                    "microsoft/agent-framework#1453",
+                    "microsoft/agent-framework#1876",
+                    "microsoft/agent-framework#4303"
+                  ]
+                },
+                "State Restoration": {
+                  "count": 1,
+                  "issues": [
+                    "microsoft/agent-framework#465"
+                  ]
+                }
+              }
+            },
+            "Tool Invocation": {
+              "count": 9,
+              "issues": [
+                "microsoft/agent-framework#1176",
+                "microsoft/agent-framework#1564",
+                "microsoft/agent-framework#2891",
+                "microsoft/agent-framework#3286",
+                "microsoft/agent-framework#3502",
+                "microsoft/agent-framework#3507",
+                "microsoft/agent-framework#3855",
+                "microsoft/agent-framework#4304",
+                "microsoft/agent-framework#4305"
+              ],
+              "children": {
+                "Tool Discovery": {
+                  "count": 2,
+                  "issues": [
+                    "microsoft/agent-framework#1176",
+                    "microsoft/agent-framework#3855"
+                  ]
+                },
+                "Argument Construction": {
+                  "count": 5,
+                  "issues": [
+                    "microsoft/agent-framework#2891",
+                    "microsoft/agent-framework#3286",
+                    "microsoft/agent-framework#3502",
+                    "microsoft/agent-framework#3507",
+                    "microsoft/agent-framework#4304"
+                  ]
+                },
+                "Result Parsing": {
+                  "count": 2,
+                  "issues": [
+                    "microsoft/agent-framework#1564",
+                    "microsoft/agent-framework#4305"
+                  ]
+                }
+              }
+            },
+            "Execution": {
+              "count": 18,
+              "issues": [
+                "microsoft/agent-framework#1222",
+                "microsoft/agent-framework#1295",
+                "microsoft/agent-framework#1331",
+                "microsoft/agent-framework#1336",
+                "microsoft/agent-framework#1563",
+                "microsoft/agent-framework#1576",
+                "microsoft/agent-framework#1760",
+                "microsoft/agent-framework#2213",
+                "microsoft/agent-framework#2261",
+                "microsoft/agent-framework#2545",
+                "microsoft/agent-framework#2562",
+                "microsoft/agent-framework#2655",
+                "microsoft/agent-framework#2716",
+                "microsoft/agent-framework#2718",
+                "microsoft/agent-framework#3460",
+                "microsoft/agent-framework#3849",
+                "microsoft/agent-framework#3950",
+                "microsoft/agent-framework#4095"
+              ],
+              "children": {
+                "Orchestration Error": {
+                  "count": 6,
+                  "issues": [
+                    "microsoft/agent-framework#1222",
+                    "microsoft/agent-framework#1576",
+                    "microsoft/agent-framework#2261",
+                    "microsoft/agent-framework#2545",
+                    "microsoft/agent-framework#2655",
+                    "microsoft/agent-framework#2716"
+                  ]
+                },
+                "Streaming Failure": {
+                  "count": 8,
+                  "issues": [
+                    "microsoft/agent-framework#1295",
+                    "microsoft/agent-framework#1336",
+                    "microsoft/agent-framework#1563",
+                    "microsoft/agent-framework#1760",
+                    "microsoft/agent-framework#2213",
+                    "microsoft/agent-framework#2718",
+                    "microsoft/agent-framework#3849",
+                    "microsoft/agent-framework#3950"
+                  ]
+                },
+                "Output Integrity": {
+                  "count": 4,
+                  "issues": [
+                    "microsoft/agent-framework#1331",
+                    "microsoft/agent-framework#2562",
+                    "microsoft/agent-framework#3460",
+                    "microsoft/agent-framework#4095"
+                  ]
+                }
+              }
+            },
+            "Multi-Agent Coordination": {
+              "count": 4,
+              "issues": [
+                "microsoft/agent-framework#1241",
+                "microsoft/agent-framework#3766",
+                "microsoft/agent-framework#4499",
+                "microsoft/agent-framework#5173"
+              ],
+              "children": {
+                "Agent Graph Assembly": {
+                  "count": 1,
+                  "issues": [
+                    "microsoft/agent-framework#5173"
+                  ]
+                },
+                "Shared Context": {
+                  "count": 2,
+                  "issues": [
+                    "microsoft/agent-framework#1241",
+                    "microsoft/agent-framework#3766"
+                  ]
+                },
+                "Handoff Policy": {
+                  "count": 1,
+                  "issues": [
+                    "microsoft/agent-framework#4499"
+                  ]
+                }
+              }
+            },
+            "Output Validation": {
+              "count": 1,
+              "issues": [
+                "microsoft/agent-framework#1232"
+              ],
+              "children": {
+                "Data Fidelity": {
+                  "count": 1,
+                  "issues": [
+                    "microsoft/agent-framework#1232"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      "microsoft/autogen": {
+        "count": 10,
+        "issues": [
+          "microsoft/autogen#663",
+          "microsoft/autogen#802",
+          "microsoft/autogen#984",
+          "microsoft/autogen#1238",
+          "microsoft/autogen#1440",
+          "microsoft/autogen#1553",
+          "microsoft/autogen#2643",
+          "microsoft/autogen#3247",
+          "microsoft/autogen#3408",
+          "microsoft/autogen#5736"
+        ],
+        "Root Causes": {
+          "count": 10,
+          "issues": [
+            "microsoft/autogen#663",
+            "microsoft/autogen#802",
+            "microsoft/autogen#984",
+            "microsoft/autogen#1238",
+            "microsoft/autogen#1440",
+            "microsoft/autogen#1553",
+            "microsoft/autogen#2643",
+            "microsoft/autogen#3247",
+            "microsoft/autogen#3408",
+            "microsoft/autogen#5736"
+          ],
+          "children": {
+            "Output Constraints": {
+              "count": 1,
+              "issues": [
+                "microsoft/autogen#663"
+              ],
+              "children": {}
+            },
+            "Tool Schema": {
+              "count": 2,
+              "issues": [
+                "microsoft/autogen#3247",
+                "microsoft/autogen#5736"
+              ],
+              "children": {}
+            },
+            "Agent Termination": {
+              "count": 1,
+              "issues": [
+                "microsoft/autogen#802"
+              ],
+              "children": {}
+            },
+            "Agent Handoff": {
+              "count": 5,
+              "issues": [
+                "microsoft/autogen#1238",
+                "microsoft/autogen#1440",
+                "microsoft/autogen#1553",
+                "microsoft/autogen#2643",
+                "microsoft/autogen#3408"
+              ],
+              "children": {}
+            },
+            "Data Access": {
+              "count": 1,
+              "issues": [
+                "microsoft/autogen#984"
+              ],
+              "children": {}
+            }
+          }
+        },
+        "Manifestations": {
+          "count": 10,
+          "issues": [
+            "microsoft/autogen#663",
+            "microsoft/autogen#802",
+            "microsoft/autogen#984",
+            "microsoft/autogen#1238",
+            "microsoft/autogen#1440",
+            "microsoft/autogen#1553",
+            "microsoft/autogen#2643",
+            "microsoft/autogen#3247",
+            "microsoft/autogen#3408",
+            "microsoft/autogen#5736"
+          ],
+          "children": {
+            "Unhandled Errors": {
+              "count": 5,
+              "issues": [
+                "microsoft/autogen#984",
+                "microsoft/autogen#1440",
+                "microsoft/autogen#2643",
+                "microsoft/autogen#3247",
+                "microsoft/autogen#3408"
+              ],
+              "children": {}
+            },
+            "Tool Call Errors": {
+              "count": 3,
+              "issues": [
+                "microsoft/autogen#1238",
+                "microsoft/autogen#1553",
+                "microsoft/autogen#5736"
+              ],
+              "children": {}
+            },
+            "Wrong Agent": {
+              "count": 2,
+              "issues": [
+                "microsoft/autogen#663",
+                "microsoft/autogen#802"
+              ],
+              "children": {}
+            }
+          }
+        },
+        "Lifecycle Stages": {
+          "count": 10,
+          "issues": [
+            "microsoft/autogen#663",
+            "microsoft/autogen#802",
+            "microsoft/autogen#984",
+            "microsoft/autogen#1238",
+            "microsoft/autogen#1440",
+            "microsoft/autogen#1553",
+            "microsoft/autogen#2643",
+            "microsoft/autogen#3247",
+            "microsoft/autogen#3408",
+            "microsoft/autogen#5736"
+          ],
+          "children": {
+            "Initialization": {
+              "count": 1,
+              "issues": [
+                "microsoft/autogen#3408"
+              ],
+              "children": {
+                "State Restoration": {
+                  "count": 1,
+                  "issues": [
+                    "microsoft/autogen#3408"
+                  ]
+                }
+              }
+            },
+            "Planning": {
+              "count": 1,
+              "issues": [
+                "microsoft/autogen#663"
+              ],
+              "children": {
+                "Agent Routing": {
+                  "count": 1,
+                  "issues": [
+                    "microsoft/autogen#663"
+                  ]
+                }
+              }
+            },
+            "Tool Invocation": {
+              "count": 5,
+              "issues": [
+                "microsoft/autogen#1238",
+                "microsoft/autogen#1440",
+                "microsoft/autogen#1553",
+                "microsoft/autogen#3247",
+                "microsoft/autogen#5736"
+              ],
+              "children": {
+                "Argument Construction": {
+                  "count": 3,
+                  "issues": [
+                    "microsoft/autogen#1440",
+                    "microsoft/autogen#3247",
+                    "microsoft/autogen#5736"
+                  ]
+                },
+                "Result Parsing": {
+                  "count": 2,
+                  "issues": [
+                    "microsoft/autogen#1238",
+                    "microsoft/autogen#1553"
+                  ]
+                }
+              }
+            },
+            "Execution": {
+              "count": 1,
+              "issues": [
+                "microsoft/autogen#984"
+              ],
+              "children": {
+                "Response Postprocessing": {
+                  "count": 1,
+                  "issues": [
+                    "microsoft/autogen#984"
+                  ]
+                }
+              }
+            },
+            "Multi-Agent Coordination": {
+              "count": 1,
+              "issues": [
+                "microsoft/autogen#2643"
+              ],
+              "children": {
+                "Agent Graph Assembly": {
+                  "count": 1,
+                  "issues": [
+                    "microsoft/autogen#2643"
+                  ]
+                }
+              }
+            },
+            "Termination": {
+              "count": 1,
+              "issues": [
+                "microsoft/autogen#802"
+              ],
+              "children": {
+                "Handoff on Exit": {
+                  "count": 1,
+                  "issues": [
+                    "microsoft/autogen#802"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      "microsoft/semantic-kernel": {
+        "count": 43,
+        "issues": [
+          "microsoft/semantic-kernel#5449",
+          "microsoft/semantic-kernel#5485",
+          "microsoft/semantic-kernel#5513",
+          "microsoft/semantic-kernel#6036",
+          "microsoft/semantic-kernel#6040",
+          "microsoft/semantic-kernel#6922",
+          "microsoft/semantic-kernel#7075",
+          "microsoft/semantic-kernel#7183",
+          "microsoft/semantic-kernel#7321",
+          "microsoft/semantic-kernel#7414",
+          "microsoft/semantic-kernel#8677",
+          "microsoft/semantic-kernel#9233",
+          "microsoft/semantic-kernel#9245",
+          "microsoft/semantic-kernel#9340",
+          "microsoft/semantic-kernel#9352",
+          "microsoft/semantic-kernel#9364",
+          "microsoft/semantic-kernel#9579",
+          "microsoft/semantic-kernel#9638",
+          "microsoft/semantic-kernel#9672",
+          "microsoft/semantic-kernel#9673",
+          "microsoft/semantic-kernel#9723",
+          "microsoft/semantic-kernel#10141",
+          "microsoft/semantic-kernel#10162",
+          "microsoft/semantic-kernel#10317",
+          "microsoft/semantic-kernel#10375",
+          "microsoft/semantic-kernel#11393",
+          "microsoft/semantic-kernel#11588",
+          "microsoft/semantic-kernel#11847",
+          "microsoft/semantic-kernel#11998",
+          "microsoft/semantic-kernel#11999",
+          "microsoft/semantic-kernel#12007",
+          "microsoft/semantic-kernel#12296",
+          "microsoft/semantic-kernel#12411",
+          "microsoft/semantic-kernel#12422",
+          "microsoft/semantic-kernel#12435",
+          "microsoft/semantic-kernel#12449",
+          "microsoft/semantic-kernel#12746",
+          "microsoft/semantic-kernel#12770",
+          "microsoft/semantic-kernel#12775",
+          "microsoft/semantic-kernel#12802",
+          "microsoft/semantic-kernel#12848",
+          "microsoft/semantic-kernel#13053",
+          "microsoft/semantic-kernel#13149"
+        ],
+        "Root Causes": {
+          "count": 43,
+          "issues": [
+            "microsoft/semantic-kernel#5449",
+            "microsoft/semantic-kernel#5485",
+            "microsoft/semantic-kernel#5513",
+            "microsoft/semantic-kernel#6036",
+            "microsoft/semantic-kernel#6040",
+            "microsoft/semantic-kernel#6922",
+            "microsoft/semantic-kernel#7075",
+            "microsoft/semantic-kernel#7183",
+            "microsoft/semantic-kernel#7321",
+            "microsoft/semantic-kernel#7414",
+            "microsoft/semantic-kernel#8677",
+            "microsoft/semantic-kernel#9233",
+            "microsoft/semantic-kernel#9245",
+            "microsoft/semantic-kernel#9340",
+            "microsoft/semantic-kernel#9352",
+            "microsoft/semantic-kernel#9364",
+            "microsoft/semantic-kernel#9579",
+            "microsoft/semantic-kernel#9638",
+            "microsoft/semantic-kernel#9672",
+            "microsoft/semantic-kernel#9673",
+            "microsoft/semantic-kernel#9723",
+            "microsoft/semantic-kernel#10141",
+            "microsoft/semantic-kernel#10162",
+            "microsoft/semantic-kernel#10317",
+            "microsoft/semantic-kernel#10375",
+            "microsoft/semantic-kernel#11393",
+            "microsoft/semantic-kernel#11588",
+            "microsoft/semantic-kernel#11847",
+            "microsoft/semantic-kernel#11998",
+            "microsoft/semantic-kernel#11999",
+            "microsoft/semantic-kernel#12007",
+            "microsoft/semantic-kernel#12296",
+            "microsoft/semantic-kernel#12411",
+            "microsoft/semantic-kernel#12422",
+            "microsoft/semantic-kernel#12435",
+            "microsoft/semantic-kernel#12449",
+            "microsoft/semantic-kernel#12746",
+            "microsoft/semantic-kernel#12770",
+            "microsoft/semantic-kernel#12775",
+            "microsoft/semantic-kernel#12802",
+            "microsoft/semantic-kernel#12848",
+            "microsoft/semantic-kernel#13053",
+            "microsoft/semantic-kernel#13149"
+          ],
+          "children": {
+            "Output Constraints": {
+              "count": 1,
+              "issues": [
+                "microsoft/semantic-kernel#6040"
+              ],
+              "children": {}
+            },
+            "Tool Schema": {
+              "count": 6,
+              "issues": [
+                "microsoft/semantic-kernel#5485",
+                "microsoft/semantic-kernel#7414",
+                "microsoft/semantic-kernel#9245",
+                "microsoft/semantic-kernel#10317",
+                "microsoft/semantic-kernel#10375",
+                "microsoft/semantic-kernel#11588"
+              ],
+              "children": {}
+            },
+            "Agent Termination": {
+              "count": 1,
+              "issues": [
+                "microsoft/semantic-kernel#9364"
+              ],
+              "children": {}
+            },
+            "Output Pipeline": {
+              "count": 5,
+              "issues": [
+                "microsoft/semantic-kernel#6036",
+                "microsoft/semantic-kernel#7183",
+                "microsoft/semantic-kernel#8677",
+                "microsoft/semantic-kernel#9233",
+                "microsoft/semantic-kernel#9352"
+              ],
+              "children": {}
+            },
+            "Agent Handoff": {
+              "count": 6,
+              "issues": [
+                "microsoft/semantic-kernel#5513",
+                "microsoft/semantic-kernel#9673",
+                "microsoft/semantic-kernel#10162",
+                "microsoft/semantic-kernel#12770",
+                "microsoft/semantic-kernel#12775",
+                "microsoft/semantic-kernel#13053"
+              ],
+              "children": {}
+            },
+            "State Management": {
+              "count": 4,
+              "issues": [
+                "microsoft/semantic-kernel#7321",
+                "microsoft/semantic-kernel#9638",
+                "microsoft/semantic-kernel#12435",
+                "microsoft/semantic-kernel#12848"
+              ],
+              "children": {}
+            },
+            "Branch Logic": {
+              "count": 9,
+              "issues": [
+                "microsoft/semantic-kernel#5449",
+                "microsoft/semantic-kernel#7075",
+                "microsoft/semantic-kernel#9672",
+                "microsoft/semantic-kernel#9723",
+                "microsoft/semantic-kernel#11847",
+                "microsoft/semantic-kernel#12296",
+                "microsoft/semantic-kernel#12411",
+                "microsoft/semantic-kernel#12449",
+                "microsoft/semantic-kernel#12802"
+              ],
+              "children": {}
+            },
+            "Execution Order": {
+              "count": 4,
+              "issues": [
+                "microsoft/semantic-kernel#10141",
+                "microsoft/semantic-kernel#11998",
+                "microsoft/semantic-kernel#11999",
+                "microsoft/semantic-kernel#12007"
+              ],
+              "children": {}
+            },
+            "Data Access": {
+              "count": 1,
+              "issues": [
+                "microsoft/semantic-kernel#12746"
+              ],
+              "children": {}
+            },
+            "API Call": {
+              "count": 2,
+              "issues": [
+                "microsoft/semantic-kernel#6922",
+                "microsoft/semantic-kernel#11393"
+              ],
+              "children": {}
+            },
+            "Validation": {
+              "count": 1,
+              "issues": [
+                "microsoft/semantic-kernel#9340"
+              ],
+              "children": {}
+            },
+            "Error Handling": {
+              "count": 2,
+              "issues": [
+                "microsoft/semantic-kernel#9579",
+                "microsoft/semantic-kernel#13149"
+              ],
+              "children": {}
+            },
+            "Configuration": {
+              "count": 1,
+              "issues": [
+                "microsoft/semantic-kernel#12422"
+              ],
+              "children": {}
+            }
+          }
+        },
+        "Manifestations": {
+          "count": 43,
+          "issues": [
+            "microsoft/semantic-kernel#5449",
+            "microsoft/semantic-kernel#5485",
+            "microsoft/semantic-kernel#5513",
+            "microsoft/semantic-kernel#6036",
+            "microsoft/semantic-kernel#6040",
+            "microsoft/semantic-kernel#6922",
+            "microsoft/semantic-kernel#7075",
+            "microsoft/semantic-kernel#7183",
+            "microsoft/semantic-kernel#7321",
+            "microsoft/semantic-kernel#7414",
+            "microsoft/semantic-kernel#8677",
+            "microsoft/semantic-kernel#9233",
+            "microsoft/semantic-kernel#9245",
+            "microsoft/semantic-kernel#9340",
+            "microsoft/semantic-kernel#9352",
+            "microsoft/semantic-kernel#9364",
+            "microsoft/semantic-kernel#9579",
+            "microsoft/semantic-kernel#9638",
+            "microsoft/semantic-kernel#9672",
+            "microsoft/semantic-kernel#9673",
+            "microsoft/semantic-kernel#9723",
+            "microsoft/semantic-kernel#10141",
+            "microsoft/semantic-kernel#10162",
+            "microsoft/semantic-kernel#10317",
+            "microsoft/semantic-kernel#10375",
+            "microsoft/semantic-kernel#11393",
+            "microsoft/semantic-kernel#11588",
+            "microsoft/semantic-kernel#11847",
+            "microsoft/semantic-kernel#11998",
+            "microsoft/semantic-kernel#11999",
+            "microsoft/semantic-kernel#12007",
+            "microsoft/semantic-kernel#12296",
+            "microsoft/semantic-kernel#12411",
+            "microsoft/semantic-kernel#12422",
+            "microsoft/semantic-kernel#12435",
+            "microsoft/semantic-kernel#12449",
+            "microsoft/semantic-kernel#12746",
+            "microsoft/semantic-kernel#12770",
+            "microsoft/semantic-kernel#12775",
+            "microsoft/semantic-kernel#12802",
+            "microsoft/semantic-kernel#12848",
+            "microsoft/semantic-kernel#13053",
+            "microsoft/semantic-kernel#13149"
+          ],
+          "children": {
+            "Unhandled Errors": {
+              "count": 15,
+              "issues": [
+                "microsoft/semantic-kernel#5485",
+                "microsoft/semantic-kernel#5513",
+                "microsoft/semantic-kernel#6040",
+                "microsoft/semantic-kernel#7414",
+                "microsoft/semantic-kernel#9245",
+                "microsoft/semantic-kernel#9340",
+                "microsoft/semantic-kernel#9638",
+                "microsoft/semantic-kernel#9723",
+                "microsoft/semantic-kernel#10317",
+                "microsoft/semantic-kernel#10375",
+                "microsoft/semantic-kernel#12296",
+                "microsoft/semantic-kernel#12422",
+                "microsoft/semantic-kernel#12435",
+                "microsoft/semantic-kernel#12746",
+                "microsoft/semantic-kernel#12802"
+              ],
+              "children": {}
+            },
+            "Tool Call Errors": {
+              "count": 1,
+              "issues": [
+                "microsoft/semantic-kernel#10141"
+              ],
+              "children": {}
+            },
+            "Incorrect Output": {
+              "count": 8,
+              "issues": [
+                "microsoft/semantic-kernel#7075",
+                "microsoft/semantic-kernel#7321",
+                "microsoft/semantic-kernel#10162",
+                "microsoft/semantic-kernel#11588",
+                "microsoft/semantic-kernel#11998",
+                "microsoft/semantic-kernel#11999",
+                "microsoft/semantic-kernel#12007",
+                "microsoft/semantic-kernel#12775"
+              ],
+              "children": {}
+            },
+            "Output Completeness": {
+              "count": 3,
+              "issues": [
+                "microsoft/semantic-kernel#7183",
+                "microsoft/semantic-kernel#9233",
+                "microsoft/semantic-kernel#12848"
+              ],
+              "children": {}
+            },
+            "Silent Failures": {
+              "count": 10,
+              "issues": [
+                "microsoft/semantic-kernel#6036",
+                "microsoft/semantic-kernel#6922",
+                "microsoft/semantic-kernel#8677",
+                "microsoft/semantic-kernel#9352",
+                "microsoft/semantic-kernel#9673",
+                "microsoft/semantic-kernel#11393",
+                "microsoft/semantic-kernel#11847",
+                "microsoft/semantic-kernel#12411",
+                "microsoft/semantic-kernel#12770",
+                "microsoft/semantic-kernel#13053"
+              ],
+              "children": {}
+            },
+            "Execution Loops": {
+              "count": 3,
+              "issues": [
+                "microsoft/semantic-kernel#9364",
+                "microsoft/semantic-kernel#9579",
+                "microsoft/semantic-kernel#9672"
+              ],
+              "children": {}
+            },
+            "System Unresponsiveness": {
+              "count": 3,
+              "issues": [
+                "microsoft/semantic-kernel#5449",
+                "microsoft/semantic-kernel#12449",
+                "microsoft/semantic-kernel#13149"
+              ],
+              "children": {}
+            }
+          }
+        },
+        "Lifecycle Stages": {
+          "count": 43,
+          "issues": [
+            "microsoft/semantic-kernel#5449",
+            "microsoft/semantic-kernel#5485",
+            "microsoft/semantic-kernel#5513",
+            "microsoft/semantic-kernel#6036",
+            "microsoft/semantic-kernel#6040",
+            "microsoft/semantic-kernel#6922",
+            "microsoft/semantic-kernel#7075",
+            "microsoft/semantic-kernel#7183",
+            "microsoft/semantic-kernel#7321",
+            "microsoft/semantic-kernel#7414",
+            "microsoft/semantic-kernel#8677",
+            "microsoft/semantic-kernel#9233",
+            "microsoft/semantic-kernel#9245",
+            "microsoft/semantic-kernel#9340",
+            "microsoft/semantic-kernel#9352",
+            "microsoft/semantic-kernel#9364",
+            "microsoft/semantic-kernel#9579",
+            "microsoft/semantic-kernel#9638",
+            "microsoft/semantic-kernel#9672",
+            "microsoft/semantic-kernel#9673",
+            "microsoft/semantic-kernel#9723",
+            "microsoft/semantic-kernel#10141",
+            "microsoft/semantic-kernel#10162",
+            "microsoft/semantic-kernel#10317",
+            "microsoft/semantic-kernel#10375",
+            "microsoft/semantic-kernel#11393",
+            "microsoft/semantic-kernel#11588",
+            "microsoft/semantic-kernel#11847",
+            "microsoft/semantic-kernel#11998",
+            "microsoft/semantic-kernel#11999",
+            "microsoft/semantic-kernel#12007",
+            "microsoft/semantic-kernel#12296",
+            "microsoft/semantic-kernel#12411",
+            "microsoft/semantic-kernel#12422",
+            "microsoft/semantic-kernel#12435",
+            "microsoft/semantic-kernel#12449",
+            "microsoft/semantic-kernel#12746",
+            "microsoft/semantic-kernel#12770",
+            "microsoft/semantic-kernel#12775",
+            "microsoft/semantic-kernel#12802",
+            "microsoft/semantic-kernel#12848",
+            "microsoft/semantic-kernel#13053",
+            "microsoft/semantic-kernel#13149"
+          ],
+          "children": {
+            "Initialization": {
+              "count": 6,
+              "issues": [
+                "microsoft/semantic-kernel#5513",
+                "microsoft/semantic-kernel#9340",
+                "microsoft/semantic-kernel#10162",
+                "microsoft/semantic-kernel#11588",
+                "microsoft/semantic-kernel#12770",
+                "microsoft/semantic-kernel#12802"
+              ],
+              "children": {
+                "Config or Params": {
+                  "count": 4,
+                  "issues": [
+                    "microsoft/semantic-kernel#5513",
+                    "microsoft/semantic-kernel#9340",
+                    "microsoft/semantic-kernel#10162",
+                    "microsoft/semantic-kernel#12770"
+                  ]
+                },
+                "Resource Loading": {
+                  "count": 1,
+                  "issues": [
+                    "microsoft/semantic-kernel#11588"
+                  ]
+                },
+                "State Restoration": {
+                  "count": 1,
+                  "issues": [
+                    "microsoft/semantic-kernel#12802"
+                  ]
+                }
+              }
+            },
+            "Planning": {
+              "count": 1,
+              "issues": [
+                "microsoft/semantic-kernel#6040"
+              ],
+              "children": {
+                "Agent Routing": {
+                  "count": 1,
+                  "issues": [
+                    "microsoft/semantic-kernel#6040"
+                  ]
+                }
+              }
+            },
+            "Tool Invocation": {
+              "count": 11,
+              "issues": [
+                "microsoft/semantic-kernel#5485",
+                "microsoft/semantic-kernel#6922",
+                "microsoft/semantic-kernel#9245",
+                "microsoft/semantic-kernel#9673",
+                "microsoft/semantic-kernel#10375",
+                "microsoft/semantic-kernel#12296",
+                "microsoft/semantic-kernel#12422",
+                "microsoft/semantic-kernel#12746",
+                "microsoft/semantic-kernel#12775",
+                "microsoft/semantic-kernel#12848",
+                "microsoft/semantic-kernel#13053"
+              ],
+              "children": {
+                "Tool Discovery": {
+                  "count": 1,
+                  "issues": [
+                    "microsoft/semantic-kernel#12775"
+                  ]
+                },
+                "Argument Construction": {
+                  "count": 4,
+                  "issues": [
+                    "microsoft/semantic-kernel#5485",
+                    "microsoft/semantic-kernel#10375",
+                    "microsoft/semantic-kernel#12848",
+                    "microsoft/semantic-kernel#13053"
+                  ]
+                },
+                "Result Parsing": {
+                  "count": 6,
+                  "issues": [
+                    "microsoft/semantic-kernel#6922",
+                    "microsoft/semantic-kernel#9245",
+                    "microsoft/semantic-kernel#9673",
+                    "microsoft/semantic-kernel#12296",
+                    "microsoft/semantic-kernel#12422",
+                    "microsoft/semantic-kernel#12746"
+                  ]
+                }
+              }
+            },
+            "Execution": {
+              "count": 21,
+              "issues": [
+                "microsoft/semantic-kernel#5449",
+                "microsoft/semantic-kernel#6036",
+                "microsoft/semantic-kernel#7075",
+                "microsoft/semantic-kernel#7321",
+                "microsoft/semantic-kernel#8677",
+                "microsoft/semantic-kernel#9233",
+                "microsoft/semantic-kernel#9352",
+                "microsoft/semantic-kernel#9364",
+                "microsoft/semantic-kernel#9638",
+                "microsoft/semantic-kernel#9672",
+                "microsoft/semantic-kernel#9723",
+                "microsoft/semantic-kernel#10141",
+                "microsoft/semantic-kernel#11393",
+                "microsoft/semantic-kernel#11847",
+                "microsoft/semantic-kernel#11998",
+                "microsoft/semantic-kernel#11999",
+                "microsoft/semantic-kernel#12007",
+                "microsoft/semantic-kernel#12411",
+                "microsoft/semantic-kernel#12435",
+                "microsoft/semantic-kernel#12449",
+                "microsoft/semantic-kernel#13149"
+              ],
+              "children": {
+                "Orchestration Error": {
+                  "count": 10,
+                  "issues": [
+                    "microsoft/semantic-kernel#5449",
+                    "microsoft/semantic-kernel#7075",
+                    "microsoft/semantic-kernel#7321",
+                    "microsoft/semantic-kernel#9364",
+                    "microsoft/semantic-kernel#9638",
+                    "microsoft/semantic-kernel#9672",
+                    "microsoft/semantic-kernel#10141",
+                    "microsoft/semantic-kernel#11393",
+                    "microsoft/semantic-kernel#11998",
+                    "microsoft/semantic-kernel#13149"
+                  ]
+                },
+                "Streaming Failure": {
+                  "count": 9,
+                  "issues": [
+                    "microsoft/semantic-kernel#8677",
+                    "microsoft/semantic-kernel#9233",
+                    "microsoft/semantic-kernel#9352",
+                    "microsoft/semantic-kernel#9723",
+                    "microsoft/semantic-kernel#11847",
+                    "microsoft/semantic-kernel#11999",
+                    "microsoft/semantic-kernel#12007",
+                    "microsoft/semantic-kernel#12411",
+                    "microsoft/semantic-kernel#12449"
+                  ]
+                },
+                "Output Integrity": {
+                  "count": 2,
+                  "issues": [
+                    "microsoft/semantic-kernel#6036",
+                    "microsoft/semantic-kernel#12435"
+                  ]
+                }
+              }
+            },
+            "Multi-Agent Coordination": {
+              "count": 3,
+              "issues": [
+                "microsoft/semantic-kernel#7183",
+                "microsoft/semantic-kernel#7414",
+                "microsoft/semantic-kernel#10317"
+              ],
+              "children": {
+                "Handoff Policy": {
+                  "count": 3,
+                  "issues": [
+                    "microsoft/semantic-kernel#7183",
+                    "microsoft/semantic-kernel#7414",
+                    "microsoft/semantic-kernel#10317"
+                  ]
+                }
+              }
+            },
+            "Feedback & Recovery": {
+              "count": 1,
+              "issues": [
+                "microsoft/semantic-kernel#9579"
+              ],
+              "children": {
+                "Retry Failure": {
+                  "count": 1,
+                  "issues": [
+                    "microsoft/semantic-kernel#9579"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
