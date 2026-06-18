@@ -5,6 +5,8 @@ Outputs:
   <output>/sankey_causal_flow.pdf        Sankey in configurable layer order
   <output>/heatmap_rc_manifest.pdf       Root Cause × Manifest co-occurrence
   <output>/heatmap_stage_rc_manifest.pdf Lifecycle Stage × (Root Cause | Manifest) combined
+  <output>/heatmap_combined.pdf          heatmap_stage_rc_manifest and heatmap_rc_manifest
+                                         side by side at equal height
 """
 
 import argparse
@@ -653,6 +655,208 @@ def _heatmap_stage_rc_manifest(
     print(f"  Saved: {path}")
 
 
+def _heatmap_combined(
+    df: pd.DataFrame, output_dir: Path, top_k: dict | None = None
+) -> None:
+    """
+    Side-by-side: Lifecycle Stage × (Root Cause | Manifest) on the left,
+    Manifest × Root Cause on the right, both rendered at the same height.
+
+    Cells are not forced square so that the two sections share a common figure
+    height regardless of their differing row counts.
+    """
+    stage_order = HEATMAP["stage_rc"]["stage_order"]
+    data = df
+
+    if top_k:
+        top_rc_vals = _top_categories(data["Root Cause"], top_k["root_cause"])
+        top_m_vals = _top_categories(data["Manifest"], top_k["manifest"])
+        top_s_vals = _top_categories(data["Lifecycle Stage"], top_k["lifecycle"])
+        data_src = data[
+            data["Root Cause"].isin(top_rc_vals)
+            & data["Lifecycle Stage"].isin(top_s_vals)
+        ]
+        data_sm = data[
+            data["Manifest"].isin(top_m_vals)
+            & data["Lifecycle Stage"].isin(top_s_vals)
+        ]
+        data_rcm = data[
+            data["Root Cause"].isin(top_rc_vals) & data["Manifest"].isin(top_m_vals)
+        ]
+    else:
+        data_src = data_sm = data_rcm = data
+
+    pivot_src = (
+        data_src.groupby(["Lifecycle Stage", "Root Cause"]).size().unstack(fill_value=0)
+    )
+    pivot_sm = (
+        data_sm.groupby(["Lifecycle Stage", "Manifest"]).size().unstack(fill_value=0)
+    )
+    pivot_rcm = (
+        data_rcm.groupby(["Manifest", "Root Cause"]).size().unstack(fill_value=0)
+    )
+    pivot_rcm = pivot_rcm.loc[pivot_rcm.sum(axis=1).sort_values(ascending=False).index]
+
+    all_stages = set(data_src["Lifecycle Stage"].unique()) | set(
+        data_sm["Lifecycle Stage"].unique()
+    )
+    existing_stages = [s for s in stage_order if s in all_stages]
+    pivot_src = pivot_src.reindex(existing_stages).fillna(0).astype(int)
+    pivot_sm = pivot_sm.reindex(existing_stages).fillna(0).astype(int)
+
+    n_src = len(pivot_src.columns)
+    n_sm = len(pivot_sm.columns)
+    n_rcm_c = len(pivot_rcm.columns)
+    n_stage_rows = len(existing_stages)
+    n_rcm_rows = len(pivot_rcm.index)
+
+    if n_src + n_sm + n_rcm_c == 0:
+        print("  Skipped heatmap_combined: no data after grouping.")
+        return
+
+    cell        = 0.28   # smaller cell → shorter figure
+    cbar_gap    = 0.12   # gap between a heatmap and its colorbar
+    cbar_w      = 0.07   # thin colorbar
+    inner_gap   = 0.55   # gap between the two stage panels
+    section_sep = 2.2    # wide whitespace between stage section and RC×Manifest
+
+    # Height driven by the taller section so both axes share the same figure height.
+    n_rows_max = max(n_stage_rows, n_rcm_rows)
+    fig_h = n_rows_max * cell + 1.4
+
+    # 11 columns: each heatmap gets an explicit gap column before its colorbar so
+    # the bar is visually detached from the cells.
+    width_ratios = [
+        n_src * cell,    # 0: Stage × RC heatmap
+        cbar_gap,        # 1: gap before colorbar
+        cbar_w,          # 2: colorbar
+        inner_gap,       # 3: spacer between the two stage panels
+        n_sm * cell,     # 4: Stage × Manifest heatmap
+        cbar_gap,        # 5: gap before colorbar
+        cbar_w,          # 6: colorbar
+        section_sep,     # 7: whitespace separator between sections
+        n_rcm_c * cell,  # 8: RC × Manifest heatmap
+        cbar_gap,        # 9: gap before colorbar
+        cbar_w,          # 10: colorbar
+    ]
+    fig_w = sum(width_ratios)
+
+    fig = plt.figure(figsize=(fig_w, fig_h))
+    gs = GridSpec(1, 11, figure=fig, width_ratios=width_ratios, wspace=0.0)
+
+    ax_src  = fig.add_subplot(gs[0, 0])
+    cax_src = fig.add_subplot(gs[0, 2])
+    ax_sm   = fig.add_subplot(gs[0, 4], sharey=ax_src)
+    cax_sm  = fig.add_subplot(gs[0, 6])
+    ax_rcm  = fig.add_subplot(gs[0, 8])
+    cax_rcm = fig.add_subplot(gs[0, 10])
+
+    vmax_src = max(int(pivot_src.values.max()) if n_src else 0, 1)
+    vmax_sm = max(int(pivot_sm.values.max()) if n_sm else 0, 1)
+    vmax_rcm = max(int(pivot_rcm.values.max()) if n_rcm_c else 0, 1)
+
+    _base_kw: dict[str, Any] = dict(
+        vmin=0,
+        linewidths=0.3,
+        linecolor="#dddddd",
+        annot=True,
+        fmt="d",
+        annot_kws={"size": FONT["annot"] + 3},
+        cbar=False,
+    )
+    sns.heatmap(pivot_src, ax=ax_src, cmap="YlOrRd", vmax=vmax_src, **_base_kw)
+    sns.heatmap(pivot_sm, ax=ax_sm, cmap="YlOrRd", vmax=vmax_sm, **_base_kw)
+    sns.heatmap(
+        pivot_rcm,
+        ax=ax_rcm,
+        cmap=HEATMAP["rc_manifest"]["cmap"],
+        vmax=vmax_rcm,
+        **_base_kw,
+    )
+
+    ax_src.set_title(
+        "Root Cause",
+        fontsize=FONT["axis_label"],
+        fontfamily=FONT["family"],
+        fontweight="bold",
+        pad=5,
+    )
+    ax_sm.set_title(
+        "Manifestation",
+        fontsize=FONT["axis_label"],
+        fontfamily=FONT["family"],
+        fontweight="bold",
+        pad=5,
+    )
+    ax_rcm.set_title(
+        "Root Cause",
+        fontsize=FONT["axis_label"],
+        fontfamily=FONT["family"],
+        fontweight="bold",
+        pad=5,
+    )
+
+    ax_src.set_ylabel(
+        "Lifecycle Stage",
+        fontsize=FONT["axis_label"],
+        fontfamily=FONT["family"],
+        fontweight="bold",
+    )
+    ax_sm.set_ylabel("")
+    ax_rcm.set_ylabel(
+        "Manifestation",
+        fontsize=FONT["axis_label"],
+        fontfamily=FONT["family"],
+        fontweight="bold",
+        labelpad=2,
+    )
+    for ax in (ax_src, ax_sm, ax_rcm):
+        ax.set_xlabel("")
+
+    wrapped_stages = [
+        "\n".join(
+            textwrap.wrap(
+                lbl.get_text(), width=12, break_long_words=False, break_on_hyphens=False
+            )
+        )
+        for lbl in ax_src.get_yticklabels()
+    ]
+    ax_src.set_yticklabels(wrapped_stages, fontsize=FONT["tick"], rotation=0)
+
+    wrapped_rcm = [
+        "\n".join(
+            textwrap.wrap(
+                lbl.get_text(), width=12, break_long_words=False, break_on_hyphens=False
+            )
+        )
+        for lbl in ax_rcm.get_yticklabels()
+    ]
+    ax_rcm.set_yticklabels(wrapped_rcm, fontsize=FONT["tick"], rotation=0)
+
+    for ax in (ax_src, ax_sm, ax_rcm):
+        ax.tick_params(axis="x", labelsize=FONT["tick"], rotation=45)
+        ax.tick_params(axis="y", labelsize=FONT["tick"], rotation=0, length=0)
+        plt.setp(ax.get_xticklabels(), ha="right")
+    ax_sm.tick_params(labelleft=False)
+
+    for cax, vmax, cmap in (
+        (cax_src, vmax_src, "YlOrRd"),
+        (cax_sm,  vmax_sm,  "YlOrRd"),
+        (cax_rcm, vmax_rcm, HEATMAP["rc_manifest"]["cmap"]),
+    ):
+        sm = plt.cm.ScalarMappable(
+            cmap=cmap, norm=matplotlib.colors.Normalize(vmin=0, vmax=vmax)
+        )
+        sm.set_array([])
+        cb = fig.colorbar(sm, cax=cax)
+        cb.ax.tick_params(labelsize=FONT["tick"])
+
+    path = output_dir / "heatmap_combined.pdf"
+    fig.savefig(str(path), dpi=DPI, format="pdf", bbox_inches="tight")
+    plt.close(fig)
+    print(f"  Saved: {path}")
+
+
 # ─── Command entry point ──────────────────────────────────────────────────────
 
 
@@ -693,6 +897,9 @@ def run(df: pd.DataFrame, args: argparse.Namespace) -> None:
 
     print("Building Lifecycle Stage × Root Cause | Manifest heatmap…")
     _heatmap_stage_rc_manifest(df, output_dir, top_k)
+
+    print("Building combined heatmap (stage panels + RC×Manifest side by side)…")
+    _heatmap_combined(df, output_dir, top_k)
 
     print(f"\nDone. All files written to: {output_dir}")
 

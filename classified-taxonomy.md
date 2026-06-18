@@ -10,23 +10,24 @@ tags that share the same underlying failure type.
 ### Prompt Instruction
 
 The prompt contains instructions that are imprecise or admit multiple valid
-interpretations, or the wrong model is selected for the task, causing the model
-to follow a plausible but incorrect reading of the intended behavior.
+interpretations, causing the model to follow a plausible but incorrect reading;
+or the model assigned to a step lacks the capability the task requires.
 
 ### Output Constraints
 
-The prompt does not specify the required output format, structure, or length, or
-the model's output is used without normalizing or validating it against what
-downstream code expects, causing the caller to receive something it cannot
-reliably parse or act on.
+The prompt does not specify the required output format, structure, or length;
+the model's output is used without applying a required normalization step; or
+the output is validated against rules that diverge from the contract the model
+was given, causing the caller to receive something it cannot reliably parse or
+act on.
 
 ### Tool Schema
 
 The tool definition registered with the model is incorrect or incomplete: a
 parameter has the wrong type, a required parameter is missing, the schema is
-rejected by a validator, the field names do not match the function signature,
-the serialization format differs from what the function expects, or the tool is
-not registered at all.
+rejected by a validator, a field's name, type, value, or structure does not
+conform to what the receiver expects, the serialization format differs from what
+the function expects, or the tool is not registered at all.
 
 ### Agent Termination
 
@@ -36,14 +37,16 @@ intended stop point or indefinitely.
 
 ### Output Pipeline
 
-The agent produces a result internally but it is never emitted to the caller or
-coordination layer, so downstream components receive nothing.
+The agent produces a valid result internally but one or more fields are never
+written into the forwarded payload, so downstream components fall back to absent
+or default behavior.
 
 ### Agent Handoff
 
-Required context is not propagated to a receiving agent, context that should be
-excluded is included, the wrong agent is selected for the step, or a handoff
-occurs without the metadata needed to continue.
+A field or capability is not forwarded to a nested or delegated component,
+required context is omitted from a receiving agent's message history during a
+handoff or session restore, context that should be excluded is included, or the
+task is routed to an agent without the required tools or capability.
 
 ### State Management
 
@@ -83,8 +86,9 @@ downstream step is absent from the transformed output.
 
 ### API Call
 
-An external service is called with the wrong endpoint, method, parameters, or
-API version.
+A call to an external or internal interface uses the wrong method, accessor, or
+interface member, including cases where a version-specific or type-specific
+variant was used that does not apply to all valid inputs.
 
 ### Validation
 
@@ -115,8 +119,8 @@ recover from it, or the process exits unexpectedly.
 
 ### Tool Call Errors
 
-A tool call fails, is called with incorrect arguments, or returns an error that
-is surfaced to the agent or caller.
+A tool invocation returns an error that the agent does not handle, causing the
+step to fail.
 
 ### Incorrect Output
 
