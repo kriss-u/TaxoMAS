@@ -101,7 +101,8 @@ banner "STEP 7 / 11 — association: market basket / rule mining"
 python analyze.py "${EXCLUDE_ARGS[@]+"${EXCLUDE_ARGS[@]}"}" association --output "${OUTPUT_DIR}"
 
 banner "STEP 8 / 11 — correlate: chi-squared independence tests"
-python analyze.py "${EXCLUDE_ARGS[@]+"${EXCLUDE_ARGS[@]}"}" correlate
+python analyze.py "${EXCLUDE_ARGS[@]+"${EXCLUDE_ARGS[@]}"}" correlate --output "${OUTPUT_DIR}/classified"
+python analyze.py "${EXCLUDE_ARGS[@]+"${EXCLUDE_ARGS[@]}"}" --data data/annotation-raw.csv correlate --output "${OUTPUT_DIR}/raw"
 
 banner "STEP 9 / 11 — network: co-occurrence correlation network"
 python analyze.py "${EXCLUDE_ARGS[@]+"${EXCLUDE_ARGS[@]}"}" network --output "${OUTPUT_DIR}"

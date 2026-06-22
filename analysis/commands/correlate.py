@@ -9,10 +9,13 @@ Outputs:
 
 import argparse
 from itertools import combinations
+from pathlib import Path
 
 import numpy as np
 import pandas as pd
 from scipy.stats import chi2_contingency
+
+from analysis.config import DEFAULT_OUTPUT_DIR
 
 # ── Helpers ───────────────────────────────────────────────────────────────────
 
@@ -152,6 +155,25 @@ _SKIP_PAIRS: set[frozenset] = {
 }
 
 
+def _export_cramers_v(results: list[dict], output_dir: Path) -> Path:
+    output_dir.mkdir(parents=True, exist_ok=True)
+    out_path = output_dir / "cramers_v.csv"
+    rows = [
+        {
+            "col_a": r["col_a"],
+            "col_b": r["col_b"],
+            "chi2": r["chi2"],
+            "p": r["p"],
+            "dof": r["dof"],
+            "cramers_v": r["v"],
+            "sig": r["sig"],
+        }
+        for r in results
+    ]
+    pd.DataFrame(rows).sort_values("cramers_v", ascending=False).to_csv(out_path, index=False)
+    return out_path
+
+
 def run(df: pd.DataFrame, args: argparse.Namespace) -> None:
     missing = [c for c in CAT_COLS if c not in df.columns]
     if missing:
@@ -168,6 +190,9 @@ def run(df: pd.DataFrame, args: argparse.Namespace) -> None:
     _print_pair_table(results)
     _print_top_cells(results, top_n=args.top_cells)
     _print_per_pair(results, top_n=args.top_per_pair)
+
+    out_path = _export_cramers_v(results, args.output)
+    print(f"  Saved: {out_path}")
 
     print("\nDone.")
 
@@ -190,5 +215,11 @@ def register(subparsers) -> None:
         default=5,
         metavar="N",
         help="Top associations shown per column pair (default: 5)",
+    )
+    sub.add_argument(
+        "--output",
+        type=Path,
+        default=DEFAULT_OUTPUT_DIR,
+        help=f"Output directory for cramers_v.csv (default: {DEFAULT_OUTPUT_DIR})",
     )
     sub.set_defaults(func=run)
