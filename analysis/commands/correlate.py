@@ -25,7 +25,30 @@ def _cramers_v(chi2: float, n: int, r: int, c: int) -> float:
     return np.sqrt(chi2 / (n * (min(r, c) - 1)))
 
 
-def _run_chi2(df: pd.DataFrame, col_a: str, col_b: str) -> dict:
+def _permutation_chi2_test(
+    df: pd.DataFrame, col_a: str, col_b: str, observed_chi2: float, n_resamples: int = 10_000, seed: int = 0
+) -> float:
+    """Permutation test on the chi² statistic.
+
+    Many of these contingency tables have low expected cell counts, so the
+    asymptotic chi² p-value is unreliable. Shuffling col_b relative to col_a
+    builds a null distribution of the chi² statistic instead.
+    """
+    rng = np.random.default_rng(seed)
+    a = df[col_a].to_numpy()
+    shuffled_b = df[col_b].to_numpy().copy()
+
+    at_least_as_extreme = 0
+    for _ in range(n_resamples):
+        rng.shuffle(shuffled_b)
+        resample_chi2 = chi2_contingency(pd.crosstab(a, shuffled_b).to_numpy(dtype=float)).statistic
+        if resample_chi2 >= observed_chi2:
+            at_least_as_extreme += 1
+
+    return (at_least_as_extreme + 1) / (n_resamples + 1)
+
+
+def _run_chi2(df: pd.DataFrame, col_a: str, col_b: str, n_resamples: int = 10_000) -> dict:
     ct = pd.crosstab(df[col_a], df[col_b])
     _result = chi2_contingency(ct.to_numpy(dtype=float))
     chi2: float = _result.statistic
@@ -36,6 +59,10 @@ def _run_chi2(df: pd.DataFrame, col_a: str, col_b: str) -> dict:
     r, c = ct.shape
     v = _cramers_v(chi2, n, r, c)
     sig = "***" if p < 0.001 else ("**" if p < 0.01 else ("*" if p < 0.05 else "ns"))
+
+    p_perm = _permutation_chi2_test(df, col_a, col_b, chi2, n_resamples=n_resamples)
+    sig_perm = "***" if p_perm < 0.001 else ("**" if p_perm < 0.01 else ("*" if p_perm < 0.05 else "ns"))
+
     return {
         "col_a": col_a,
         "col_b": col_b,
@@ -46,6 +73,9 @@ def _run_chi2(df: pd.DataFrame, col_a: str, col_b: str) -> dict:
         "sig": sig,
         "ct": ct,
         "expected": expected,
+        "p_perm": p_perm,
+        "n_resamples": n_resamples,
+        "sig_perm": sig_perm,
     }
 
 
@@ -174,6 +204,27 @@ def _export_cramers_v(results: list[dict], output_dir: Path) -> Path:
     return out_path
 
 
+def _export_permutation_test(results: list[dict], output_dir: Path) -> Path:
+    output_dir.mkdir(parents=True, exist_ok=True)
+    out_path = output_dir / "cramers_v_permutation.csv"
+    rows = [
+        {
+            "col_a": r["col_a"],
+            "col_b": r["col_b"],
+            "chi2": r["chi2"],
+            "p_asymptotic": r["p"],
+            "p_permutation": r["p_perm"],
+            "n_resamples": r["n_resamples"],
+            "dof": r["dof"],
+            "cramers_v": r["v"],
+            "sig_permutation": r["sig_perm"],
+        }
+        for r in results
+    ]
+    pd.DataFrame(rows).sort_values("cramers_v", ascending=False).to_csv(out_path, index=False)
+    return out_path
+
+
 def run(df: pd.DataFrame, args: argparse.Namespace) -> None:
     missing = [c for c in CAT_COLS if c not in df.columns]
     if missing:
@@ -193,6 +244,9 @@ def run(df: pd.DataFrame, args: argparse.Namespace) -> None:
 
     out_path = _export_cramers_v(results, args.output)
     print(f"  Saved: {out_path}")
+
+    perm_out_path = _export_permutation_test(results, args.output)
+    print(f"  Saved: {perm_out_path}")
 
     print("\nDone.")
 
