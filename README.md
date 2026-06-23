@@ -57,6 +57,12 @@ agentic-analysis/
 │   ├── profile_root_cause.pdf
 │   ├── profile_manifest.pdf
 │   ├── profile_lifecycle_stage.pdf
+│   ├── classified/                 # correlate, run against issues-classified.csv
+│   │   ├── cramers_v.csv
+│   │   └── cramers_v_permutation.csv     # only with --resample
+│   ├── raw/                         # correlate, run against annotation-raw.csv
+│   │   ├── cramers_v.csv
+│   │   └── cramers_v_permutation.csv     # only with --resample
 │   ├── network_correlation.pdf
 │   ├── sankey_causal_flow.pdf
 │   ├── heatmap_rc_manifest.pdf
@@ -133,21 +139,30 @@ Step 1 (classification) is skipped automatically. To force reclassification:
 
 All outputs are written to `output/`.
 
+To exclude one or more repositories from every step, pass `--exclude`. The
+output directory is then auto-named `output/excl_<repo>_<repo>...` unless you
+override it with `--output-dir`:
+
+```bash
+./run_all.sh --exclude mastra-ai/mastra
+./run_all.sh --exclude mastra-ai/mastra langgenius/dify --output-dir output/my-run
+```
+
 ### Pipeline steps
 
-| Step | Command       | Output                                                  |
-| ---- | ------------- | ------------------------------------------------------- |
-| 1    | `group`       | `data/issues-classified.csv`                            |
-| 2    | `taxonomy`    | `output/taxonomy-hierarchy.json`                        |
-| 3    | `validate`    | stdout — kappa tables                                   |
-| 4    | `summary`     | stdout — dataset overview                               |
-| 5    | `pareto`      | `output/pareto_*.pdf`                                   |
-| 6    | `profile`     | `output/profile_*.pdf`                                  |
-| 7    | `association` | `output/association_rules.csv` + stdout                 |
-| 8    | `correlate`   | stdout — chi-squared tables                             |
-| 9    | `network`     | `output/network_correlation.pdf`                        |
-| 10   | `visualize`   | `output/sankey_causal_flow.pdf`, `output/heatmap_*.pdf` |
-| 11   | `appendix`    | `output/appendix/*.md`                                  |
+| Step | Command       | Output                                                                 |
+| ---- | ------------- | ----------------------------------------------------------------------- |
+| 1    | `group`       | `data/issues-classified.csv`                                          |
+| 2    | `taxonomy`    | `output/taxonomy-hierarchy.json`                                       |
+| 3    | `validate`    | stdout — kappa tables                                                  |
+| 4    | `summary`     | stdout — dataset overview                                              |
+| 5    | `pareto`      | `output/pareto_*.pdf`                                                  |
+| 6    | `profile`     | `output/profile_*.pdf`                                                 |
+| 7    | `association` | `output/association_rules.csv` + stdout                                |
+| 8    | `correlate`   | `output/classified/cramers_v.csv`, `output/raw/cramers_v.csv` + stdout |
+| 9    | `network`     | `output/network_correlation.pdf`                                       |
+| 10   | `visualize`   | `output/sankey_causal_flow.pdf`, `output/heatmap_*.pdf`                |
+| 11   | `appendix`    | `output/appendix/*.md`                                                 |
 
 ---
 
@@ -163,6 +178,19 @@ python analyze.py [--data PATH] COMMAND [options]
 The `--data` flag specifies the input CSV (default:
 `data/issues-classified.csv`). The `group` command uses its own `--source` flag
 instead.
+
+### Excluding repositories
+
+Any command (except `group`) accepts a global `--exclude-repos` flag to drop
+one or more repositories from the loaded dataset before analysis runs. Repeat
+the flag to exclude multiple repos.
+
+```bash
+python analyze.py --exclude-repos mastra-ai/mastra summary
+python analyze.py --exclude-repos mastra-ai/mastra --exclude-repos langgenius/dify correlate
+```
+
+Unknown repo names are warned about on stderr and ignored.
 
 ### group
 
@@ -249,6 +277,17 @@ python analyze.py correlate
 python analyze.py correlate --top-cells 25 --top-per-pair 5
 ```
 
+Pass `--resample` to additionally run a permutation test on the chi² statistic
+for each pair — useful when expected cell counts are too low to trust the
+asymptotic p-value. `--resample-N` controls the number of resamples (default:
+10000). This also exports `output/cramers_v_permutation.csv` alongside the
+usual `output/cramers_v.csv`.
+
+```bash
+python analyze.py correlate --resample
+python analyze.py correlate --resample --resample-N 5000
+```
+
 ### network
 
 Builds a co-occurrence graph (Root Cause ↔ Manifest ↔ Lifecycle Stage) and
@@ -311,25 +350,29 @@ python analyze.py appendix --output output/appendix --seed 42 --samples 30
 
 ## Output files reference
 
-| File                                        | Produced by   | Description                                             |
-| ------------------------------------------- | ------------- | ------------------------------------------------------- |
-| `data/issues-classified.csv`                | `group`       | Classified annotation — primary input for all analysis  |
-| `data/issues-two-annotators-classified.csv` | `validate`    | Classified two-annotator reliability subset             |
-| `output/taxonomy-hierarchy.json`            | `taxonomy`    | Nested hierarchy with issue counts and refs             |
-| `output/association_rules.csv`              | `association` | Full association rule table (support, confidence, lift) |
-| `output/pareto_root_cause.pdf`              | `pareto`      | Pareto chart — Root Cause                               |
-| `output/pareto_manifest.pdf`                | `pareto`      | Pareto chart — Manifest                                 |
-| `output/pareto_lifecycle_stage.pdf`         | `pareto`      | Pareto chart — Lifecycle Stage                          |
-| `output/profile_root_cause.pdf`             | `profile`     | Framework heatmap — Root Cause                          |
-| `output/profile_manifest.pdf`               | `profile`     | Framework heatmap — Manifest                            |
-| `output/profile_lifecycle_stage.pdf`        | `profile`     | Framework heatmap — Lifecycle Stage                     |
-| `output/network_correlation.pdf`            | `network`     | Co-occurrence correlation network                       |
-| `output/sankey_causal_flow.pdf`             | `visualize`   | Sankey causal-flow diagram                              |
-| `output/heatmap_rc_manifest.pdf`            | `visualize`   | Root Cause × Manifest co-occurrence heatmap             |
-| `output/heatmap_stage_rc_manifest.pdf`      | `visualize`   | Lifecycle Stage × Root Cause and Manifest (combined)    |
-| `output/appendix/kappa_stability.md`        | `appendix`    | Appendix table — kappa bootstrap stability              |
-| `output/appendix/agent_labels.md`           | `appendix`    | Appendix table — agent-related issue labels             |
-| `output/appendix/lifecycle_origin.md`       | `appendix`    | Appendix table — Lifecycle Origin counts                |
+| File                                          | Produced by   | Description                                                     |
+| --------------------------------------------- | ------------- | --------------------------------------------------------------- |
+| `data/issues-classified.csv`                  | `group`       | Classified annotation — primary input for all analysis          |
+| `data/issues-two-annotators-classified.csv`   | `validate`    | Classified two-annotator reliability subset                     |
+| `output/taxonomy-hierarchy.json`              | `taxonomy`    | Nested hierarchy with issue counts and refs                     |
+| `output/association_rules.csv`                | `association` | Full association rule table (support, confidence, lift)         |
+| `output/classified/cramers_v.csv`             | `correlate`   | Chi-squared / Cramér's V table — classified data                |
+| `output/classified/cramers_v_permutation.csv` | `correlate`   | Permutation-test p-values — classified data (`--resample` only) |
+| `output/raw/cramers_v.csv`                    | `correlate`   | Chi-squared / Cramér's V table — raw data                       |
+| `output/raw/cramers_v_permutation.csv`        | `correlate`   | Permutation-test p-values — raw data (`--resample` only)        |
+| `output/pareto_root_cause.pdf`                | `pareto`      | Pareto chart — Root Cause                                       |
+| `output/pareto_manifest.pdf`                  | `pareto`      | Pareto chart — Manifest                                         |
+| `output/pareto_lifecycle_stage.pdf`           | `pareto`      | Pareto chart — Lifecycle Stage                                  |
+| `output/profile_root_cause.pdf`               | `profile`     | Framework heatmap — Root Cause                                  |
+| `output/profile_manifest.pdf`                 | `profile`     | Framework heatmap — Manifest                                    |
+| `output/profile_lifecycle_stage.pdf`          | `profile`     | Framework heatmap — Lifecycle Stage                             |
+| `output/network_correlation.pdf`              | `network`     | Co-occurrence correlation network                               |
+| `output/sankey_causal_flow.pdf`               | `visualize`   | Sankey causal-flow diagram                                      |
+| `output/heatmap_rc_manifest.pdf`              | `visualize`   | Root Cause × Manifest co-occurrence heatmap                     |
+| `output/heatmap_stage_rc_manifest.pdf`        | `visualize`   | Lifecycle Stage × Root Cause and Manifest (combined)            |
+| `output/appendix/kappa_stability.md`          | `appendix`    | Appendix table — kappa bootstrap stability                      |
+| `output/appendix/agent_labels.md`             | `appendix`    | Appendix table — agent-related issue labels                     |
+| `output/appendix/lifecycle_origin.md`         | `appendix`    | Appendix table — Lifecycle Origin counts                        |
 
 ---
 
