@@ -48,7 +48,7 @@ def _permutation_chi2_test(
     return (at_least_as_extreme + 1) / (n_resamples + 1)
 
 
-def _run_chi2(df: pd.DataFrame, col_a: str, col_b: str, n_resamples: int = 10_000) -> dict:
+def _run_chi2(df: pd.DataFrame, col_a: str, col_b: str, resample: bool = False, n_resamples: int = 10_000) -> dict:
     ct = pd.crosstab(df[col_a], df[col_b])
     _result = chi2_contingency(ct.to_numpy(dtype=float))
     chi2: float = _result.statistic
@@ -60,8 +60,11 @@ def _run_chi2(df: pd.DataFrame, col_a: str, col_b: str, n_resamples: int = 10_00
     v = _cramers_v(chi2, n, r, c)
     sig = "***" if p < 0.001 else ("**" if p < 0.01 else ("*" if p < 0.05 else "ns"))
 
-    p_perm = _permutation_chi2_test(df, col_a, col_b, chi2, n_resamples=n_resamples)
-    sig_perm = "***" if p_perm < 0.001 else ("**" if p_perm < 0.01 else ("*" if p_perm < 0.05 else "ns"))
+    p_perm = None
+    sig_perm = None
+    if resample:
+        p_perm = _permutation_chi2_test(df, col_a, col_b, chi2, n_resamples=n_resamples)
+        sig_perm = "***" if p_perm < 0.001 else ("**" if p_perm < 0.01 else ("*" if p_perm < 0.05 else "ns"))
 
     return {
         "col_a": col_a,
@@ -74,7 +77,7 @@ def _run_chi2(df: pd.DataFrame, col_a: str, col_b: str, n_resamples: int = 10_00
         "ct": ct,
         "expected": expected,
         "p_perm": p_perm,
-        "n_resamples": n_resamples,
+        "n_resamples": n_resamples if resample else None,
         "sig_perm": sig_perm,
     }
 
@@ -233,7 +236,7 @@ def run(df: pd.DataFrame, args: argparse.Namespace) -> None:
     print(f"Loaded {len(df)} rows\n")
 
     results = [
-        _run_chi2(df, a, b)
+        _run_chi2(df, a, b, resample=args.resample, n_resamples=args.resample_n)
         for a, b in combinations(CAT_COLS, 2)
         if frozenset({a, b}) not in _SKIP_PAIRS
     ]
@@ -245,8 +248,9 @@ def run(df: pd.DataFrame, args: argparse.Namespace) -> None:
     out_path = _export_cramers_v(results, args.output)
     print(f"  Saved: {out_path}")
 
-    perm_out_path = _export_permutation_test(results, args.output)
-    print(f"  Saved: {perm_out_path}")
+    if args.resample:
+        perm_out_path = _export_permutation_test(results, args.output)
+        print(f"  Saved: {perm_out_path}")
 
     print("\nDone.")
 
@@ -275,5 +279,19 @@ def register(subparsers) -> None:
         type=Path,
         default=DEFAULT_OUTPUT_DIR,
         help=f"Output directory for cramers_v.csv (default: {DEFAULT_OUTPUT_DIR})",
+    )
+    sub.add_argument(
+        "--resample",
+        action="store_true",
+        help="Also run a permutation test on the chi² statistic for each pair "
+        "and export cramers_v_permutation.csv",
+    )
+    sub.add_argument(
+        "--resample-N",
+        dest="resample_n",
+        type=int,
+        default=10_000,
+        metavar="N",
+        help="Number of resamples for the permutation test (default: 10000)",
     )
     sub.set_defaults(func=run)
